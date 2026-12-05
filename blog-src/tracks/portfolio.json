@@ -1,0 +1,70 @@
+{
+  "key": "portfolio",
+  "name": "This portfolio and SASY",
+  "posts": [
+    {
+      "slug": "blog-portfolio",
+      "title": "How this portfolio works: a hand-built site and SASY, its assistant",
+      "seo_title": "Hand-built portfolio on a Cloudflare Worker, with SASY | Shubham Mallick",
+      "desc": "How shubham.imutechz.in works: a hand-built static portfolio on a Cloudflare Worker with D1, a Durable Object, and SASY, an AI assistant that won't invent.",
+      "kicker": "Personal project · Web · 5 Dec 2026",
+      "keywords": "hand-built portfolio website, Cloudflare Worker portfolio, AI assistant on portfolio, Workers AI chatbot, Cloudflare D1 Durable Object, vanilla JS portfolio, portfolio without framework, SASY assistant",
+      "excerpt": "A hand-built static portfolio on a Cloudflare Worker, with D1, a Durable Object queue and SASY, an assistant that answers only from my notes and admits gaps.",
+      "h1a": "How this portfolio",
+      "h1b": "and SASY actually work.",
+      "lede": "This site is plain HTML, CSS and JavaScript on a Cloudflare Worker, with a small back end and an AI assistant that refuses to invent. Here is what is inside and where its limits are.",
+      "acts": [
+        {
+          "label": "Back to the home page →",
+          "href": "/",
+          "primary": true
+        },
+        {
+          "label": "Portfolio vs Wix, Framer →",
+          "href": "/blog-portfolio-vs-wix-framer-github-pages"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/portfolio.webp",
+        "alt": "Shubham Mallick's portfolio home page in the near-black dark theme with red-orange accents",
+        "w": 1440,
+        "h": 900,
+        "caption": "The portfolio home page in the dark theme. SASY is the orange orb at the bottom right."
+      },
+      "body": "<p class=\"bp-lead\">This portfolio, shubham.imutechz.in, is a hand-built static site in plain HTML, CSS and vanilla JavaScript, served by a Cloudflare Worker. Its assistant, SASY, answers questions about me in two to four sentences, using only my profile and site notes, and says plainly when it does not know.</p><h2>Why build it by hand</h2><p>A portfolio is the one project where I get to make every decision. I wanted to understand each layer myself instead of renting a template: how the page loads, how it behaves offline, where visits are stored and how an AI assistant can be kept honest. So there is no framework here, just HTML, CSS and JavaScript.</p><h2>What&rsquo;s on the site</h2><ul><li><strong>Type and colour.</strong> Host Grotesk and JetBrains Mono, a red-orange brand colour, a cream light theme and a near-black dark theme.</li><li><strong>Motion, used lightly.</strong> A canvas intro animation on your first visit, scroll-driven sections, and optional UI sounds.</li><li><strong>A work page with filters</strong>, so you can narrow projects by type.</li><li><strong>A résumé PDF</strong> you can download.</li><li><strong>An offline-capable service worker</strong>, so the site can keep working without a connection.</li><li><strong>A live visit counter</strong>, and a live count from the ImuTechz directory, pulled from its catalogue database.</li><li><strong>This blog</strong>, added in December 2026.</li></ul><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/portfolio-work.webp\" alt=\"The portfolio work page in the cream light theme, with filters above a grid of projects\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>The work page in the light theme, with filters for narrowing projects.</figcaption></figure><h2>SASY, the assistant that refuses to invent</h2><p>SASY is the orange orb in the bottom-right corner. It replies on my behalf, briefly, in two to four sentences. It only uses my profile and the site&rsquo;s notes, retrieved for each question, and it only answers questions about me and my work.</p><p>The rule I care about most: when the site does not cover something, SASY says so plainly and points you to email instead of guessing. An assistant that makes up a job, a date or a skill on a portfolio would be worse than having no assistant at all.</p><p>Under the hood, SASY runs on Cloudflare Workers AI with the <code>@cf/openai/gpt-oss-20b</code> model, plus retrieval over the profile and notes. It used to be a separate FastAPI back end; I moved it into the Worker as JavaScript, so the whole site now runs in one place.</p><h2>The plumbing</h2><ul><li><strong>Cloudflare Worker with static assets</strong> serves the pages.</li><li><strong>D1</strong>, Cloudflare&rsquo;s SQLite at the edge, stores visits and contact messages.</li><li><strong>A Durable Object</strong> rate-limits requests per address and, when the free D1 write limit is reached, queues writes so nothing is lost.</li><li><strong>Security headers</strong> are set on responses.</li></ul><p>The Durable Object queue is my favourite small detail. Free tiers have limits, and I would rather plan for hitting one than pretend it will not happen. If the daily write limit is reached, contact messages wait in the queue instead of disappearing.</p><h2>Status and limits</h2><p>The site is live and I keep working on it. It runs on free tiers, so it is cheap to run but bound by their limits; the queue softens that, but does not remove it. SASY is deliberately narrow: it will not help with general questions, and it can only be as accurate as the profile and notes it reads, so if something is missing there, it will tell you to email instead.</p><p>Would a site builder have been the smarter choice? I compare this approach honestly in <a href=\"/blog-portfolio-vs-wix-framer-github-pages\">a hand-built portfolio vs Wix, Framer and GitHub Pages</a>.</p><p class=\"bp-note\">This is my personal portfolio. SASY answers only from my profile and site notes and can still be wrong; for anything important, email me through the contact details on the site. Cloudflare, Workers AI and other names are trademarks of their owners.</p>",
+      "read": "3 min read"
+    },
+    {
+      "slug": "blog-portfolio-vs-wix-framer-github-pages",
+      "title": "A hand-built portfolio vs Wix, Framer, Notion and GitHub Pages",
+      "seo_title": "Hand-built portfolio vs Wix, Framer, GitHub Pages | Shubham Mallick",
+      "desc": "A hand-built portfolio vs Wix, Framer, Notion, Linktree and GitHub Pages: control, cost, upkeep and whether an AI assistant beats a contact form.",
+      "kicker": "Personal project · Comparison · 5 Dec 2026",
+      "keywords": "portfolio website builder comparison, Wix vs Framer portfolio, GitHub Pages portfolio, Linktree vs portfolio website, hand-coded portfolio, AI chatbot on portfolio, best way to build a developer portfolio",
+      "excerpt": "Should you hand-build a portfolio or use a builder? A fair look at Wix, Framer, Notion, Linktree and GitHub Pages next to this site, including where they win.",
+      "h1a": "Hand-built portfolio vs",
+      "h1b": "builders and link pages.",
+      "lede": "Builders and link pages get you online faster, and for many people they are the right call. This is an honest look at what a hand-built site on free tiers gives you instead, and what it costs.",
+      "acts": [
+        {
+          "label": "Back to the home page →",
+          "href": "/",
+          "primary": true
+        },
+        {
+          "label": "Read the portfolio brief →",
+          "href": "/blog-portfolio"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/portfolio-work.webp",
+        "alt": "The portfolio work page in the cream light theme, with filters above a grid of projects",
+        "w": 1440,
+        "h": 900,
+        "caption": "The work page in the cream light theme, with project filters."
+      },
+      "body": "<p class=\"bp-lead\">I built this portfolio by hand and run it on a Cloudflare Worker, with an AI assistant, SASY, that refuses to invent. That is not the obvious choice. Website builders, link pages and GitHub Pages all get you online faster, and for many people they are the better pick.</p><h2>The field</h2><ul><li><strong>Website builders like Wix and Framer</strong> give you templates and a visual editor. You can launch quickly and look polished, usually with monthly fees on paid plans and less control over what happens underneath.</li><li><strong>Notion pages and Linktree</strong> are the simplest option: a page of links or text that is up in minutes, but generic and limited.</li><li><strong>GitHub Pages</strong> hosts static sites for free. Many developer portfolios live there, but there is no back end of your own.</li><li><strong>This site</strong> is plain HTML, CSS and vanilla JavaScript on a Cloudflare Worker, with D1 for visits and contact messages, a Durable Object for rate limits and queued writes, and SASY on Workers AI.</li></ul><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">This site</th><th scope=\"col\">Wix / Framer</th><th scope=\"col\">Notion / Linktree</th><th scope=\"col\">GitHub Pages</th></tr></thead><tbody><tr><th scope=\"row\">Setup</th><td>Hand-built code</td><td>Templates, visual editor</td><td>Fill in a page</td><td>Push static files</td></tr><tr><th scope=\"row\">Speed to launch</th><td>Slow</td><td>Fast</td><td>Fastest</td><td>Medium</td></tr><tr><th scope=\"row\">Control</th><td>Full</td><td>Within the builder</td><td>Limited</td><td>Full front end</td></tr><tr><th scope=\"row\">Back end</th><td>Worker, D1, Durable Object</td><td>Built-in features</td><td>None of your own</td><td>None</td></tr><tr><th scope=\"row\">Cost</th><td>Near zero on free tiers</td><td>Monthly fees on paid plans</td><td>Free options</td><td>Free</td></tr><tr><th scope=\"row\">AI assistant</th><td>SASY, refuses to invent</td><td>Depends on plan and add-ons</td><td>No</td><td>No</td></tr><tr><th scope=\"row\">Upkeep</th><td>All on me</td><td>Handled for you</td><td>Handled for you</td><td>Mostly on you</td></tr><tr><th scope=\"row\">Looks</th><td>One of a kind</td><td>Polished templates</td><td>Generic</td><td>Whatever you build</td></tr></tbody></table></div><h2>Where hand-built is behind</h2><ul><li><strong>Time.</strong> A builder gets a good-looking site live in an afternoon. Every piece of this one, from the service worker to the work-page filters, had to be written.</li><li><strong>Upkeep.</strong> When something breaks, there is no support team. Builders handle hosting, updates and much of the security for you.</li><li><strong>Editing.</strong> Changing a page means editing code. Builders and Notion let anyone change text visually.</li><li><strong>Polish out of the box.</strong> Good templates are designed by professionals; a hand-built design is only as good as the person making it.</li></ul><h2>Where it is different</h2><ul><li><strong>Full control.</strong> Fonts, themes, the canvas intro, scroll-driven sections and optional UI sounds are exactly as I want them.</li><li><strong>A real back end at near-zero cost.</strong> Visits and contact messages go to D1, and a Durable Object queues writes when the free D1 write limit is reached so nothing is lost. GitHub Pages alone cannot do that.</li><li><strong>Offline support.</strong> An offline-capable service worker keeps the site usable without a connection.</li><li><strong>Live data</strong>, such as the visit counter and the ImuTechz directory count from its catalogue database.</li></ul><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/portfolio.webp\" alt=\"Shubham Mallick's portfolio home page in the near-black dark theme with red-orange accents\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>The home page in the dark theme. SASY lives in the orange orb at the bottom right.</figcaption></figure><h2>An AI assistant vs a contact form</h2><p>Most portfolios end with a contact form. That is still the most reliable way to reach someone, and this site keeps one: contact messages are stored in D1. SASY sits alongside it for quick questions such as &ldquo;what has he built with AI?&rdquo;</p><p>The risk with any AI assistant on a personal site is that it fills gaps with confident fiction. SASY is built against that. It answers only about me and my work, uses only my profile and site notes through retrieval, keeps replies to two to four sentences, and when the site does not cover something, it says so and points to email. A contact form never makes things up; SASY is designed to come as close to that as an assistant can.</p><h2>Who should pick what</h2><ul><li><strong>You want a beautiful site this week and do not want to code:</strong> Wix or Framer.</li><li><strong>You only need a list of links:</strong> Linktree or a Notion page.</li><li><strong>You are a developer who wants a free static portfolio:</strong> GitHub Pages.</li><li><strong>You want to learn the whole stack, keep full control and run a small back end and an honest assistant on free tiers:</strong> build it by hand, as I did. The <a href=\"/blog-portfolio\">portfolio brief</a> explains how.</li></ul><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept general on purpose. Wix, Framer, Notion, Linktree, GitHub and Cloudflare are trademarks of their owners. Free-tier limits apply to this site. Back to the <a href=\"/blog-portfolio\">brief</a>.</p>",
+      "read": "4 min read"
+    }
+  ]
+}

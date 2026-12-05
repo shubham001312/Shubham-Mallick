@@ -1,0 +1,77 @@
+{
+  "key": "skills",
+  "name": "ImuTechz Skills",
+  "posts": [
+    {
+      "slug": "blog-skills",
+      "title": "Skills we ship: three agent skills that check their own work",
+      "seo_title": "ImuTechz Skills — agent skills that check their work | Shubham Mallick",
+      "desc": "ImuTechz Skills: three MIT-licensed agent skills for Claude Code, Cursor and OpenCode that do a whole job, from short videos to college project reports.",
+      "kicker": "ImuTechz · Agent Skills · 5 Dec 2026",
+      "keywords": "Claude Code skills, agent skills for video, college project report generator, scroll animation skill, SKILL.md examples, Claude plugin marketplace, Cursor skills, ImuTechz skills",
+      "excerpt": "Three open-source skills that each finish a whole job: a scroll-driven motion page, an upload-ready short video, and a college project report.",
+      "read": "3 min read",
+      "h1a": "Three skills that finish",
+      "h1b": "the job and check it.",
+      "lede": "We ship only a few agent skills, and each one is a tested method with its own tools. Here is what they do and how to install them.",
+      "acts": [
+        {
+          "label": "See the skills ↗",
+          "href": "https://www.imutechz.in/skills",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/imutechz-skills",
+          "external": true
+        },
+        {
+          "label": "vs anthropics/skills →",
+          "href": "/blog-skills-vs-anthropic-skills"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/skills.webp",
+        "alt": "The Skills we ship page on imutechz.in in light theme",
+        "caption": "Skills we ship, on imutechz.in/skills.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">&ldquo;Skills we ship&rdquo; is our own small set of agent skills. Each one does a whole job, from start to finished file, and checks its own work along the way. They are open source under MIT and work with Claude Code, Cursor, OpenCode and any agent that reads SKILL.md.</p><h2>Why only three</h2><p>Most skills you will find online are a page of instructions: a good prompt in a folder. That is useful, but it leaves the hard part to the model. Our line on <a href=\"https://www.imutechz.in/skills\" target=\"_blank\" rel=\"noopener\">imutechz.in/skills</a> is &ldquo;Agent skills that do the whole job, and check their own work.&rdquo; Each skill is a tested method with its own tools, not just a prompt.</p><p>That takes time to build and test, so we ship few skills and try to make each one complete.</p><h2>The three skills</h2><p><strong>Scroll Motion Graphics v1.0.0.</strong> Turns scroll position into a motion-graphics timeline: a pinned canvas &ldquo;film&rdquo; that scrubs forwards and backwards as you scroll. It works in vanilla JS or React with no build step, respects reduced-motion settings, and is verified at 8 widths from 360 to 1920 pixels.</p><p><strong>Fish Video Skill v2.1.0.</strong> Makes an upload-ready Short, Reel, YouTube or LinkedIn video on any topic. It starts with an 8-round interview so it knows what you actually want, researches trends, and uses licensed real assets with credits. It records screens with a glowing cursor and focus zooms, adds 3D-camera motion graphics, mixes three audio stems mastered to &minus;14 LUFS, adds word-pop captions, and runs QA before handing over. The page shows a 41-second sample.</p><p><strong>Project Report v1.0.0.</strong> Writes a college project report as Word and PDF. It finds your college logo on Wikimedia Commons and checks it, then builds a front page, an index with page numbers and a teacher&rsquo;s signature column, introduction, topics, conclusion, learning outcomes and references, with a border on every page. The page numbers in the index are read back from Word, so they match the real document.</p><h2>How to install</h2><p>In Claude Code, add our marketplace once:</p><div class=\"cmd-strip reveal\"><code><span class=\"p\">❯</span>/plugin marketplace add shubham001312/imutechz-skills</code><button class=\"cmd-copy\" data-copy=\"/plugin marketplace add shubham001312/imutechz-skills\" type=\"button\" data-tip=\"Copy\">Copy</button></div><p>Then install the skill you want, for example:</p><div class=\"cmd-strip reveal\"><code><span class=\"p\">❯</span>/plugin install fish-video-skill@imutechz-skills</code><button class=\"cmd-copy\" data-copy=\"/plugin install fish-video-skill@imutechz-skills\" type=\"button\" data-tip=\"Copy\">Copy</button></div><p>Or copy a skill&rsquo;s folder into <code>~/.claude/skills/</code> for Claude Code, or <code>.cursor/skills/</code> for Cursor. Keep each folder whole: the scripts and assets are part of the method, and the skill will not work properly with only the SKILL.md.</p><h2>How the repo is built</h2><p>The <a href=\"https://github.com/shubham001312/imutechz-skills\" target=\"_blank\" rel=\"noopener\">imutechz-skills repo</a> keeps one folder per skill under <code>skills/&lt;name&gt;/</code>, each with a SKILL.md, README.md, LICENSE, and <code>references/</code>, <code>scripts/</code> and <code>assets/</code> folders. There is a <code>template/</code> for new skills and a <code>.claude-plugin/</code> marketplace manifest.</p><p>On every push, <code>scripts/validate_skills.py</code> checks frontmatter, licences, the catalogue listing, secrets and file sizes. A skill that fails does not get merged quietly.</p><h2>Licence and limits</h2><p>Our code is MIT. Bundled third-party material keeps its own licence, which is why each skill carries its own LICENSE file. These skills do real work on your machine, so they are bigger than a prompt and take longer to run. They have been tested by us, but they are young, version 1 or 2 releases, and you should look over what they produce before you submit or publish it, especially a college report.</p><p>Wondering how they compare with Anthropic&rsquo;s own skills repo? Read <a href=\"/blog-skills-vs-anthropic-skills\">ImuTechz Skills vs anthropics/skills</a>.</p><p class=\"bp-note\">ImuTechz Skills are MIT licensed; bundled third-party material keeps its own licence. Always review generated reports and videos before you use them.</p>"
+    },
+    {
+      "slug": "blog-skills-vs-anthropic-skills",
+      "title": "ImuTechz Skills vs anthropics/skills and community skills",
+      "seo_title": "ImuTechz Skills vs anthropics/skills | Shubham Mallick",
+      "desc": "How ImuTechz Skills compare with Anthropic's anthropics/skills repo and community agent skills: focus, licences, installs, checks, and who should pick which.",
+      "kicker": "ImuTechz · Comparison · 5 Dec 2026",
+      "keywords": "anthropics/skills, Claude skills repo, best Claude Code skills, docx pdf pptx xlsx skills, community agent skills, skills vs prompts, Claude plugin marketplace",
+      "excerpt": "Anthropic's repo teaches the format and covers documents; the community covers every niche. Ours are three skills that each finish one whole job.",
+      "read": "3 min read",
+      "h1a": "Our skills vs Anthropic's",
+      "h1b": "and the community's.",
+      "lede": "Anthropic's example skills and thousands of community skills are a great start. Here is how our three complete-job skills differ, and where they fall short.",
+      "acts": [
+        {
+          "label": "Read the Skills brief →",
+          "href": "/blog-skills",
+          "primary": true
+        },
+        {
+          "label": "See the skills ↗",
+          "href": "https://www.imutechz.in/skills",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/skills.webp",
+        "alt": "The Skills we ship page on imutechz.in in light theme",
+        "caption": "Our three skills on imutechz.in/skills.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">If you use Claude Code, the first skills you meet are probably Anthropic&rsquo;s own, from the anthropics/skills repo. After that come thousands of community skills in directories. Our three skills are a different kind of thing, and this post explains how.</p><h2>The field</h2><p><strong>anthropics/skills</strong> is Anthropic&rsquo;s public repo of example and document skills, including docx, pdf, pptx and xlsx. Many are under Apache 2.0. You install them with <code>/plugin marketplace add anthropics/skills</code>. Its README describes the repo as for demonstration and education.</p><p><strong>Community skills</strong> number in the thousands. Our own <a href=\"/blog-directory\">directory</a> lists more than 5,000. They range from single prompts to full toolkits.</p><p><strong>ImuTechz Skills</strong> are three skills, each built to finish one whole job and check its own output.</p><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">ImuTechz Skills</th><th scope=\"col\">anthropics/skills</th><th scope=\"col\">Community skills</th></tr></thead><tbody><tr><th scope=\"row\">Who makes them</th><td>ImuTechz</td><td>Anthropic</td><td>Many authors</td></tr><tr><th scope=\"row\">How many</th><td>3</td><td>A set of examples</td><td>Thousands</td></tr><tr><th scope=\"row\">Focus</th><td>One complete job each</td><td>Examples + document skills</td><td>Varies widely</td></tr><tr><th scope=\"row\">Licence</th><td>MIT (+ bundled licences)</td><td>Many Apache 2.0</td><td>Varies</td></tr><tr><th scope=\"row\">Install</th><td><code>/plugin</code> or copy folder</td><td><code>/plugin</code> marketplace</td><td>Varies</td></tr><tr><th scope=\"row\">Repo checks</th><td>Validator on every push</td><td>&mdash;</td><td>Varies</td></tr><tr><th scope=\"row\">Stated purpose</th><td>Finished, checked output</td><td>Demonstration, education</td><td>Varies</td></tr></tbody></table></div><p>A dash means we are not making a claim about it.</p><h2>Where Anthropic&rsquo;s repo is stronger</h2><ul><li><strong>It comes from the people who make Claude.</strong> The skills show how the format is meant to be used, which makes them the best place to learn.</li><li><strong>Broad document coverage.</strong> docx, pdf, pptx and xlsx skills cover everyday office files in a general way, not just one kind of document.</li><li><strong>Trust and reach.</strong> Far more people use and read them than ours.</li></ul><p>And community skills win on sheer range. Whatever niche you need, someone may have written a skill for it.</p><h2>Where ours are different</h2><p><strong>A whole job, not a building block.</strong> Project Report does not just write a .docx; it produces a college report as Word and PDF with a checked logo from Wikimedia Commons, an index with page numbers and a teacher&rsquo;s signature column, and a border on every page. Then it reads the page numbers back from Word so the index matches.</p><p><strong>Checks built in.</strong> Fish Video Skill ends with QA after mastering the mix to &minus;14 LUFS. Scroll Motion Graphics is verified at 8 widths from 360 to 1920 pixels. The checking is part of the method.</p><p><strong>Tools, not only text.</strong> Each skill folder carries its own <code>scripts/</code>, <code>references/</code> and <code>assets/</code>. That is why we ask you to keep the folder whole.</p><p><strong>A strict repo.</strong> <code>scripts/validate_skills.py</code> runs on every push and checks frontmatter, licences, the catalogue listing, secrets and file sizes.</p><h2>Where ours are behind</h2><p>Three skills is a short list. They are narrow on purpose: if you need a general Excel or PowerPoint skill, Anthropic&rsquo;s repo or the community has it and we do not. Our skills are also young releases (v1.0.0, v1.0.0 and v2.1.0), with far fewer users to find bugs than the popular ones.</p><h2>Who should pick what</h2><ul><li>You are learning how skills work, or want general document skills: <strong>anthropics/skills</strong>.</li><li>You need something niche: search the <strong>community</strong>, and read before you install.</li><li>You need a finished short video, a scroll-driven motion page, or a college project report, and want the agent to check its work: <strong>ImuTechz Skills</strong>.</li></ul><p>They mix well. You can add both marketplaces to Claude Code and use whichever fits the job in front of you.</p><p>For the full tour of our three skills, read <a href=\"/blog-skills\">the Skills we ship brief</a>.</p><p class=\"bp-note\">This comparison is our own view as of Dec 2026. Claude, Claude Code and anthropics/skills belong to Anthropic; other names belong to their owners.</p>"
+    }
+  ]
+}

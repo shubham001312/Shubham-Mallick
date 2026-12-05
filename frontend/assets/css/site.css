@@ -1006,3 +1006,13 @@ button.nav-now { font: inherit; color: inherit; background: none; cursor: pointe
   .bp-pair .bp-fig:first-child img { max-width: 300px; }
   .bp-body > p, .bp-body li { font-size: 16.5px; }
 }
+
+/* ---------- blog index: one card per track ---------- */
+.bl-sub { margin: calc(-1 * clamp(14px, 2.4vw, 30px)) 0 clamp(24px, 3vw, 36px); max-width: 60ch; color: var(--fg-m); font-size: 17px; line-height: 1.6; }
+.bl-track .bl-t a { text-decoration: none; transition: color 0.25s; }
+.bl-track .bl-t a:hover { color: var(--or); }
+.bl-track .bl-t a::after { content: ""; }
+.bl-pair { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.bl-pair a { font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; padding: 9px 14px; border: 1px solid var(--line-s); border-radius: 999px; text-decoration: none; color: var(--fg); transition: background 0.25s, border-color 0.25s, color 0.25s; }
+.bl-pair a:hover { background: var(--tint); border-color: var(--tint-s); color: var(--or); }
+@media (min-width: 1180px) { .bl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .bl-t { font-size: 24px; } }

@@ -1,0 +1,72 @@
+{
+  "key": "chhayataru",
+  "name": "ChhayaTaru Cafe",
+  "posts": [
+    {
+      "slug": "blog-chhayataru",
+      "title": "ChhayaTaru Cafe: a bilingual website for a Howrah coffee house",
+      "seo_title": "ChhayaTaru Cafe website — Shibpur, Howrah | Shubham Mallick",
+      "desc": "The ChhayaTaru Cafe website for a Shibpur, Howrah coffee house: menu, gallery, story, table booking and directions, in Bengali and English, on Next.js.",
+      "kicker": "Personal · Client site · Web · 5 Dec 2026",
+      "keywords": "chhayataru cafe, chhayataru shibpur, cafe in shibpur howrah, howrah coffee house, cafe website next.js, bilingual bengali english website, restaurant website india",
+      "excerpt": "A fast, bilingual website for ChhayaTaru, a coffee house in Shibpur, Howrah: menu, gallery, the cafe's story, table booking and directions.",
+      "read": "3 min read",
+      "h1a": "A website for a cafe",
+      "h1b": "in Shibpur, Howrah.",
+      "lede": "ChhayaTaru is a coffee house in Shibpur, Howrah. I built its website: a fast, bilingual Next.js site with the menu, a gallery of the interiors, the cafe's story, online table booking and directions.",
+      "acts": [
+        {
+          "label": "Cafe site vs Google & Zomato →",
+          "href": "/blog-chhayataru-vs-google-zomato-instagram",
+          "primary": true
+        },
+        {
+          "label": "My GitHub ↗",
+          "href": "https://github.com/shubham001312",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-coffee-house.jpg",
+        "alt": "Tables and diners inside the Indian Coffee House on College Street, Kolkata",
+        "caption": "The Indian Coffee House on College Street, Kolkata, not ChhayaTaru. Photo: Chopr, CC BY 2.0, via Wikimedia Commons",
+        "w": 1280,
+        "h": 960
+      },
+      "body": "<p class=\"bp-lead\">ChhayaTaru is a coffee house in Shibpur, Howrah, and I built its website. The brief was simple to say and harder to do well: show the menu, show the room, tell the cafe&rsquo;s story, let people book a table and find their way there, in both Bengali and English.</p><h2>The cafe</h2><p>ChhayaTaru already had something many new websites never get: people who like it. The cafe holds a 4.7&#9733; rating on Google from more than 500 reviews. That rating belongs to the cafe and the people who run it, not to the website. The site&rsquo;s job was to give that reputation a proper home of its own.</p><h2>What the site does</h2><ul><li><strong>Menu</strong> &mdash; the full menu, readable on a phone, so people can decide before they arrive.</li><li><strong>Gallery</strong> &mdash; photos of the interiors, because the room is part of why people choose a cafe.</li><li><strong>The story</strong> &mdash; a page about the cafe itself, in its own words.</li><li><strong>Table booking</strong> &mdash; an online booking flow, so a table can be requested without a phone call.</li><li><strong>Directions</strong> &mdash; how to find the cafe in Shibpur.</li></ul><h2>Bengali and English</h2><p>The copy is bilingual, Bengali and English. A neighbourhood cafe in Howrah serves people who are more comfortable in one language or the other, and many who switch between both in the same sentence. Writing the site in both is a small act of respect for the people who actually walk in.</p><p>It also changes who can find the site. A page that exists in two languages can meet people in whichever language they type their search in.</p><h2>How I built it</h2><p>The site is built with Next.js and React, styled with Tailwind CSS, and deployed on Vercel. Images are rendered on the server, which matters for a cafe site more than for most: it is mostly pictures, and most visitors arrive on a phone, often on mobile data.</p><ul><li><strong>Next.js</strong> handles routing and rendering, so pages arrive ready to read.</li><li><strong>Server-rendered images</strong> keep the gallery from slowing the first view.</li><li><strong>Tailwind CSS</strong> keeps the styling consistent across the menu, gallery and booking pages.</li><li><strong>Vercel</strong> hosts it, with deploys straight from the code.</li></ul><p>The aim was a site that feels as warm as the cafe but loads fast, because a slow page loses a hungry visitor quickly.</p><h2>Why a cafe needs its own site</h2><p>Most people will still find ChhayaTaru on Google Maps or Instagram first. The website does not replace those. It is the one place the cafe fully controls: the full menu and story, booking without a middleman, in its own two languages. It is also the hub that links the rest together. That is the honest scope of this project: not a marketing campaign, just a clear, quick, bilingual home on the web for a place people already enjoy. I wrote a separate post on the bigger question: <a href=\"/blog-chhayataru-vs-google-zomato-instagram\">a cafe website vs Google, Zomato and Instagram</a>.</p><h2>Status</h2><p>The site was built and deployed on Vercel. The deployment is returning an error at the moment, so I am describing it from my own project notes rather than linking you to a page that will not load. I was the developer; the cafe, its menu, its photos and its reviews are its own.</p><p class=\"bp-note\">ChhayaTaru&rsquo;s 4.7&#9733; Google rating (500+ reviews) is the cafe&rsquo;s, not the website&rsquo;s. The photo shows the Indian Coffee House in Kolkata, not ChhayaTaru. The deployment is down at the moment. See the <a href=\"/blog-chhayataru-vs-google-zomato-instagram\">comparison post</a>.</p>"
+    },
+    {
+      "slug": "blog-chhayataru-vs-google-zomato-instagram",
+      "title": "A cafe's own website vs Google, Zomato and Instagram",
+      "seo_title": "Cafe website vs Google, Zomato & Instagram | Shubham Mallick",
+      "desc": "Does a small cafe still need its own website? ChhayaTaru's site compared with Google Business Profile, Zomato and Swiggy listings, and Instagram for discovery.",
+      "kicker": "Personal · Client site · Comparison · 5 Dec 2026",
+      "keywords": "does a cafe need a website, cafe website vs instagram, google business profile for cafe, zomato listing vs own website, restaurant website india, cafe marketing howrah, chhayataru cafe",
+      "excerpt": "Google, Zomato, Swiggy and Instagram are where people find cafes. So what does a cafe's own website add? A fair look, using the ChhayaTaru site I built.",
+      "read": "3 min read",
+      "h1a": "Does a cafe still need",
+      "h1b": "its own website?",
+      "lede": "People find cafes on Google Maps, food apps and Instagram. I built a website for ChhayaTaru, a coffee house in Shibpur, Howrah, so here is an honest look at what a cafe's own site adds, and what it does not.",
+      "acts": [
+        {
+          "label": "Read the ChhayaTaru brief →",
+          "href": "/blog-chhayataru",
+          "primary": true
+        },
+        {
+          "label": "My GitHub ↗",
+          "href": "https://github.com/shubham001312",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-coffee-house.jpg",
+        "alt": "Tables and diners inside the Indian Coffee House on College Street, Kolkata",
+        "caption": "The Indian Coffee House on College Street, Kolkata, not ChhayaTaru. Photo: Chopr, CC BY 2.0, via Wikimedia Commons",
+        "w": 1280,
+        "h": 960
+      },
+      "body": "<p class=\"bp-lead\">A cafe&rsquo;s own website is not where most people will find it first. Google, Zomato, Swiggy and Instagram usually do that job better. What the website adds is control: its own domain, the full menu and story, booking without commission, and a hub that ties every other listing together.</p><h2>The field</h2><ul><li><strong>Google Business Profile</strong> &mdash; the listing behind Google Maps and search: location, hours, reviews and directions.</li><li><strong>Zomato and Swiggy</strong> &mdash; food platform listings with menus and ordering, where the platform takes a commission on orders.</li><li><strong>Instagram</strong> &mdash; visual discovery: photos, reels and word of mouth.</li><li><strong>The cafe&rsquo;s own website</strong> &mdash; in ChhayaTaru&rsquo;s case, a Next.js site with the menu, a gallery, the story, table booking and directions, in Bengali and English.</li></ul><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Own website</th><th scope=\"col\">Google Business Profile</th><th scope=\"col\">Zomato / Swiggy</th><th scope=\"col\">Instagram</th></tr></thead><tbody><tr><th scope=\"row\">Best at</th><td>Full story, direct booking</td><td>Being found nearby</td><td>Ordering, menus</td><td>Visual discovery</td></tr><tr><th scope=\"row\">Who controls it</th><td>The cafe</td><td>Google&rsquo;s format</td><td>The platform</td><td>Instagram&rsquo;s feed</td></tr><tr><th scope=\"row\">Menu</th><td>Full, as the cafe wants</td><td>Photos or a link</td><td>Yes, for ordering</td><td>In posts</td></tr><tr><th scope=\"row\">Booking / orders</th><td>Direct, no commission</td><td>Links out</td><td>Commission on orders</td><td>Via messages</td></tr><tr><th scope=\"row\">Reviews</th><td>Links to them</td><td>Yes, central</td><td>Yes</td><td>Comments</td></tr><tr><th scope=\"row\">Language</th><td>Bengali + English</td><td>Platform default</td><td>Platform default</td><td>Whatever you post</td></tr><tr><th scope=\"row\">Effort to keep fresh</th><td>Needs updating</td><td>Low</td><td>Medium</td><td>High, ongoing</td></tr></tbody></table></div><h2>Where the website is behind</h2><ul><li><strong>Discovery.</strong> Someone searching &ldquo;cafe near me&rdquo; will usually meet the Google listing first. A new website has to earn its search ranking.</li><li><strong>Reviews.</strong> Google is where reviews live. ChhayaTaru&rsquo;s 4.7&#9733; from 500+ reviews is on Google, and that is the cafe&rsquo;s achievement, not the website&rsquo;s.</li><li><strong>Delivery.</strong> If people want food at home, Zomato and Swiggy bring the riders and the app habit. A website alone does not.</li><li><strong>Reach.</strong> Instagram puts a cafe in front of people who were not looking for it. A website only reaches people who arrive.</li><li><strong>Upkeep.</strong> A website needs someone to update the menu and photos. A listing that is out of date can still be found; a stale site looks abandoned.</li></ul><h2>Where it is different</h2><ul><li><strong>Its own address.</strong> A website can live on the cafe&rsquo;s own domain, not as a page inside someone else&rsquo;s app.</li><li><strong>The full story.</strong> Menu, interiors and the cafe&rsquo;s own words, laid out the way the cafe wants.</li><li><strong>Direct booking.</strong> A table booking goes straight to the cafe, with no platform in between.</li><li><strong>Bilingual.</strong> ChhayaTaru&rsquo;s site speaks Bengali and English, chosen by the cafe, not by a platform.</li><li><strong>A hub.</strong> One link that points to the Google listing, the reviews, the directions and the social pages.</li></ul><p>On the technical side, I built it on Next.js with server-rendered images and Tailwind CSS, deployed on Vercel, so the gallery does not slow down the first view on a phone.</p><h2>Who should do what</h2><ul><li><strong>Every cafe:</strong> keep the Google Business Profile complete and current. It is the front door.</li><li><strong>Cafes that deliver:</strong> Zomato and Swiggy listings bring orders, at a commission.</li><li><strong>Cafes with a look:</strong> Instagram shows the room better than any listing.</li><li><strong>Cafes with a story and a regular crowd:</strong> a website gives them one place they own, for the menu, bookings and the language they speak.</li></ul><h2>The honest answer</h2><p>A website complements Google and Instagram; it does not replace them. For a cafe like ChhayaTaru, the site works best at the centre, with the listings pointing in. The deployment is returning an error at the moment, which is itself a lesson: a site you own also needs someone to keep it running.</p><p>For what the ChhayaTaru site contains and how I built it, read the <a href=\"/blog-chhayataru\">ChhayaTaru brief</a>.</p><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept to general, widely known facts. Google, Zomato, Swiggy and Instagram are trademarks of their owners. The photo shows the Indian Coffee House in Kolkata, not ChhayaTaru. Back to the <a href=\"/blog-chhayataru\">brief</a>.</p>"
+    }
+  ]
+}

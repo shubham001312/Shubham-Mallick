@@ -1,0 +1,72 @@
+{
+  "key": "cuetai",
+  "name": "CUET AI",
+  "posts": [
+    {
+      "slug": "blog-cuetai",
+      "title": "CUET AI: an official-link-first assistant for CUET UG aspirants",
+      "seo_title": "CUET AI — official-link-first CUET UG assistant | Shubham Mallick",
+      "desc": "CUET AI is a CUET UG assistant that answers from official links first, built on Google Gemini with rate limits and bounded context to stay cheap to run.",
+      "kicker": "Personal project · Education AI · 5 Dec 2026",
+      "keywords": "CUET AI, CUET UG assistant, CUET UG chatbot, CUET UG doubts, Gemini chatbot for students, CUET official notices, AI for CUET preparation, NTA CUET questions",
+      "excerpt": "A browser assistant for CUET UG aspirants that points to official sources first, built on Gemini with tight limits so it stays cheap. Always verify on the NTA site.",
+      "h1a": "CUET AI: official links",
+      "h1b": "first, answers second.",
+      "lede": "CUET AI is a small assistant I built for CUET UG aspirants. It leads with official links instead of guesses, and keeps strict limits so it stays cheap to run.",
+      "acts": [
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/cuet-ai",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "CUET AI vs chatbots →",
+          "href": "/blog-cuetai-vs-chatbots-coaching"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-exam-hall.jpg",
+        "alt": "Students gathered outside an examination centre in Howrah, West Bengal",
+        "w": 1280,
+        "h": 960,
+        "caption": "Students at the West Bengal Joint Entrance Examination centre in Howrah, 2011 (not a CUET exam, and not the app). Photo: Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons."
+      },
+      "body": "<p class=\"bp-lead\">CUET AI is a browser assistant for students preparing for CUET UG, built around one idea: official links first. Instead of answering from memory and hoping it is right, it points students to the official source and answers from there, with tight limits so it stays cheap to run.</p><h2>Why it exists</h2><p>CUET UG, the Common University Entrance Test, is the exam many students in India take for undergraduate admissions. The questions aspirants ask are often about facts that change: dates, eligibility, subject choices, notices. General chatbots can answer these questions fluently and still be confidently wrong, because they may be working from old information.</p><p>I wanted an assistant that behaves more like a careful senior who says &ldquo;here is the official page, and here is what it says&rdquo; than one that sounds sure of itself. That is what the README calls <em>official-link-first answers</em>.</p><p><strong>Always verify.</strong> Dates, eligibility rules and notices come from the National Testing Agency (NTA). Whatever any assistant tells you, CUET AI included, check it on the <a href=\"https://nta.ac.in\" target=\"_blank\" rel=\"noopener\">official NTA website</a> before you act on it.</p><h2>How it works</h2><ul><li><strong>Official links first.</strong> Answers start by pointing the student to official sources, so they can read the real notice themselves.</li><li><strong>Google Gemini under the hood.</strong> The default model is <code>gemini-2.5-flash-lite</code>, with fallback models if the default is unavailable.</li><li><strong>A server-side key.</strong> The API key lives on the server, never in the browser, so students do not need their own key and the key is not exposed in the page.</li></ul><h2>Built to stay free and cheap</h2><p>An assistant that calls a paid model on every message can get expensive quickly if it is left open. CUET AI keeps that in check with limits set through environment variables:</p><ul><li><strong>Rate limiting</strong>: a maximum number of requests within a time window.</li><li><strong>Bounded context</strong>: only a set number of recent messages are sent with each question.</li><li><strong>Capped output</strong>: a maximum number of output tokens per answer.</li></ul><p>Short context and short answers also suit the job. Most CUET questions need a clear answer and a link, not an essay.</p><h2>What&rsquo;s inside</h2><p>The project is deliberately small. It runs on Hugging Face Spaces using the Docker SDK, serving on port 7860, and it needs no third-party Python packages. Fewer dependencies means less to break, less to update and an easier time for anyone reading the code on GitHub.</p><h2>Status and limits</h2><p>CUET AI is a personal project. The code is public, but there is no public URL listed for it right now, so the way to try it is to run your own copy from the repository with your own Gemini key.</p><ul><li>It is an assistant, not an authority. The official NTA notices are the authority.</li><li>Like any language-model tool, it can make mistakes, which is exactly why it leads with official links.</li><li>The limits that keep it cheap also mean it gives short answers and does not remember long conversations.</li></ul><p>How does this compare with asking ChatGPT, joining a coaching institute or reading the NTA site directly? I wrote that up in <a href=\"/blog-cuetai-vs-chatbots-coaching\">CUET AI vs chatbots, coaching and the official site</a>.</p><p class=\"bp-note\">CUET AI is a personal project and is not affiliated with the NTA. Verify every date and rule on the official NTA website. The photo shows students at a West Bengal JEE centre in 2011, not a CUET exam. Photo: Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons.</p>",
+      "read": "3 min read"
+    },
+    {
+      "slug": "blog-cuetai-vs-chatbots-coaching",
+      "title": "CUET AI vs ChatGPT, coaching and the official NTA site",
+      "seo_title": "CUET AI vs ChatGPT, coaching and NTA site | Shubham Mallick",
+      "desc": "CUET AI vs ChatGPT, the Gemini app, coaching institutes and the official NTA website: where CUET UG aspirants should get answers, and why to verify.",
+      "kicker": "Personal project · Comparison · 5 Dec 2026",
+      "keywords": "CUET AI vs ChatGPT, ChatGPT for CUET, best way to prepare CUET UG, CUET coaching vs self study, NTA CUET official website, CUET UG doubts, AI for CUET",
+      "excerpt": "Where should CUET UG aspirants get answers? A fair look at my assistant next to general chatbots, coaching and YouTube, and the official NTA website.",
+      "h1a": "CUET AI vs chatbots,",
+      "h1b": "coaching and the NTA.",
+      "lede": "CUET UG aspirants have four common places to ask a question. This post compares them fairly, says where my CUET AI falls short, and why the official NTA site always has the last word.",
+      "acts": [
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/cuet-ai",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Read the CUET AI brief →",
+          "href": "/blog-cuetai"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-exam-hall.jpg",
+        "alt": "Students gathered outside an examination centre in Howrah, West Bengal",
+        "w": 1280,
+        "h": 960,
+        "caption": "Students at the West Bengal Joint Entrance Examination centre in Howrah, 2011 (not a CUET exam, and not the app). Photo: Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons."
+      },
+      "body": "<p class=\"bp-lead\">When CUET UG aspirants have a question, they usually ask a general chatbot, a coaching teacher or a YouTube channel, or they dig through the official NTA website. CUET AI tries to sit in between: answers that start from official links, kept short and cheap. Here is a fair look at all four.</p><p><strong>Always verify.</strong> Dates, eligibility rules and notices come from the National Testing Agency (NTA). Whatever any assistant tells you, CUET AI included, check it on the <a href=\"https://nta.ac.in\" target=\"_blank\" rel=\"noopener\">official NTA website</a> before you act on it.</p><h2>The field</h2><ul><li><strong>General chatbots</strong>, such as ChatGPT or the Gemini app, answer almost anything in fluent language. On exam dates and rules, they can be confidently wrong.</li><li><strong>Coaching institutes and YouTube channels</strong> explain the exam, teach the syllabus and give strategy, with real people behind them.</li><li><strong>The official NTA website</strong> is where notices, dates and rules are published. It is the authority, but it can be dense to read.</li><li><strong>CUET AI</strong> is my browser assistant built on Google Gemini (<code>gemini-2.5-flash-lite</code> by default, with fallbacks) that leads with official links.</li></ul><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">CUET AI</th><th scope=\"col\">General chatbots</th><th scope=\"col\">Coaching / YouTube</th><th scope=\"col\">Official NTA site</th></tr></thead><tbody><tr><th scope=\"row\">Starts from</th><td>Official links</td><td>Model&rsquo;s own knowledge</td><td>Teacher&rsquo;s experience</td><td>The source itself</td></tr><tr><th scope=\"row\">Up to date</th><td>As current as the links</td><td>Can be out of date</td><td>Depends on the teacher</td><td>Authoritative</td></tr><tr><th scope=\"row\">Ease of reading</th><td>Short answers</td><td>Fluent answers</td><td>Explained for you</td><td>Dense notices</td></tr><tr><th scope=\"row\">Teaching / prep</th><td>No</td><td>Some</td><td>Yes, structured</td><td>No</td></tr><tr><th scope=\"row\">Cost to student</th><td>Free to self-host</td><td>Free tiers exist</td><td>Often paid</td><td>Free</td></tr><tr><th scope=\"row\">Risk</th><td>Can still err</td><td>Confidently wrong</td><td>Varies by source</td><td>Lowest</td></tr><tr><th scope=\"row\">Maturity</th><td>Personal project</td><td>Mature products</td><td>Established</td><td>Official</td></tr></tbody></table></div><h2>Where CUET AI is behind</h2><ul><li><strong>Against the official site:</strong> CUET AI is never more correct than the NTA. It is a guide to the source, not a replacement for it.</li><li><strong>Against coaching and YouTube:</strong> it does not teach. It will not build a study plan, explain a chapter in depth or mark your mock test the way a good teacher does.</li><li><strong>Against general chatbots:</strong> they are mature, polished products with far more capability. CUET AI uses one of those model families underneath and keeps answers short by design.</li><li><strong>Availability:</strong> there is no public URL listed right now. To use it you run your own copy from the repository, on Hugging Face Spaces (Docker SDK, port 7860) or similar, with your own key.</li></ul><h2>Where it is different</h2><ul><li><strong>Official-link-first.</strong> The main difference from a general chatbot is the habit of sending students to the official source before anything else, so a wrong answer is easy to catch.</li><li><strong>Focused on one exam.</strong> It is built for CUET UG questions, not everything.</li><li><strong>Tight, explicit limits.</strong> Rate limiting, a bounded number of context messages and a cap on output tokens are all set by environment variables, which keeps running costs low.</li><li><strong>A server-side key</strong>, so students need no account or key of their own on a hosted copy.</li><li><strong>Tiny footprint.</strong> No third-party Python packages, so it is simple to read, run and audit.</li></ul><h2>Who should pick what</h2><ul><li><strong>You need a date, rule or notice:</strong> go straight to the official NTA website. This is the one step you should never skip.</li><li><strong>You need teaching, practice and strategy:</strong> a good coaching institute or a trusted YouTube channel.</li><li><strong>You want quick help on general topics:</strong> a general chatbot, as long as you double-check exam facts.</li><li><strong>You want a quick pointer to the right official page, or you are a developer building a careful, low-cost exam assistant:</strong> CUET AI. The <a href=\"/blog-cuetai\">CUET AI brief</a> explains how it works.</li></ul><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept general on purpose. ChatGPT, Gemini and other names are trademarks of their owners. CUET AI is a personal project, not affiliated with the NTA; always verify on the official NTA website. Photo of a 2011 West Bengal JEE centre, not CUET. Photo: Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons. Back to the <a href=\"/blog-cuetai\">brief</a>.</p>",
+      "read": "3 min read"
+    }
+  ]
+}

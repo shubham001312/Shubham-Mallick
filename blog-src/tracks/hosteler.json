@@ -1,0 +1,72 @@
+{
+  "key": "hosteler",
+  "name": "Hosteler",
+  "posts": [
+    {
+      "slug": "blog-hosteler",
+      "title": "Hosteler: an online shop built around hostel life",
+      "seo_title": "Hosteler — e-commerce for hostel students | Shubham Mallick",
+      "desc": "Hosteler was an e-commerce platform for hostel students: essentials, snacks and dorm gear, student prices and free pan-India delivery. What I built and learned.",
+      "kicker": "Personal · E-commerce · 5 Dec 2026",
+      "keywords": "hosteler, hosteler india, hostel essentials online, e-commerce for hostel students, student discount shop india, dorm essentials india, next.js e-commerce project, shubham mallick hosteler",
+      "excerpt": "An online shop for hostel students, with student pricing and free delivery across India. I built it and ran it from August to October 2026. Here is what it was and what it taught me.",
+      "read": "3 min read",
+      "h1a": "A shop for hostel life,",
+      "h1b": "and what it taught me.",
+      "lede": "Hosteler was an e-commerce platform built around one customer: the student living in a hostel. I built it, ran it as Founder & MD of Hosteler India from August to October 2026, and the venture has now concluded.",
+      "acts": [
+        {
+          "label": "Hosteler vs Flipkart & Blinkit →",
+          "href": "/blog-hosteler-vs-flipkart-blinkit",
+          "primary": true
+        },
+        {
+          "label": "My GitHub ↗",
+          "href": "https://github.com/shubham001312",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-hostel-room.jpg",
+        "alt": "A shared student hostel room with beds, desks and shelves",
+        "caption": "A typical hostel room (this one is at IIT Bombay), not a Hosteler customer photo. Photo: Prateek Karandikar, CC BY-SA 4.0, via Wikimedia Commons",
+        "w": 1280,
+        "h": 960
+      },
+      "body": "<p class=\"bp-lead\">Hosteler was an online shop for hostel students: hostel essentials, snacks and dorm gear, with student-discount pricing and free delivery across India. I was its creator and full-stack developer, and Founder &amp; MD of Hosteler India from August to October 2026. The venture has concluded, and this post is an honest record of what it was.</p><h2>Why a shop just for hostels</h2><p>Big online stores sell everything to everyone. That is their strength, but it also means a student setting up a hostel room has to search, filter and compare across a huge catalogue to find a handful of ordinary things.</p><p>Hosteler tried the opposite. Instead of a catalogue for everyone, it was a catalogue for one kind of life: a small shared room, a tight budget and a long list of small needs. The idea was curation, not range.</p><h2>What was inside</h2><ul><li><strong>A hostel-essentials catalogue</strong> &mdash; essentials, snacks and dorm gear, grouped around hostel life rather than generic departments.</li><li><strong>Cart and wishlist</strong> &mdash; the standard shopping flows, so you could save things for later and check out when ready.</li><li><strong>Student-discount pricing</strong> &mdash; prices pitched at people living on a student budget.</li><li><strong>Free pan-India delivery</strong> &mdash; no delivery fee, wherever the hostel was.</li><li><strong>Web Solutions</strong> &mdash; a second arm that built websites for small businesses.</li></ul><p>The Web Solutions side mattered more than it sounds. It turned the same skills behind the shop into work for other people, and the domain also hosted other projects: the live build of Learnify, a team project I led as developer, sat at <code>learnify.hosteler.shop</code>.</p><h2>How I built it</h2><p>The stack was Next.js and React on the front end, Node.js with REST APIs behind it, PostgreSQL for data, and Vercel for deployment. My part covered three things:</p><ul><li><strong>The data model</strong> &mdash; how products, carts, wishlists and orders relate to each other in PostgreSQL.</li><li><strong>The checkout and REST flows</strong> &mdash; the path from browsing to a placed order, and the API calls that carry it.</li><li><strong>Deployment</strong> &mdash; getting the whole thing running on Vercel.</li></ul><p>None of that is unusual for an online shop, and that was the point. The stack was chosen to be ordinary and well documented, so the effort could go into the catalogue and the student-facing details.</p><h2>Status: concluded</h2><p>Hosteler India ran from August to October 2026 and has concluded. The site, <code>hosteler.shop</code>, is offline at the moment. I am not going to dress that up: it was a real attempt, it ended, and I would rather write down what I learned than pretend it is still running.</p><h2>What I took from it</h2><p>The biggest lesson is that an online store is mostly not code. The website was the part I could control best. The hard part for a small shop is logistics and margins, especially when your customers can open a giant marketplace or a ten-minute delivery app in the same minute.</p><p>Free delivery across India is a strong promise to a student and a heavy one for a small seller. Student pricing is the same: it helps the customer and squeezes the shop. A focused idea can win attention, but it has to survive the numbers behind every order.</p><p>I also learned that building the full path myself, from data model to checkout to deployment, makes you see the whole system at once. That habit carried into everything I have built since, including the work I now do at ImuTechz.</p><p>If you want to see how Hosteler stood against the big names, I wrote a separate, fair comparison: <a href=\"/blog-hosteler-vs-flipkart-blinkit\">Hosteler vs Amazon, Flipkart and Blinkit</a>.</p><p class=\"bp-note\">Hosteler concluded in October 2026 and hosteler.shop is offline at the moment. The photo shows a hostel room at IIT Bombay, not a Hosteler customer. Read the comparison: <a href=\"/blog-hosteler-vs-flipkart-blinkit\">Hosteler vs Flipkart &amp; Blinkit</a>.</p>"
+    },
+    {
+      "slug": "blog-hosteler-vs-flipkart-blinkit",
+      "title": "Hosteler vs Amazon, Flipkart and Blinkit: a fair look",
+      "seo_title": "Hosteler vs Amazon, Flipkart & Blinkit | Shubham Mallick",
+      "desc": "Hosteler, a student e-commerce shop, side by side with Amazon India, Flipkart and quick commerce apps like Blinkit and Zepto: where it was behind and different.",
+      "kicker": "Personal · E-commerce · Comparison · 5 Dec 2026",
+      "keywords": "hosteler vs flipkart, hosteler vs amazon, student shopping india, hostel essentials delivery, blinkit vs zepto vs instamart, quick commerce vs marketplace, niche e-commerce india",
+      "excerpt": "A small shop for hostel students against India's giant marketplaces and ten-minute apps. An honest side-by-side, including why the small shop had the harder job.",
+      "read": "4 min read",
+      "h1a": "A hostel shop against",
+      "h1b": "India's biggest stores.",
+      "lede": "Hosteler was a focused shop for hostel students. Amazon India and Flipkart sell almost everything, and Blinkit, Zepto and Swiggy Instamart deliver in minutes. Here is a fair look at how they compare.",
+      "acts": [
+        {
+          "label": "Read the Hosteler brief →",
+          "href": "/blog-hosteler",
+          "primary": true
+        },
+        {
+          "label": "My GitHub ↗",
+          "href": "https://github.com/shubham001312",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-hostel-room.jpg",
+        "alt": "A shared student hostel room with beds, desks and shelves",
+        "caption": "A typical hostel room (this one is at IIT Bombay), not a Hosteler customer photo. Photo: Prateek Karandikar, CC BY-SA 4.0, via Wikimedia Commons",
+        "w": 1280,
+        "h": 960
+      },
+      "body": "<p class=\"bp-lead\">Hosteler was never going to beat Amazon or Flipkart on range, or Blinkit on speed. Its bet was different: curate for hostel life, price for students, and deliver free across India. This post puts that bet next to the giants it shared a market with, and says plainly where it was behind.</p><h2>The field</h2><p>Students in India shop online in two broad ways today.</p><ul><li><strong>General marketplaces</strong> &mdash; Amazon India and Flipkart. Huge catalogues, many sellers, delivery to most of the country, usually in a matter of days.</li><li><strong>Quick commerce</strong> &mdash; Blinkit, Zepto and Swiggy Instamart. A smaller range of daily needs, shipped from nearby dark stores, often in around ten minutes in big cities.</li></ul><p>Hosteler sat in neither group. It was a single, curated shop for one audience, built by me and run as Hosteler India from August to October 2026.</p><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Hosteler</th><th scope=\"col\">Amazon / Flipkart</th><th scope=\"col\">Blinkit / Zepto / Instamart</th></tr></thead><tbody><tr><th scope=\"row\">What it is</th><td>Curated shop for hostel students</td><td>General marketplaces</td><td>Quick commerce apps</td></tr><tr><th scope=\"row\">Range</th><td>Essentials, snacks, dorm gear</td><td>Almost everything</td><td>Daily needs, groceries</td></tr><tr><th scope=\"row\">Delivery</th><td>Free, pan-India</td><td>Nationwide, usually days</td><td>~10 min in big cities</td></tr><tr><th scope=\"row\">How it ships</th><td>Small shop</td><td>Large logistics networks</td><td>Nearby dark stores</td></tr><tr><th scope=\"row\">Pricing angle</th><td>Student-discount pricing</td><td>Many sellers, frequent sales</td><td>Convenience first</td></tr><tr><th scope=\"row\">Built for</th><td>Hostel life</td><td>Everyone</td><td>Urgent, everyday needs</td></tr><tr><th scope=\"row\">Extras</th><td>Web Solutions for small businesses</td><td>Large seller ecosystems</td><td>Fast top-up shopping</td></tr><tr><th scope=\"row\">Status</th><td>Concluded (Oct 2026)</td><td>Operating</td><td>Operating</td></tr></tbody></table></div><h2>Where Hosteler was behind</h2><p>Almost everywhere that scale matters, and I want to be clear about that.</p><ul><li><strong>Range.</strong> A marketplace has more products than a small shop could ever list. If a student needed something outside the hostel catalogue, Hosteler had no answer.</li><li><strong>Speed.</strong> Quick commerce has trained city students to expect things in minutes. A small shop shipping across India cannot match that.</li><li><strong>Logistics.</strong> The giants run their own networks or dense store grids. A small shop depends on others, and every order costs more to move.</li><li><strong>Margins.</strong> Student pricing plus free delivery is generous to the customer and hard on the seller. Large players can absorb thin margins; a small one feels every rupee.</li><li><strong>Trust and habit.</strong> People already have these apps installed and accounts set up. A new shop has to earn that from zero.</li></ul><h2>Where it was different</h2><p>Hosteler&rsquo;s value was focus. Instead of searching a giant catalogue, a student saw a short list chosen for a hostel room. Pricing was pitched at a student budget, and delivery was free wherever the hostel was, not only in the big cities where quick commerce works.</p><p>It also had a second arm. Hosteler&rsquo;s Web Solutions built sites for small businesses, which is not something a shopping app does. That made it closer to a small, local operation than a retail platform.</p><p>Under the hood it was a full stack I built myself: Next.js and React, Node.js with REST APIs, PostgreSQL and Vercel. I designed the data model, the checkout and REST flows, and the deployment. That control is real, but it does not replace a warehouse.</p><h2>Who should pick what</h2><ul><li><strong>Need something today, in a big city?</strong> Quick commerce is built for that.</li><li><strong>Need the widest choice or a specific product?</strong> Amazon India or Flipkart.</li><li><strong>Want a curated, student-priced hostel kit?</strong> That was Hosteler&rsquo;s idea. It has concluded and the site is offline at the moment, so today the honest answer is one of the two above.</li></ul><h2>What I would tell someone trying this again</h2><p>Niche shops can win attention by being specific. Keeping them alive is a logistics and margin problem first, and a software problem second. Plan the cost of each delivery before promising it free, and decide early whether you are competing on range, speed or focus, because you cannot win all three against the giants.</p><p>For the full story of what Hosteler was and how I built it, read the <a href=\"/blog-hosteler\">Hosteler brief</a>.</p><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept to general, widely known facts about the other services. Amazon, Flipkart, Blinkit, Zepto and Swiggy Instamart are trademarks of their owners. Hosteler concluded in October 2026. Back to the <a href=\"/blog-hosteler\">Hosteler brief</a>.</p>"
+    }
+  ]
+}

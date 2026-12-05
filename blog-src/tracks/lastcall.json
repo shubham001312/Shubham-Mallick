@@ -1,0 +1,72 @@
+{
+  "key": "lastcall",
+  "name": "AI Engineer Roadmap Tracker",
+  "posts": [
+    {
+      "slug": "blog-lastcall",
+      "title": "AI Engineer Roadmap Tracker: 24 weeks, one local app",
+      "seo_title": "AI Engineer Roadmap Tracker (lastcall) | Shubham Mallick",
+      "desc": "A local AI engineer roadmap tracker: a 24-week, 168-day plan with streaks, a Pomodoro timer, a focus heatmap and job checklist, built on FastAPI and Streamlit.",
+      "kicker": "Personal · Learning · Python · 5 Dec 2026",
+      "keywords": "ai engineer roadmap tracker, 24 week ai roadmap, study tracker python, fastapi streamlit project, pomodoro study tracker, job application checklist, local study planner",
+      "excerpt": "A 24-week, 168-day roadmap tracker that runs on your own machine: streaks, a Pomodoro timer, a focus heatmap, notes and a job-hunt checklist, saved to a JSON file.",
+      "read": "3 min read",
+      "h1a": "A 168-day plan,",
+      "h1b": "tracked on your own machine.",
+      "lede": "The AI Engineer Roadmap Tracker, in a repo I called lastcall, turns a fixed 24-week plan into a daily habit. It runs locally with a FastAPI backend and a Streamlit front end, and keeps your data in one JSON file you own.",
+      "acts": [
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/lastcall",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Tracker vs Forest & Habitica →",
+          "href": "/blog-lastcall-vs-forest-habitica"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-study-desk.jpg",
+        "alt": "A person studying at a desk with a laptop and notes",
+        "caption": "Someone studying at a desk with a laptop; a stock photo, not the app. Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+        "w": 1280,
+        "h": 853
+      },
+      "body": "<p class=\"bp-lead\">The AI Engineer Roadmap Tracker is a small local app for one job: getting through a 24-week, 168-day roadmap without losing the thread. It puts the plan, your progress, a focus timer and a job-hunt checklist in one place, and saves everything to a JSON file on your machine.</p><h2>Why one more tracker</h2><p>A roadmap on its own is a list. What makes it work is showing up every day, knowing where you are, and having somewhere to put the notes and links you collect along the way. Most people split that across a to-do app, a timer, a notes app and a spreadsheet of job applications.</p><p>I wanted all of it in one window, tied to the plan, with no account and no cloud. The repo is called <code>lastcall</code>; the app inside it is the AI Engineer Roadmap Tracker.</p><h2>What is inside</h2><ul><li><strong>The roadmap</strong> &mdash; a fixed 24-week, 168-day plan, one day at a time.</li><li><strong>Progress stats and streaks</strong> &mdash; how far you are, and how many days in a row you have kept going.</li><li><strong>A Pomodoro timer</strong> &mdash; focused blocks of work with breaks in between.</li><li><strong>A focus heatmap</strong> &mdash; a picture of when you actually put the time in.</li><li><strong>Notes</strong> &mdash; for what you learn as you go.</li><li><strong>A job-application checklist</strong> &mdash; because the plan ends with looking for work.</li><li><strong>A resource vault</strong> &mdash; somewhere to keep the links and material worth returning to.</li><li><strong>JSON export and import</strong> &mdash; take your data with you, or restore it.</li></ul><p>The interface uses a glassmorphism style.</p><h2>How it is built</h2><p>The app has two halves. A <strong>FastAPI</strong> backend serves 10 API endpoints, such as <code>/api/roadmap</code> and <code>/api/progress/stats</code>. A <strong>Streamlit</strong> front end calls them and draws the interface. Data is kept in a JSON file, so there is no database to set up.</p><ul><li><code>backend/</code> &mdash; <code>main.py</code>, <code>models.py</code>, <code>database.py</code> and <code>roadmap_data.py</code>.</li><li><code>frontend/</code> &mdash; <code>app.py</code> and <code>styles.py</code>.</li></ul><p>Splitting it this way keeps the plan and the stats behind a plain API, so the front end could be swapped later without touching the data.</p><h2>Running it</h2><p>One command starts both halves:</p><div class=\"cmd-strip reveal\"><code><span class=\"p\">❯</span>python run.py</code><button class=\"cmd-copy\" data-copy=\"python run.py\" type=\"button\" data-tip=\"Copy\">Copy</button></div><p>The backend comes up on port 8000 and the Streamlit front end on port 8501. Open the front end in your browser and you are in.</p><h2>Who it is for</h2><p>It suits someone who is comfortable running a Python script, wants a fixed plan rather than designing their own, and likes to see the hours add up. If you want a phone app or a plan you build from scratch, other tools will fit better.</p><h2>Status and limits</h2><p>It runs locally only; there is no live site to visit. It is a single-user tool, the plan is fixed rather than something you design yourself, and a JSON file is simple storage, not a database built for many users. It is released under the MIT licence, so you are free to change the plan or the code.</p><p>If you would rather have a roadmap that runs entirely in the browser, I also built <a href=\"/blog-grbs\">GRBS</a>, a separate 20-phase AI engineer roadmap tracker. The two are different projects and both exist; pick the one that fits how you study.</p><p>For a fair look at how this compares with focus and habit apps, read <a href=\"/blog-lastcall-vs-forest-habitica\">the tracker vs Forest, Habitica and Pomodoro apps</a>.</p><p class=\"bp-note\">The AI Engineer Roadmap Tracker runs locally; there is no hosted version. The photo is a stock image of someone studying, not the app. See the <a href=\"/blog-lastcall-vs-forest-habitica\">comparison post</a>.</p>"
+    },
+    {
+      "slug": "blog-lastcall-vs-forest-habitica",
+      "title": "AI Engineer Roadmap Tracker vs Forest, Habitica and Pomodoro apps",
+      "seo_title": "Roadmap Tracker vs Forest & Habitica | Shubham Mallick",
+      "desc": "A local 24-week AI engineer roadmap tracker compared with Forest, Habitica, Pomodoro apps and roadmap sites: what each is best at and when to use which.",
+      "kicker": "Personal · Learning · Comparison · 5 Dec 2026",
+      "keywords": "forest app alternative, habitica alternative, pomodoro study app, study tracker for ai engineers, roadmap tracker vs habit app, local study tracker, focus timer for students",
+      "excerpt": "Focus apps help you sit down, habit apps help you come back, roadmap sites tell you what to learn. This local tracker tries to hold all three around one 24-week plan.",
+      "read": "3 min read",
+      "h1a": "Focus apps, habit apps,",
+      "h1b": "or one plan in one app?",
+      "lede": "Forest helps you focus, Habitica turns habits into a game, and roadmap sites tell you what to learn. My AI Engineer Roadmap Tracker puts a fixed plan, a timer and a job checklist in one local app. Here is how they compare.",
+      "acts": [
+        {
+          "label": "Read the tracker brief →",
+          "href": "/blog-lastcall",
+          "primary": true
+        },
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/lastcall",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-study-desk.jpg",
+        "alt": "A person studying at a desk with a laptop and notes",
+        "caption": "Someone studying at a desk with a laptop; a stock photo, not the app. Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+        "w": 1280,
+        "h": 853
+      },
+      "body": "<p class=\"bp-lead\">Studying for months needs three things: something to keep you focused, something to bring you back every day, and a plan for what to learn next. Most people use a different app for each. The AI Engineer Roadmap Tracker puts all three around one fixed 24-week plan, on your own machine, with your data in a JSON file.</p><h2>The field</h2><ul><li><strong>Forest</strong> &mdash; a focus timer that grows a virtual tree while you stay off your phone.</li><li><strong>Habitica</strong> &mdash; a habit tracker built like a role-playing game, where keeping habits levels up your character.</li><li><strong>Pomodoro apps</strong> &mdash; simple timers for focused work blocks and breaks; there are many of them.</li><li><strong>Roadmap sites</strong> &mdash; pages that lay out what to learn, in what order.</li><li><strong>The AI Engineer Roadmap Tracker</strong> &mdash; a FastAPI and Streamlit app with a 24-week, 168-day plan, streaks, a Pomodoro timer, a focus heatmap, notes, a resource vault and a job-application checklist.</li></ul><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Roadmap Tracker</th><th scope=\"col\">Forest</th><th scope=\"col\">Habitica</th><th scope=\"col\">Pomodoro apps</th></tr></thead><tbody><tr><th scope=\"row\">Main job</th><td>Follow one study plan</td><td>Stay focused</td><td>Build habits</td><td>Time work blocks</td></tr><tr><th scope=\"row\">Study plan</th><td>Fixed 24 weeks</td><td>None</td><td>You write tasks</td><td>None</td></tr><tr><th scope=\"row\">Focus timer</th><td>Pomodoro</td><td>Core feature</td><td>Not the focus</td><td>Core feature</td></tr><tr><th scope=\"row\">Streaks / habits</th><td>Streaks, heatmap</td><td>Focus stats</td><td>Core, gamified</td><td>Varies</td></tr><tr><th scope=\"row\">Job-hunt checklist</th><td>Built in</td><td>No</td><td>Add as tasks</td><td>No</td></tr><tr><th scope=\"row\">Where it runs</th><td>Your machine</td><td>Phone apps</td><td>Web and mobile apps</td><td>Many platforms</td></tr><tr><th scope=\"row\">Your data</th><td>A JSON file you own</td><td>In the app</td><td>In your account</td><td>Varies</td></tr><tr><th scope=\"row\">Polish</th><td>Personal project</td><td>Mature app</td><td>Mature app</td><td>Varies</td></tr></tbody></table></div><h2>Where the tracker is behind</h2><ul><li><strong>Polish and reach.</strong> Forest and Habitica are mature apps used on phones every day. This tracker is a personal project you run from a terminal.</li><li><strong>Mobile.</strong> It runs locally on your computer; there is no phone app and no live site.</li><li><strong>Motivation design.</strong> Forest&rsquo;s tree and Habitica&rsquo;s game are clever ways to keep people going. Streaks and a heatmap are simpler.</li><li><strong>Flexibility.</strong> Habit apps track any habit you like. The tracker follows one fixed plan for AI engineering.</li><li><strong>Setup.</strong> You need Python and one command, <code>python run.py</code>. Installing an app from a store is easier.</li></ul><h2>Where it is different</h2><p>The difference is that everything hangs off the plan.</p><ul><li><strong>The plan is built in.</strong> 168 days, laid out ahead of you, rather than tasks you have to invent.</li><li><strong>Focus and progress in one place.</strong> The Pomodoro timer, streaks and focus heatmap sit next to the day&rsquo;s work, not in another app.</li><li><strong>It goes past learning.</strong> A job-application checklist and a resource vault cover the part after the course work.</li><li><strong>You own the data.</strong> Progress lives in a JSON file on your machine, with export and import. No account, no cloud.</li><li><strong>Open and hackable.</strong> MIT licence, a FastAPI backend with 10 endpoints and a Streamlit front end, so you can change the plan or add features.</li></ul><h2>Who should pick what</h2><ul><li><strong>You lose focus to your phone:</strong> Forest is built for exactly that.</li><li><strong>You enjoy games and want to build many habits:</strong> Habitica.</li><li><strong>You only need a timer:</strong> any Pomodoro app will do.</li><li><strong>You want one structured path to AI engineering, with focus tracking and a job checklist, on your own computer:</strong> the AI Engineer Roadmap Tracker.</li><li><strong>You want a roadmap that runs in the browser with no setup:</strong> I also built <a href=\"/blog-grbs\">GRBS</a>, a separate 20-phase AI roadmap tracker.</li></ul><h2>Mixing them</h2><p>These tools are not either-or. Plenty of people would use Forest on their phone to stay off it, and the tracker on their laptop to know what to study. The tracker&rsquo;s job is to hold the plan and the record; it does not need to be your only app.</p><p>For what the tracker contains and how it is built, read the <a href=\"/blog-lastcall\">AI Engineer Roadmap Tracker brief</a>.</p><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept to general, widely known facts about the other apps. Forest and Habitica are trademarks of their owners. The tracker runs locally only. Back to the <a href=\"/blog-lastcall\">brief</a>.</p>"
+    }
+  ]
+}

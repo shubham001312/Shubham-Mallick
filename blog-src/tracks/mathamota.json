@@ -1,0 +1,72 @@
+{
+  "key": "mathamota",
+  "name": "MATHAMOTA",
+  "posts": [
+    {
+      "slug": "blog-mathamota",
+      "title": "MATHAMOTA: a private two-person chat app, and its honest limits",
+      "seo_title": "MATHAMOTA — private two-person chat PWA | Shubham Mallick",
+      "desc": "MATHAMOTA is a private two-person chat PWA built with React, Node.js, Socket.IO and SQLite that you host yourself, and it is honestly not end-to-end encrypted.",
+      "kicker": "Personal project · Chat app · 5 Dec 2026",
+      "keywords": "MATHAMOTA, private chat app for two, couples chat app, Socket.IO chat app, React PWA chat, self-hosted chat app, Node.js SQLite chat, end-to-end encryption explained",
+      "excerpt": "A private chat PWA for exactly two people, on a server you run. Stickers, file sharing, themes, and a README that says plainly it is not end-to-end encrypted.",
+      "h1a": "MATHAMOTA: a chat app",
+      "h1b": "for just two people.",
+      "lede": "MATHAMOTA is a small real-time chat app for two people, built with React, Node.js and Socket.IO. Here is what it does, how it is built, and why it is not end-to-end encrypted.",
+      "acts": [
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/MATHAMOTA",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "MATHAMOTA vs WhatsApp, Signal →",
+          "href": "/blog-mathamota-vs-whatsapp-signal-telegram"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-smartphone.jpg",
+        "alt": "A person holding and using a smartphone",
+        "w": 1280,
+        "h": 853,
+        "caption": "A person using a smartphone (stock photo, not the MATHAMOTA app). Photo: Océanos y dados, CC0, via Wikimedia Commons."
+      },
+      "body": "<p class=\"bp-lead\">MATHAMOTA is a private chat app for exactly two people, which you can install from the browser as a PWA. It has real-time messaging, stickers, file sharing and wallpaper themes, and it runs on a server you control. It is also, by design and stated plainly in its README, not end-to-end encrypted.</p><h2>Why a chat app for two</h2><p>Big messengers are built for everyone you know. I wanted to see what a chat app looks like when it is built for just two people: one shared space, no contact lists, no groups, no strangers, running on a server the two of you set up yourselves. MATHAMOTA is that experiment, and it taught me more about real-time systems and security trade-offs than any tutorial.</p><h2>What it does</h2><ul><li><strong>Real-time messaging</strong> between the two people.</li><li><strong>An emoji and sticker tray.</strong></li><li><strong>Media and file sharing.</strong></li><li><strong>Wallpaper themes</strong> for the chat.</li><li><strong>Gallery visibility controls</strong>, for deciding what shows up in the shared media gallery.</li><li><strong>An admin-only analytics panel.</strong></li><li><strong>Installable as a PWA</strong>, so it sits on your home screen like a native app.</li></ul><p>There is also a near-identical variant, MATHAMOTAA, which adds a lightweight multiplayer game panel for the two people to play something together inside the chat.</p><h2>How it is built</h2><p>The stack is broad for a small app, mostly because I wanted to learn how each layer works:</p><ul><li><strong>Front end:</strong> React with Vite, set up as a progressive web app.</li><li><strong>API:</strong> Node.js and Express, with <strong>Socket.IO</strong> for real-time messages and <strong>SQLite</strong> for storage.</li><li><strong>Android:</strong> a Java WebView wrapper around the web app.</li><li><strong>iOS:</strong> a Swift WKWebView wrapper.</li><li><strong>Native:</strong> a C++ codec stub, a placeholder for native media handling.</li><li><strong>Deploy:</strong> a <code>render.yaml</code> file, so it can be deployed to Render.</li></ul><p>Socket.IO keeps a live connection open between each phone and the server, so a message appears on the other side as soon as it is sent, without refreshing. SQLite keeps everything in a single file on the server, which is simple to back up and plenty for two people.</p><h2>The honest part: it is not end-to-end encrypted</h2><p><strong>End-to-end encryption, in one paragraph.</strong> With end-to-end (E2E) encryption, messages are locked on the sender&rsquo;s phone and can only be unlocked on the recipient&rsquo;s phone. The server in the middle only ever carries scrambled data, so even the people running it cannot read your chats. Without E2E, messages may still be encrypted on the way to the server, but the server stores them in a form it can read, so whoever runs the server can see them.</p><p>MATHAMOTA is the second kind. The README says it directly: the admin can see the data, so it is explicitly not end-to-end encrypted. The MATHAMOTAA variant also notes that there is no OTP flow, meaning no one-time-password step when signing in.</p><p>That is not hidden in small print, and I think it should not be. For a space between two people who also run the server, it can be a reasonable trade. For anything sensitive, or if you do not trust whoever runs the server, it is not.</p><h2>Status and limits</h2><p>MATHAMOTA is a personal project. The code and README are on GitHub, and it deploys to Render, but there is no public instance listed for you to try; it is meant to be self-hosted by the two people using it.</p><ul><li>Not end-to-end encrypted: trust sits with whoever runs the server.</li><li>The C++ codec is a stub, not a finished native component.</li><li>The mobile apps are WebView wrappers around the web app, not fully native clients.</li></ul><p>For a fair look at how this compares with WhatsApp, Signal and Telegram, and when you should simply use one of them, read <a href=\"/blog-mathamota-vs-whatsapp-signal-telegram\">MATHAMOTA vs WhatsApp, Signal and Telegram</a>.</p><p class=\"bp-note\">MATHAMOTA is a personal learning project and is not end-to-end encrypted; do not use it for anything sensitive. The photo at the top is a stock image of a person using a smartphone, not the app. Photo: Océanos y dados, CC0, via Wikimedia Commons.</p>",
+      "read": "4 min read"
+    },
+    {
+      "slug": "blog-mathamota-vs-whatsapp-signal-telegram",
+      "title": "MATHAMOTA vs WhatsApp, Signal and Telegram: who reads your chats",
+      "seo_title": "MATHAMOTA vs WhatsApp, Signal, Telegram | Shubham Mallick",
+      "desc": "MATHAMOTA vs WhatsApp, Signal and Telegram: what end-to-end encryption means, who can read your chats, and when a self-hosted two-person app makes sense.",
+      "kicker": "Personal project · Comparison · 5 Dec 2026",
+      "keywords": "MATHAMOTA vs WhatsApp, Signal vs WhatsApp vs Telegram, what is end-to-end encryption, is Telegram end-to-end encrypted, self-hosted chat app, private chat app for couples, E2E encryption explained",
+      "excerpt": "A fair comparison of my two-person chat app with WhatsApp, Signal and Telegram, with a plain explanation of end-to-end encryption and who can read your messages.",
+      "h1a": "MATHAMOTA vs the big",
+      "h1b": "messengers, honestly.",
+      "lede": "WhatsApp, Signal and Telegram are mature messengers; MATHAMOTA is a small chat app for two. The real difference is end-to-end encryption, so this post explains it plainly and says who should use what.",
+      "acts": [
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/MATHAMOTA",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Read the MATHAMOTA brief →",
+          "href": "/blog-mathamota"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-smartphone.jpg",
+        "alt": "A person holding and using a smartphone",
+        "w": 1280,
+        "h": 853,
+        "caption": "A person using a smartphone (stock photo, not the MATHAMOTA app). Photo: Océanos y dados, CC0, via Wikimedia Commons."
+      },
+      "body": "<p class=\"bp-lead\">MATHAMOTA is a tiny private chat space for two people, on a server you run yourself. WhatsApp, Signal and Telegram are mature messengers used around the world. The most important difference between them is not features; it is who can read your messages.</p><h2>The field</h2><ul><li><strong>WhatsApp</strong> is end-to-end encrypted by default for personal chats.</li><li><strong>Signal</strong> is end-to-end encrypted by default and open source, and is often recommended by privacy advocates.</li><li><strong>Telegram</strong> stores ordinary cloud chats on its servers without end-to-end encryption by default; its optional secret chats are end-to-end encrypted.</li><li><strong>MATHAMOTA</strong> is a React + Vite PWA with a Node.js, Express, Socket.IO and SQLite back end, made for two people, and explicitly not end-to-end encrypted.</li></ul><h2>Understanding end-to-end encryption</h2><p><strong>End-to-end encryption, in one paragraph.</strong> With end-to-end (E2E) encryption, messages are locked on the sender&rsquo;s phone and can only be unlocked on the recipient&rsquo;s phone. The server in the middle only ever carries scrambled data, so even the people running it cannot read your chats. Without E2E, messages may still be encrypted on the way to the server, but the server stores them in a form it can read, so whoever runs the server can see them.</p><p>A simple way to remember it: with E2E, the server is a postman carrying sealed envelopes. Without E2E, the postman can open them. Encryption &ldquo;in transit&rdquo;, between your phone and the server, is not the same thing, because the server still sees the plain message.</p><p>WhatsApp and Signal work like the sealed envelope by default. Telegram&rsquo;s cloud chats do not; its secret chats do. MATHAMOTA does not: its README says the admin can see the data.</p><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">MATHAMOTA</th><th scope=\"col\">WhatsApp</th><th scope=\"col\">Signal</th><th scope=\"col\">Telegram</th></tr></thead><tbody><tr><th scope=\"row\">Built for</th><td>Two people</td><td>Everyone</td><td>Everyone</td><td>Everyone</td></tr><tr><th scope=\"row\">E2E by default</th><td>No</td><td>Yes</td><td>Yes</td><td>No (secret chats are)</td></tr><tr><th scope=\"row\">Who can read chats</th><td>Whoever runs the server</td><td>Only the people in the chat</td><td>Only the people in the chat</td><td>Cloud chats: the service can</td></tr><tr><th scope=\"row\">Open source</th><td>Code on GitHub</td><td>No</td><td>Yes</td><td>Clients are</td></tr><tr><th scope=\"row\">Who runs the server</th><td>You</td><td>The company</td><td>The Signal Foundation</td><td>The company</td></tr><tr><th scope=\"row\">Install</th><td>PWA or wrappers</td><td>App store</td><td>App store</td><td>App store</td></tr><tr><th scope=\"row\">Maturity</th><td>Personal project</td><td>Very mature</td><td>Very mature</td><td>Very mature</td></tr></tbody></table></div><h2>Where MATHAMOTA is behind</h2><ul><li><strong>Privacy from the operator.</strong> This is the big one. WhatsApp and Signal protect messages even from themselves; MATHAMOTA does not protect messages from whoever runs its server.</li><li><strong>Sign-in security.</strong> The MATHAMOTAA variant notes there is no OTP flow.</li><li><strong>Maturity.</strong> The big messengers have large teams, security reviews and years of fixes. MATHAMOTA is a personal project.</li><li><strong>Calls, groups and reach.</strong> They do far more, and the people you know are already on them.</li><li><strong>Native apps.</strong> MATHAMOTA&rsquo;s Android and iOS apps are WebView wrappers, not fully native clients.</li></ul><h2>Where it is different</h2><ul><li><strong>A space for exactly two people</strong>, with nothing else in it: no contact list, no groups.</li><li><strong>You run it.</strong> It deploys to Render with a <code>render.yaml</code>, so the data lives on a server you choose rather than with a large company.</li><li><strong>Personal touches</strong>: wallpaper themes, a sticker tray, gallery visibility controls, and in MATHAMOTAA a small multiplayer game panel.</li><li><strong>Readable code</strong> on GitHub, small enough to learn from end to end.</li></ul><p>Running it yourself is not the same as privacy, though. It moves trust from a company to whoever holds the server. If that is one of the two people in the chat, that may be fine for them; if it is anyone else, it is not.</p><h2>Who should pick what</h2><ul><li><strong>You want private messaging you can rely on:</strong> Signal, or WhatsApp. Both are end-to-end encrypted by default.</li><li><strong>You use Telegram and need privacy for a conversation:</strong> use a secret chat, not a normal cloud chat.</li><li><strong>You are a developer who wants to learn how real-time chat, PWAs and WebView wrappers fit together, or two people who want a small themed space on their own server and accept that it is not E2E:</strong> MATHAMOTA. Read the <a href=\"/blog-mathamota\">MATHAMOTA brief</a> first.</li></ul><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept general on purpose. WhatsApp, Signal and Telegram are trademarks of their owners. MATHAMOTA is a personal project and is not end-to-end encrypted. The photo is a stock image of a person using a smartphone, not the app. Photo: Océanos y dados, CC0, via Wikimedia Commons. Back to the <a href=\"/blog-mathamota\">brief</a>.</p>",
+      "read": "4 min read"
+    }
+  ]
+}

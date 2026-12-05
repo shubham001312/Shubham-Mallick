@@ -1,0 +1,72 @@
+{
+  "key": "website",
+  "name": "imutechz.in website",
+  "posts": [
+    {
+      "slug": "blog-website",
+      "title": "How imutechz.in is built: Next.js, Supabase and an edge Worker",
+      "seo_title": "How imutechz.in is built: Next.js, Supabase, Cloudflare | Shubham Mallick",
+      "desc": "How the ImuTechz website is built: Next.js App Router over Supabase, a Cloudflare Worker at the edge, our own server, blue/green deploys and docs as code.",
+      "kicker": "ImuTechz · Web · 5 Dec 2026",
+      "keywords": "Next.js Supabase website, OpenNext Cloudflare Worker, Next.js on Cloudflare, docs as code, blue green deployment, Cloudflare tunnel self-hosted, imutechz.in",
+      "excerpt": "One Next.js codebase over Supabase, served by a Cloudflare Worker with heavier pages on our own server, deployed blue/green, with docs compiled from markdown.",
+      "read": "3 min read",
+      "h1a": "How imutechz.in is built,",
+      "h1b": "from edge to server.",
+      "lede": "Our website holds the directory, Stacks, Skills and IMURUN's docs in one codebase. Here is the stack, how it is served, and the trade-offs.",
+      "acts": [
+        {
+          "label": "Visit imutechz.in ↗",
+          "href": "https://www.imutechz.in",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "vs GitBook and Webflow →",
+          "href": "/blog-website-vs-gitbook-webflow"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/imutechz-home.webp",
+        "alt": "The imutechz.in home page in light theme",
+        "caption": "The imutechz.in home page, light theme.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">imutechz.in is the home of everything ImuTechz makes: the directory, Stacks, our skills, IMURUN and its docs. It is one Next.js codebase over Supabase, served by a Cloudflare Worker at the edge, with heavier pages rendered on our own server.</p><h2>What the site holds</h2><p>A lot lives under one domain:</p><ul><li>The <a href=\"/blog-directory\">Agents &amp; Skills Directory</a>, where most of our visitors go.</li><li><a href=\"/blog-stacks\">AI Stacks</a> and <a href=\"/blog-skills\">Skills we ship</a>.</li><li>The <a href=\"/blog-imurun\">IMURUN</a> pages and its docs: 23 guides.</li><li>Our R&amp;D tracks, community, careers and a founder page.</li><li>Browse-by-task hubs under &ldquo;Find tools for&rdquo;: Excel; Word, PDF and PowerPoint; students; small businesses; video and voice; research and writing; and running AI offline.</li></ul><p>The task hubs matter more than they look. Plenty of people who visit are not developers: they want help with a spreadsheet, a report or a video, not a list of GitHub repos. A hub starts from the task and leads to the tools, so nobody has to know the right project name before they arrive.</p><p>The site has light and dark themes, a sound toggle, and &#8984;K site search so you can jump anywhere from the keyboard.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/imutechz-home-dark.webp\" alt=\"The imutechz.in home page in dark theme\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>The same home page in the dark theme.</figcaption></figure><h2>The stack</h2><p>The front end is <strong>Next.js</strong> with the App Router. Data and sign-in come from <strong>Supabase</strong>, which gives us Postgres and auth in one place. One ImuTechz account works across the site, and on the Orange site too.</p><p>We chose one codebase on purpose. The directory, the docs and the product pages share the same components, the same theme and the same search, so a fix in one place shows up everywhere.</p><h2>How it is served</h2><p>Requests first hit a <strong>Cloudflare Worker</strong>, built with OpenNext, which serves what it can from the edge, close to the visitor. Heavier pages are rendered on ImuTechz&rsquo;s own server, which sits behind a Cloudflare tunnel, so the server never has to be exposed directly to the internet.</p><p>Deploys are blue/green. A new version starts alongside the running one, and traffic moves over only when it is ready. If something is wrong, the old version is still there. The result is no downtime when we ship.</p><h2>Docs as code</h2><p>The IMURUN documentation is 23 guides written in markdown and compiled into the site at build time. The docs live next to the code they describe, go through the same review, and ship in the same deploy. If a feature changes, the guide can change in the same commit.</p><p>There is no separate docs tool to log into and no second design to keep in sync. The docs look like the rest of the site because they are the rest of the site.</p><h2>Built in the open</h2><p>ImuTechz is an open-source research and development organisation, and the site is built in the open from Kolkata. The footer carries our registration: &ldquo;Registered MSME, Govt. of India &middot; UDYAM-WB-14-0326315&rdquo;.</p><p>The honest trade-off: running our own server next to an edge Worker is more engineering work than using a hosted platform. We get full control in return, and we have to earn it by keeping the deploys boring. If you want to see how this choice compares with GitBook, Mintlify, Docusaurus, Webflow and Framer, read <a href=\"/blog-website-vs-gitbook-webflow\">imutechz.in vs hosted docs and site builders</a>.</p><p class=\"bp-note\">imutechz.in is built and run by ImuTechz. Pages and features change as we ship; this post describes the site as of December 2026.</p>"
+    },
+    {
+      "slug": "blog-website-vs-gitbook-webflow",
+      "title": "Own codebase vs GitBook, Mintlify, Docusaurus and Webflow",
+      "seo_title": "Custom Next.js site vs GitBook, Docusaurus, Webflow | Shubham Mallick",
+      "desc": "Why imutechz.in runs on one Next.js codebase instead of GitBook, Mintlify, Docusaurus, Webflow or Framer, and when a hosted platform is the better choice.",
+      "kicker": "ImuTechz · Comparison · 5 Dec 2026",
+      "keywords": "GitBook vs Docusaurus, Mintlify alternative, Webflow vs Next.js, Framer vs custom site, docs as code, build docs site, Next.js docs from markdown",
+      "excerpt": "Hosted docs and site builders save time. We chose one Next.js codebase for full control. Here is the trade-off, and who should pick what.",
+      "read": "3 min read",
+      "h1a": "Our own codebase vs",
+      "h1b": "docs platforms and builders.",
+      "lede": "GitBook, Mintlify, Docusaurus, Webflow and Framer are great at what they do. Here is why we built imutechz.in ourselves, and when you should not.",
+      "acts": [
+        {
+          "label": "Read the website brief →",
+          "href": "/blog-website",
+          "primary": true
+        },
+        {
+          "label": "Visit imutechz.in ↗",
+          "href": "https://www.imutechz.in",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/imutechz-home-dark.webp",
+        "alt": "The imutechz.in home page in dark theme",
+        "caption": "The imutechz.in home page, dark theme.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">Most organisations do not build their website and docs from scratch, and for good reason. Hosted docs platforms, static doc generators and website builders are mature and save a lot of work. Here is why we went the other way with imutechz.in, and when you should not.</p><h2>The usual options</h2><p><strong>Hosted docs platforms</strong> like GitBook and Mintlify give you a polished documentation site without running anything yourself. You write, they host.</p><p><strong>Static doc generators</strong> like Docusaurus turn markdown into a docs site you can host anywhere. Open source and widely used.</p><p><strong>Website builders</strong> like Webflow and Framer let you design and publish a marketing site visually, often without code.</p><p>Many teams combine them: a builder for the marketing site, a docs platform for docs, and a separate app for the product.</p><h2>What we chose</h2><p>One Next.js codebase (App Router) over Supabase holds the product pages, the directory, Stacks, Skills, IMURUN&rsquo;s 23 guides and everything else. The docs compile from the same markdown that sits next to the product code. A Cloudflare Worker (built with OpenNext) serves at the edge; heavier pages render on our own server behind a Cloudflare tunnel; deploys are blue/green with no downtime. We run it on free tiers plus our own machine.</p><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">imutechz.in</th><th scope=\"col\">GitBook / Mintlify</th><th scope=\"col\">Docusaurus</th><th scope=\"col\">Webflow / Framer</th></tr></thead><tbody><tr><th scope=\"row\">Kind</th><td>One custom codebase</td><td>Hosted docs</td><td>Static docs generator</td><td>Visual site builder</td></tr><tr><th scope=\"row\">Setup effort</th><td>High</td><td>Low</td><td>Medium</td><td>Low</td></tr><tr><th scope=\"row\">Who runs it</th><td>We do</td><td>The platform</td><td>You host it</td><td>The platform</td></tr><tr><th scope=\"row\">Docs from product repo</th><td>Yes, same markdown</td><td>&mdash;</td><td>Yes, markdown</td><td>&mdash;</td></tr><tr><th scope=\"row\">Product + docs + app in one</th><td>Yes</td><td>Docs only</td><td>Docs focus</td><td>Site focus</td></tr><tr><th scope=\"row\">Control</th><td>Full</td><td>Within the platform</td><td>High</td><td>Within the builder</td></tr><tr><th scope=\"row\">Ongoing work</th><td>Ours to maintain</td><td>Mostly theirs</td><td>Shared</td><td>Mostly theirs</td></tr></tbody></table></div><p>A dash means we are not making a claim about that product. Pricing and plans change, so check their sites directly.</p><h2>Where the platforms are better</h2><ul><li><strong>Time.</strong> GitBook, Mintlify, Webflow and Framer get a good-looking site live in a fraction of the time it took us.</li><li><strong>Less to maintain.</strong> With a hosted platform, someone else patches servers, handles traffic spikes and keeps the editor working.</li><li><strong>Non-developers can edit.</strong> Visual builders and hosted docs let writers and designers publish without touching code.</li><li><strong>Proven defaults.</strong> Docusaurus and the hosted platforms have search, versioning and themes that many teams have already tested.</li></ul><h2>Why we still built our own</h2><p><strong>One product, not three sites.</strong> The directory is the heart of imutechz.in and needs a real database, sign-in and search. A docs tool or a site builder would only cover part of it, and we would be stitching three systems together.</p><p><strong>Docs as code.</strong> IMURUN&rsquo;s guides are markdown in the repo, compiled at build time. A feature and its docs can change in the same commit and ship in the same deploy.</p><p><strong>Control over speed and cost.</strong> The edge Worker handles what it can; our own server takes the heavy pages. We stay on free tiers and decide exactly where each page runs.</p><p><strong>Learning.</strong> ImuTechz is a research and development organisation. Running the stack ourselves is part of the work.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/imurun-docs.webp\" alt=\"The IMURUN documentation page on imutechz.in in light theme\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>IMURUN&rsquo;s docs, compiled from markdown into the same site.</figcaption></figure><h2>The trade-off</h2><p>This choice costs engineering time. We maintain a server, a tunnel, a Worker build and a deploy process. Blue/green deploys keep releases safe, but someone has to build and watch them. In return we get full control and one coherent site.</p><h2>Who should pick what</h2><ul><li>You need good docs soon and do not want to run anything: <strong>GitBook or Mintlify</strong>.</li><li>You want open-source docs from markdown that you host yourself: <strong>Docusaurus</strong>.</li><li>You need a marketing site that designers can edit: <strong>Webflow or Framer</strong>.</li><li>Your site is really a product, with data, accounts and docs that must move together, and you have engineering time: <strong>one codebase</strong>, like ours.</li></ul><p>For how imutechz.in is built, read <a href=\"/blog-website\">the website brief</a>.</p><p class=\"bp-note\">This comparison is our own view as of Dec 2026, kept to general facts. GitBook, Mintlify, Docusaurus, Webflow and Framer are trademarks or projects of their owners.</p>"
+    }
+  ]
+}

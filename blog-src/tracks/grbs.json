@@ -1,0 +1,77 @@
+{
+  "key": "grbs",
+  "name": "GRBS — GPT Roadmap By Shubham",
+  "posts": [
+    {
+      "slug": "blog-grbs",
+      "title": "GRBS: a 20-phase AI engineer roadmap that works offline",
+      "seo_title": "GRBS — 20-phase AI engineer roadmap tracker | Shubham Mallick",
+      "desc": "GRBS is a free, offline AI engineer roadmap for Indian students: 20 phases from beginner up, Hindi resources, DSA track, progress charts and no account needed.",
+      "kicker": "Personal · Learning · AI roadmap · 5 Dec 2026",
+      "keywords": "ai engineer roadmap, ai engineer roadmap india, grbs roadmap, how to become an ai engineer, ai roadmap in hindi, offline study tracker, dsa roadmap tracker, gpt roadmap by shubham",
+      "excerpt": "A 20-phase roadmap from beginner to AI engineer, built for Indian students and self-learners. Runs in the browser, saves locally, works offline, no account.",
+      "read": "3 min read",
+      "h1a": "One path to becoming",
+      "h1b": "an AI engineer.",
+      "lede": "GRBS is a roadmap and progress tracker that takes you through 20 phases, from engineering basics to machine learning and beyond. I built it for Indian students and self-learners, and it runs entirely in your browser.",
+      "acts": [
+        {
+          "label": "Open GRBS ↗",
+          "href": "https://shubham001312.github.io/GRBS/",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/GRBS",
+          "external": true
+        },
+        {
+          "label": "GRBS vs roadmap.sh →",
+          "href": "/blog-grbs-vs-roadmap-sh-notion"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/grbs.webp",
+        "alt": "GRBS dashboard with an overall progress ring, topic and project counters, a study timer and a list of today&rsquo;s focus topics",
+        "caption": "The GRBS dashboard after entering a name.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">GRBS is a 20-phase roadmap from beginner to AI engineer, built for Indian students and self-learners. It tracks your progress, unlocks phases as you finish what they depend on, and keeps everything saved in your browser, offline, with no account.</p><h2>Two names, one project</h2><p>The live site is titled <strong>GRBS &mdash; GPT Roadmap By Shubham</strong>. The README expands GRBS as <strong>Global Roadmap to Become a World-Class AI Engineer</strong>. Both describe the same thing, and you will see both if you look at the site and the code.</p><h2>Why I built it</h2><p>There is no shortage of material for learning AI. The problem is order. Which maths first? When does software engineering come in? What should you build along the way? GRBS gives one opinionated answer: a single path, broken into phases, with resources attached and progress you can see. The README counts around 600+ resources, with Hindi alternatives for learners who study better in Hindi.</p><h2>The roadmap</h2><p>The roadmap has 20 phases. The early ones look like this on the live site:</p><ul><li><strong>Phase 0: Engineer Foundations</strong> &mdash; 120+ hours, 10 topics.</li><li><strong>Phase 1: Programming Mastery</strong> &mdash; 200+ hours, 12 topics.</li><li><strong>Phase 2: Mathematics for AI</strong></li><li><strong>Phase 3: Software Engineering</strong></li><li><strong>Phase 4: Frontend &amp; AI Interface</strong></li><li><strong>Phase 5: Data Science Foundations</strong></li><li><strong>Phase 6: Machine Learning</strong>, and onward from there.</li></ul><p>Phases unlock as their dependencies are completed, so each one is marked ACTIVE or LOCKED. You cannot skip to the exciting part before the foundations are in place, which is the whole point.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/grbs-roadmap.webp\" alt=\"GRBS roadmap view showing a 20-phase learning path, with early phases marked active and later ones locked\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>The 20-phase roadmap: phases unlock as their dependencies are completed.</figcaption></figure><h2>What is inside</h2><p>Beyond the roadmap, GRBS has sections for <strong>Dashboard</strong>, <strong>Projects</strong>, <strong>Progress</strong>, <strong>Goals</strong>, a <strong>DSA Track</strong>, <strong>Companies</strong> and <strong>About</strong>. A few details make daily use easier:</p><ul><li><strong>Ctrl+K command palette</strong> to jump anywhere quickly.</li><li><strong>14 achievement badges</strong> and a bit of confetti when you hit a milestone.</li><li><strong>A study timer</strong> and <strong>progress charts</strong> (drawn with Chart.js).</li><li><strong>Offline by default</strong>: progress is saved locally, and it installs as a PWA with a service worker.</li><li><strong>Optional cloud sync</strong> through a GitHub Gist, if you want your progress on more than one device.</li><li><strong>Two themes</strong>: Neumorphism and Glassmorphism.</li></ul><h2>How it is built</h2><p>GRBS is plain JavaScript, HTML and CSS: no framework and no build step. It is hosted on GitHub Pages and released under the MIT licence, and the README describes version 7.0.0. Because nothing is installed and nothing is sent to a server unless you turn on Gist sync, it opens fast and keeps your data with you.</p><h2>Who it is for</h2><p>GRBS is for a student or self-learner in India who has decided on AI engineering and wants to stop collecting playlists and start following a plan. If you like seeing your progress grow, and would rather open a page than sign up for another account, it should feel at home. If you are still choosing between careers, a broader roadmap site will serve you better first.</p><h2>Limits</h2><p>GRBS is one person&rsquo;s opinionated path, not an official curriculum. The resource count is the README&rsquo;s own figure. Progress lives in your browser, so clearing site data without Gist sync will wipe it. And a roadmap only helps if you put in the hours; GRBS can show the path, not walk it for you.</p><p>Wondering how it compares with roadmap.sh, Notion templates and course platforms? Read <a href=\"/blog-grbs-vs-roadmap-sh-notion\">GRBS vs roadmap.sh, Notion and Coursera</a>.</p><p class=\"bp-note\">GRBS is a personal project, MIT-licensed and free. The resource count comes from the README. Screenshots are from the live site. See the <a href=\"/blog-grbs-vs-roadmap-sh-notion\">comparison post</a>.</p>"
+    },
+    {
+      "slug": "blog-grbs-vs-roadmap-sh-notion",
+      "title": "GRBS vs roadmap.sh, Notion templates and Coursera",
+      "seo_title": "GRBS vs roadmap.sh, Notion & Coursera | Shubham Mallick",
+      "desc": "GRBS, an offline 20-phase AI engineer roadmap, compared with roadmap.sh, Notion study templates and Coursera: what each does well and who should pick which.",
+      "kicker": "Personal · Learning · Comparison · 5 Dec 2026",
+      "keywords": "grbs vs roadmap.sh, roadmap.sh alternative, ai engineer roadmap comparison, notion study tracker template, coursera vs roadmap, best way to learn ai engineering, offline roadmap tracker",
+      "excerpt": "roadmap.sh, a Notion template, a course platform, or one fixed path in your browser? A fair look at GRBS against the usual ways people plan their AI learning.",
+      "read": "3 min read",
+      "h1a": "Planning your path to AI:",
+      "h1b": "which tool fits?",
+      "lede": "People plan their AI learning with roadmap.sh, a Notion template or a course platform like Coursera. GRBS is my take: one opinionated path, offline, no account. Here is how they compare, fairly.",
+      "acts": [
+        {
+          "label": "Read the GRBS brief →",
+          "href": "/blog-grbs",
+          "primary": true
+        },
+        {
+          "label": "Open GRBS ↗",
+          "href": "https://shubham001312.github.io/GRBS/",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/grbs-roadmap.webp",
+        "alt": "GRBS roadmap view showing a 20-phase learning path, with early phases marked active and later ones locked",
+        "caption": "The GRBS roadmap view with its 20 phases.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">There are many good ways to plan your learning. roadmap.sh gives you community maps for many roles, Notion lets you build any structure you like, and Coursera gives you full courses. GRBS takes a narrower route: one opinionated path to AI engineering that runs offline in your browser, with DSA and company prep built in.</p><h2>The field</h2><ul><li><strong>roadmap.sh</strong> &mdash; community roadmaps drawn as interactive diagrams, with progress tracking when you sign in to an account.</li><li><strong>Notion templates</strong> &mdash; flexible pages and databases; you can track anything, but you build or adapt the structure yourself.</li><li><strong>Course platforms</strong> such as Coursera &mdash; structured courses from universities and companies, taken one course at a time.</li><li><strong>GRBS</strong> &mdash; a 20-phase roadmap from beginner to AI engineer for Indian students and self-learners, saved locally, no account.</li></ul><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">GRBS</th><th scope=\"col\">roadmap.sh</th><th scope=\"col\">Notion template</th><th scope=\"col\">Coursera</th></tr></thead><tbody><tr><th scope=\"row\">What it is</th><td>One fixed AI path</td><td>Community roadmaps</td><td>Build-your-own tracker</td><td>Course platform</td></tr><tr><th scope=\"row\">Scope</th><td>AI engineering</td><td>Many roles and skills</td><td>Anything</td><td>Many subjects</td></tr><tr><th scope=\"row\">Account needed</th><td>No</td><td>For progress tracking</td><td>Yes</td><td>Yes</td></tr><tr><th scope=\"row\">Works offline</th><td>Yes, PWA</td><td>Web-based</td><td>Varies</td><td>Varies</td></tr><tr><th scope=\"row\">Progress tracking</th><td>Built in, local</td><td>Yes, with account</td><td>You set it up</td><td>Per course</td></tr><tr><th scope=\"row\">Order enforced</th><td>Phases unlock</td><td>Suggested order</td><td>Up to you</td><td>Within a course</td></tr><tr><th scope=\"row\">DSA + company prep</th><td>Built in</td><td>Separate roadmaps</td><td>You add it</td><td>Separate courses</td></tr></tbody></table></div><h2>Where GRBS is behind</h2><ul><li><strong>Breadth.</strong> roadmap.sh covers many roles and is maintained by a large community. GRBS covers one path, curated by one person.</li><li><strong>Flexibility.</strong> A Notion template bends to any plan. GRBS gives you its plan, and you follow it.</li><li><strong>Teaching.</strong> Coursera delivers full courses with lectures and assignments. GRBS points to resources; it does not teach them itself.</li><li><strong>Credentials.</strong> Course platforms offer certificates. GRBS gives you badges in your own browser, which mean something to you, not to an employer.</li><li><strong>Review.</strong> Community roadmaps get many eyes on them. GRBS&rsquo;s ordering is my own judgement.</li></ul><h2>Where it is different</h2><p>GRBS bets on focus and on staying out of your way.</p><ul><li><strong>One opinionated path.</strong> 20 phases, from Engineer Foundations (120+ hours, 10 topics) through Programming Mastery (200+ hours, 12 topics), maths, software engineering, data science and machine learning.</li><li><strong>Dependencies you cannot skip.</strong> Phases are ACTIVE or LOCKED until the ones before them are done.</li><li><strong>No account, offline.</strong> Progress is saved locally and it works as a PWA. Cloud sync through a GitHub Gist is optional.</li><li><strong>Prep built in.</strong> A DSA Track, a Companies section, Projects and Goals sit beside the roadmap.</li><li><strong>Hindi alternatives.</strong> The README counts around 600+ resources with Hindi alternatives.</li><li><strong>Small and open.</strong> Vanilla JavaScript, no framework, no build step, MIT licence.</li></ul><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/grbs.webp\" alt=\"GRBS dashboard with an overall progress ring, topic and project counters, a study timer and a list of today&rsquo;s focus topics\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>The GRBS dashboard: overall progress, a study timer and today&rsquo;s focus topics in one place.</figcaption></figure><h2>Who should pick what</h2><ul><li><strong>Exploring many careers, or want a community-reviewed map?</strong> roadmap.sh.</li><li><strong>Already have a plan and want total control?</strong> A Notion template.</li><li><strong>Want to be taught, with a certificate at the end?</strong> Coursera or a similar platform.</li><li><strong>Set on AI engineering and want one path, offline, with no sign-up and Hindi options?</strong> GRBS was made for you.</li><li><strong>Want a small local app with a fixed 24-week plan and job-hunt checklist instead?</strong> I also built a separate tracker, <a href=\"/blog-lastcall\">the AI Engineer Roadmap Tracker</a>.</li></ul><p>These tools also mix well. Plenty of people follow a roadmap in one place and take courses in another; GRBS can be the map while a course platform does the teaching.</p><p>For the full tour of phases and features, read the <a href=\"/blog-grbs\">GRBS brief</a>.</p><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept to general, widely known facts about the other tools. roadmap.sh, Notion and Coursera are trademarks of their owners. Back to the <a href=\"/blog-grbs\">GRBS brief</a>.</p>"
+    }
+  ]
+}

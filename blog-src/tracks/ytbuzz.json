@@ -1,0 +1,72 @@
+{
+  "key": "ytbuzz",
+  "name": "YT Buzz",
+  "posts": [
+    {
+      "slug": "blog-ytbuzz",
+      "title": "YT Buzz: a clean YouTube downloader on yt-dlp and FastAPI",
+      "seo_title": "YT Buzz — clean YouTube downloader on yt-dlp | Shubham Mallick",
+      "desc": "YT Buzz is a minimal YouTube downloader web app on yt-dlp and FastAPI: pick 144p to 4K or MP3, no accounts, no tracking, files deleted after sending.",
+      "kicker": "Personal project · Web app · 5 Dec 2026",
+      "keywords": "YT Buzz, YouTube video downloader, yt-dlp web app, FastAPI yt-dlp, download YouTube 4K, YouTube to MP3 no ads, self-hosted YouTube downloader, yt-dlp GUI",
+      "excerpt": "A minimal web app on yt-dlp and FastAPI: paste a link, pick 144p to 4K or MP3. No accounts, no tracking, files deleted after sending. For personal use only.",
+      "h1a": "YT Buzz: one box,",
+      "h1b": "any quality, no ads.",
+      "lede": "YT Buzz is a small web app I built on yt-dlp and FastAPI to save a video in the quality you need, without the pop-ups. Here is how it works, how to run it, and where its limits are.",
+      "acts": [
+        {
+          "label": "Open YT Buzz ↗",
+          "href": "https://yt-buzz.onrender.com",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "YT Buzz vs yt-dlp →",
+          "href": "/blog-ytbuzz-vs-yt-dlp-4k-video-downloader"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/ytbuzz.webp",
+        "alt": "YT Buzz home page with a single box for pasting a YouTube link and a Get Formats button",
+        "w": 1440,
+        "h": 900,
+        "caption": "The YT Buzz home page: paste a link, press Get Formats, pick a quality."
+      },
+      "body": "<p class=\"bp-lead\">YT Buzz is a minimal web app I built to save a YouTube video in the quality you want: paste a link, press Get Formats, pick anything from 144p up to 4K or audio-only MP3. No accounts, no tracking, and files are deleted from the server after they are sent.</p><p><strong>Use it responsibly.</strong> Download only videos you own or have permission to save, and respect YouTube&rsquo;s terms and creators&rsquo; rights. The page itself says &ldquo;For personal use only&rdquo;, and I mean it.</p><h2>Why I built it</h2><p>Most &ldquo;YouTube downloader&rdquo; sites are a maze of pop-ups, fake download buttons and redirects. The actual work of fetching a video is done well by an open-source tool, yt-dlp. What was missing for casual use was a clean, honest page in front of it. YT Buzz is that page: one input, one button, a list of formats.</p><h2>How it works</h2><ul><li><strong>Paste a link</strong> to a video into the box.</li><li><strong>Press Get Formats.</strong> The server asks yt-dlp which qualities are available.</li><li><strong>Pick a quality</strong>, from 144p up to 4K, or choose audio-only MP3.</li><li><strong>Download.</strong> For higher qualities, where video and audio come as separate streams, ffmpeg merges them into one file before it is sent to you.</li></ul><p>Playlists are supported too. Private and age-restricted videos are not.</p><p>In the README&rsquo;s words: &ldquo;Downloads are temporary &mdash; files are deleted from the server after being sent.&rdquo; There are no accounts and no tracking. The footer is plain about what it is: &ldquo;Built with yt-dlp + FastAPI &middot; For personal use only&rdquo; and &ldquo;Developed by Shubham&rdquo;.</p><h2>What&rsquo;s inside</h2><ul><li><strong>Python 3.10+</strong> and <strong>FastAPI</strong> for the small web server.</li><li><strong>yt-dlp</strong> as the engine that reads formats and fetches media.</li><li><strong>ffmpeg</strong> to merge video and audio streams.</li><li><strong>Plain HTML, CSS and JavaScript</strong> for the front end, with no framework.</li></ul><p>Keeping the stack this small was the point. Almost all of the hard work is done by yt-dlp and ffmpeg, two well-maintained tools; YT Buzz is the glue and the interface.</p><h2>Run it yourself</h2><p>You can run YT Buzz on your own machine. With Python, the project&rsquo;s dependencies and ffmpeg installed, start the server from the project folder:</p><div class=\"cmd-strip reveal\"><code><span class=\"p\">❯</span>python main.py</code><button class=\"cmd-copy\" data-copy=\"python main.py\" type=\"button\" data-tip=\"Copy\">Copy</button></div><p>It serves on port 8000, so you open <code>localhost:8000</code> in your browser. The README also has deploy notes for Railway, Render and Docker if you want your own hosted copy. Running it locally is the best option if you use it often: downloads go straight from your own connection and do not depend on a shared free server.</p><h2>Status and limits</h2><p>The public copy runs on Render at yt-buzz.onrender.com. Being a free server, it sleeps when idle, so the first request after a quiet spell can take a while to wake it, and bandwidth is limited, so large 4K files are slower than they would be locally.</p><p>Other limits are worth stating plainly:</p><ul><li>Private and age-restricted videos are not supported.</li><li>It depends on yt-dlp keeping up with changes on YouTube&rsquo;s side; when the site changes, the engine needs an update.</li><li>It is a personal project, not a service with any uptime promise.</li></ul><p>If you want to see how it compares with yt-dlp on its own, a desktop app like 4K Video Downloader and the usual converter sites, read <a href=\"/blog-ytbuzz-vs-yt-dlp-4k-video-downloader\">YT Buzz vs yt-dlp and 4K Video Downloader</a>.</p><p class=\"bp-note\">YT Buzz is a personal project for personal use only. Download only what you own or have permission to save, and respect YouTube&rsquo;s terms and creators&rsquo; rights. The heavy lifting is done by the open-source yt-dlp and ffmpeg projects; credit to their maintainers.</p>",
+      "read": "3 min read"
+    },
+    {
+      "slug": "blog-ytbuzz-vs-yt-dlp-4k-video-downloader",
+      "title": "YT Buzz vs yt-dlp, 4K Video Downloader and converter sites",
+      "seo_title": "YT Buzz vs yt-dlp and 4K Video Downloader | Shubham Mallick",
+      "desc": "YT Buzz vs yt-dlp, 4K Video Downloader and ad-heavy converter sites: a fair look at interface, ads, privacy, speed and who should use which downloader.",
+      "kicker": "Personal project · Comparison · 5 Dec 2026",
+      "keywords": "YT Buzz vs yt-dlp, 4K Video Downloader alternative, yt-dlp web interface, YouTube downloader without ads, best YouTube downloader, YouTube to MP3 safe, yt-dlp GUI",
+      "excerpt": "How my clean yt-dlp web front end compares with yt-dlp itself, the 4K Video Downloader app and ad-heavy converter sites, including where it falls short.",
+      "h1a": "YT Buzz vs the usual",
+      "h1b": "ways to save a video.",
+      "lede": "There are many ways to save a video you have the right to keep. This is an honest look at where YT Buzz fits next to yt-dlp, a desktop app and the converter sites, and who should use which.",
+      "acts": [
+        {
+          "label": "Open YT Buzz ↗",
+          "href": "https://yt-buzz.onrender.com",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Read the YT Buzz brief →",
+          "href": "/blog-ytbuzz"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/ytbuzz.webp",
+        "alt": "YT Buzz home page with a single box for pasting a YouTube link and a Get Formats button",
+        "w": 1440,
+        "h": 900,
+        "caption": "YT Buzz home page. A clean web front end on the open-source yt-dlp."
+      },
+      "body": "<p class=\"bp-lead\">YT Buzz is a clean web front end on top of yt-dlp: no ads, no tracking, and files deleted after they are sent. Here is how it compares, fairly, with yt-dlp itself, the 4K Video Downloader desktop app, and the ad-heavy converter sites most people land on.</p><p><strong>Use it responsibly.</strong> Download only videos you own or have permission to save, and respect YouTube&rsquo;s terms and creators&rsquo; rights. The page itself says &ldquo;For personal use only&rdquo;, and I mean it.</p><h2>The field</h2><ul><li><strong>yt-dlp</strong> is an open-source command-line downloader. It is the engine YT Buzz uses, and it is far more capable than any interface built on it.</li><li><strong>4K Video Downloader</strong> is a desktop app with a graphical interface for saving videos and playlists on your own computer.</li><li><strong>Online converter sites</strong> are the pages you find by searching &ldquo;YouTube to MP3&rdquo;. They need no install, but many are crowded with ads, pop-ups and misleading buttons.</li><li><strong>YT Buzz</strong> is a minimal web app: paste a link, Get Formats, pick 144p to 4K or audio-only MP3. Built with Python, FastAPI, yt-dlp and ffmpeg.</li></ul><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">YT Buzz</th><th scope=\"col\">yt-dlp</th><th scope=\"col\">4K Video Downloader</th><th scope=\"col\">Converter sites</th></tr></thead><tbody><tr><th scope=\"row\">Type</th><td>Web app</td><td>Command-line tool</td><td>Desktop app</td><td>Websites</td></tr><tr><th scope=\"row\">Interface</th><td>One box, pick a format</td><td>Terminal commands</td><td>Graphical app</td><td>Web page</td></tr><tr><th scope=\"row\">Install</th><td>None (or self-host)</td><td>Install the tool</td><td>Install the app</td><td>None</td></tr><tr><th scope=\"row\">Ads / tracking</th><td>None</td><td>None</td><td>Check its terms</td><td>Often heavy ads</td></tr><tr><th scope=\"row\">Quality range</th><td>144p to 4K, MP3</td><td>Very wide</td><td>Wide</td><td>Varies</td></tr><tr><th scope=\"row\">Open source</th><td>Personal project</td><td>Yes</td><td>No</td><td>Usually no</td></tr><tr><th scope=\"row\">Speed</th><td>Free server, sleeps</td><td>Your connection</td><td>Your connection</td><td>Varies</td></tr><tr><th scope=\"row\">Best for</th><td>Occasional, clean use</td><td>Power users</td><td>Regular desktop use</td><td>Avoid if you can</td></tr></tbody></table></div><h2>Where YT Buzz is behind</h2><ul><li><strong>Against yt-dlp:</strong> yt-dlp has a vast range of options, works with many sites beyond YouTube and runs on your own connection. YT Buzz exposes only a small, friendly slice of that.</li><li><strong>Against a desktop app:</strong> 4K Video Downloader runs on your machine, so it is not limited by a shared server, and it is built for people who download regularly.</li><li><strong>On speed and availability:</strong> the public YT Buzz runs on a free Render server. It sleeps when idle, so the first request can be slow, and bandwidth is limited.</li><li><strong>On coverage:</strong> private and age-restricted videos are not supported.</li></ul><h2>Where it is different</h2><ul><li><strong>A clean page.</strong> No ads, no pop-ups, no fake buttons. That is the whole reason it exists, compared with converter sites.</li><li><strong>No accounts, no tracking.</strong> You paste a link and get a file.</li><li><strong>Temporary files.</strong> Downloads are deleted from the server after they are sent.</li><li><strong>Nothing to install</strong> for the person using it, unlike a desktop app or a command-line tool.</li><li><strong>Easy to self-host.</strong> The README covers Railway, Render and Docker, and locally it is a single command.</li></ul><div class=\"cmd-strip reveal\"><code><span class=\"p\">❯</span>python main.py</code><button class=\"cmd-copy\" data-copy=\"python main.py\" type=\"button\" data-tip=\"Copy\">Copy</button></div><p>Run locally, it serves on port 8000, which removes the free-server limits entirely.</p><h2>Who should pick what</h2><ul><li><strong>You are comfortable in a terminal or need advanced options:</strong> use yt-dlp directly.</li><li><strong>You download often and want a polished app:</strong> a desktop app like 4K Video Downloader.</li><li><strong>You need a file now and then and want a clean page with no ads:</strong> YT Buzz, or your own self-hosted copy.</li><li><strong>Ad-heavy converter sites:</strong> best avoided; misleading buttons are a real risk.</li></ul><p>Whatever you choose, the same rule applies: only save videos you own or have permission to keep. For how YT Buzz works inside, read the <a href=\"/blog-ytbuzz\">YT Buzz brief</a>.</p><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept general on purpose. YouTube, 4K Video Downloader and other names are trademarks of their owners. YT Buzz is a personal project for personal use only, built on the open-source yt-dlp and ffmpeg. Back to the <a href=\"/blog-ytbuzz\">brief</a>.</p>",
+      "read": "3 min read"
+    }
+  ]
+}
