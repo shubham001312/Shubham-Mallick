@@ -1,4 +1,4 @@
-const CACHE='sm-v33';
+const CACHE='sm-v34';
 // keep the home page from the start: it is the offline fallback for pages never visited
 self.addEventListener('install', e=>{ self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c=>c.add('/')).catch(()=>{})); });
 self.addEventListener('activate', e=>e.waitUntil((async()=>{
