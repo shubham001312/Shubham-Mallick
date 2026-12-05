@@ -1,0 +1,82 @@
+{
+  "key": "imurun",
+  "name": "IMURUN",
+  "posts": [
+    {
+      "slug": "blog-imurun",
+      "title": "IMURUN: local-first AI chat on its own C++ engine",
+      "seo_title": "IMURUN — local-first AI chat on its own C++ engine, FISH | Shubham Mallick",
+      "desc": "IMURUN is a local-first AI chat from ImuTechz that runs GGUF models on your CPU with its own C++ engine, FISH. How it works, what it does, and its limits.",
+      "kicker": "ImuTechz · Local AI · 5 Dec 2026",
+      "keywords": "local AI chat, run LLM locally, GGUF on CPU, offline AI assistant, IMURUN, FISH inference engine, pip install imurun, private AI chat app",
+      "excerpt": "One process, no cloud: a C++ engine runs GGUF models on your CPU, with tools, connectors and an approval card before every write action.",
+      "read": "3 min read",
+      "h1a": "IMURUN: local AI chat",
+      "h1b": "on an engine we wrote.",
+      "lede": "IMURUN runs open models on your own computer with a C++ engine we built from scratch. Here is how it works, what is inside, and what is still unfinished.",
+      "acts": [
+        {
+          "label": "Open IMURUN ↗",
+          "href": "https://www.imutechz.in/imu",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/imurun",
+          "external": true
+        },
+        {
+          "label": "IMURUN vs Ollama →",
+          "href": "/blog-imurun-vs-ollama-lm-studio"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/imurun.webp",
+        "alt": "The IMURUN product page on imutechz.in in dark theme",
+        "caption": "IMURUN on imutechz.in.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">IMURUN is a local-first AI chat that runs on its own inference engine. A C++ engine we call FISH loads GGUF models on your CPU, a Python server keeps your sessions, tools and connectors, and the whole thing runs as one process on your machine, with no cloud in the loop.</p><h2>Why we built it</h2><p>Most local AI tools are a friendly shell around someone else&rsquo;s engine. That works, but it means the hardest part, the code that actually turns a model file into words, is a black box to the people shipping the app. At ImuTechz we wanted to own that part and learn from it.</p><p>So IMURUN has no llama.cpp underneath. In the words of our own docs: every kernel, the tokenizer and the planner are ours. The goal is a private assistant that can also do real work, with you approving every action that changes something.</p><h2>How it works</h2><p>There are three layers, all in one process:</p><ul><li><strong>FISH</strong>, the C++ engine, runs GGUF models on the CPU.</li><li>A <strong>Python server</strong> hosts sessions, tools and connectors.</li><li>The <strong>Liquid Paper</strong> UI, written in plain JavaScript, opens in a native window (through pywebview) or in your browser.</li></ul><p>It runs on Windows, macOS and Linux, under the MIT licence. Installing it is two words:</p><div class=\"cmd-strip reveal\"><code><span class=\"p\">❯</span>pip install imurun</code><button class=\"cmd-copy\" data-copy=\"pip install imurun\" type=\"button\" data-tip=\"Copy\">Copy</button></div><p>Then run <code>imurun</code>. If you prefer Node, <code>npx imurun</code> is a thin launcher that does the same. You need Python 3.11 to 3.14 (3.12 is the one we recommend). Useful flags: <code>--window</code>, <code>--browser</code>, <code>--port N</code>, <code>--model path.gguf</code> and <code>--get-engine</code>. Your data lives in <code>~/.imurun</code>.</p><h2>Inside the FISH engine</h2><p>FISH memory-maps the GGUF file and keeps the weights quantised. For each matrix multiply it quantises the activations to int8 once, then uses AVX2 integer dot products, with a scalar fallback for CPUs without AVX2. A KV prefix cache avoids redoing work on a repeated prompt start, and when a model is bigger than your free RAM, FISH prefetches the next layer&rsquo;s pages before it needs them.</p><p>It supports six architecture families: llama (including Mistral, DeepSeek distills and Mixtral MoE), qwen2 and qwen3 (with MoE), the Qwen3.5 hybrid, phi3 and gemma2. On our own test (a Ryzen 7 7435HS, Llama-3.2-1B in Q4_K_M), the int8 kernel ran 2.1&times; faster than the f32 path per Q4_K row. That is our measurement on one machine, not an independent benchmark.</p><h2>What it can do</h2><ul><li><strong>Tools in a turn loop.</strong> The model calls tools, and every write action shows an approval card before anything happens.</li><li><strong>Skills and sub-agents</strong> for bigger jobs.</li><li><strong>Web search with no API key.</strong> The model writes the queries; only cleaned, ranked passages with numbered sources reach it.</li><li><strong>Eight connectors:</strong> Gmail, GitHub, Slack, Vercel, Render, Cloudflare, Supabase and Canva, with OAuth tokens kept in your OS keychain, plus any MCP server.</li><li><strong>Local voice:</strong> Whisper for speech-to-text and Piper for text-to-speech.</li><li><strong>On-device tuning</strong> (experimental, off by default): thumbs-up and corrections become a dataset, a LoRA is trained on your machine, checked against the original, and a new GGUF is offered to you.</li></ul><p>The server binds to loopback only, uses a per-run bearer token, caps request bodies at 1 MB, checks the Host header and sends a strict content security policy.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/imurun-docs.webp\" alt=\"The IMURUN documentation page in light theme, with a list of guides\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>The IMURUN docs: 23 guides at imutechz.in/imu/docs.</figcaption></figure><h2>Status and limits</h2><p>IMURUN is at v0.3.4, so it is young. It is CPU-first. A Vulkan backend can run whole layers in VRAM where they fit, but we have tested it on NVIDIA only, and GPU offload for NVIDIA, AMD and Intel is still in progress. The Mac build is CPU-only. On-device tuning is experimental.</p><p>On our R&amp;D tracks page, the FISH engine, the agent loop and web research are marked shipped; GPU offload is in progress; on-device tuning is experimental. The repository had 185 commits at our last check, and there is a 2-minute film on <a href=\"https://youtu.be/bDLHWa3ybqI\" target=\"_blank\" rel=\"noopener\">YouTube</a>.</p><p>If you want to see how it stacks up against Ollama, LM Studio and others, read <a href=\"/blog-imurun-vs-ollama-lm-studio\">IMURUN vs Ollama, LM Studio, Jan and GPT4All</a>.</p><p class=\"bp-note\">IMURUN v0.3.4 is early software from ImuTechz, MIT licensed. GPU offload is in progress and the benchmark above is our own. Source: <a href=\"https://github.com/shubham001312/imurun\" target=\"_blank\" rel=\"noopener\">github.com/shubham001312/imurun</a>.</p>"
+    },
+    {
+      "slug": "blog-imurun-vs-ollama-lm-studio",
+      "title": "IMURUN vs Ollama, LM Studio, Jan and GPT4All",
+      "seo_title": "IMURUN vs Ollama, LM Studio, Jan, GPT4All | Shubham Mallick",
+      "desc": "IMURUN vs Ollama, LM Studio, Jan, GPT4All and llama.cpp: a fair look at running LLMs locally, where IMURUN is behind, where it differs, who should pick what.",
+      "kicker": "ImuTechz · Comparison · 5 Dec 2026",
+      "keywords": "Ollama alternative, LM Studio alternative, IMURUN vs Ollama, run LLM locally, best local LLM app, GPT4All vs Jan, llama.cpp alternative, local AI on CPU",
+      "excerpt": "Ollama, LM Studio, Jan and GPT4All are mature and popular. IMURUN is young and CPU-first, with its own engine and an approval-first agent loop.",
+      "read": "3 min read",
+      "h1a": "IMURUN vs Ollama,",
+      "h1b": "LM Studio and friends.",
+      "lede": "Running a model on your own machine is easy today, thanks to mature tools. Here is a fair side-by-side with IMURUN, including where it falls short.",
+      "acts": [
+        {
+          "label": "Read the IMURUN brief →",
+          "href": "/blog-imurun",
+          "primary": true
+        },
+        {
+          "label": "Open IMURUN ↗",
+          "href": "https://www.imutechz.in/imu",
+          "external": true
+        },
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/imurun",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/imurun-docs.webp",
+        "alt": "The IMURUN documentation page in light theme",
+        "caption": "The IMURUN docs on imutechz.in.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">If you want to run an AI model on your own computer, you already have good choices: Ollama, LM Studio, Jan, GPT4All, or llama.cpp itself. IMURUN is a newer, smaller entry. This is an honest look at where it fits and where the others are simply ahead.</p><h2>The field in one paragraph each</h2><p><strong>Ollama</strong> is a very popular way to run open models locally, and now in the cloud too. It is CLI and API first, and open source under MIT.</p><p><strong>LM Studio</strong> is a desktop app for downloading and chatting with local models. Its site says the runtime uses llama.cpp and MLX under the hood. It is free to use; the app itself is not open source.</p><p><strong>Jan</strong> is an open-source desktop ChatGPT alternative that can also plug in cloud models.</p><p><strong>GPT4All</strong>, from Nomic, is a desktop app for private local models, with LocalDocs for chatting with your own documents.</p><p><strong>llama.cpp</strong> is the C/C++ engine that many local tools are built on.</p><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">IMURUN</th><th scope=\"col\">Ollama</th><th scope=\"col\">LM Studio</th><th scope=\"col\">Jan / GPT4All</th></tr></thead><tbody><tr><th scope=\"row\">Main shape</th><td>Chat app + agent</td><td>CLI + API</td><td>Desktop app</td><td>Desktop apps</td></tr><tr><th scope=\"row\">Engine</th><td>Own C++ (FISH)</td><td>Mature, widely used</td><td>llama.cpp, MLX</td><td>Mature runtimes</td></tr><tr><th scope=\"row\">Open source</th><td>Yes, MIT</td><td>Yes, MIT</td><td>App is not</td><td>Yes</td></tr><tr><th scope=\"row\">Maturity</th><td>Young, v0.3.4</td><td>Mature</td><td>Mature</td><td>Mature</td></tr><tr><th scope=\"row\">GPU</th><td>In progress</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><th scope=\"row\">Write actions</th><td>Approval card each time</td><td>Up to your app</td><td>&mdash;</td><td>&mdash;</td></tr><tr><th scope=\"row\">Built-in connectors</th><td>8 + any MCP</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr><th scope=\"row\">Chat with your docs</th><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>GPT4All LocalDocs</td></tr></tbody></table></div><p>A dash means we are not claiming that feature either way, or that it is not the tool&rsquo;s focus. Check each project&rsquo;s own docs before you decide.</p><h2>Where IMURUN is behind</h2><p>Let us be plain. The tools above are mature and far more popular. They have large communities, many tutorials, and GPU support that has been used by a lot of people for a long time.</p><ul><li><strong>GPU.</strong> IMURUN is CPU-first. Our Vulkan backend runs whole layers in VRAM where they fit, but it has been tested on NVIDIA only, and wider GPU offload is in progress. The Mac build is CPU-only.</li><li><strong>Model coverage.</strong> FISH supports six architecture families. Engines with years of contributors cover more.</li><li><strong>Age.</strong> v0.3.x software will have rough edges that older projects have already sanded down.</li></ul><h2>Where IMURUN is different</h2><p><strong>Its own engine.</strong> There is no llama.cpp underneath. FISH memory-maps the GGUF, keeps weights quantised, quantises activations to int8 once per matmul, uses AVX2 integer dot products, keeps a KV prefix cache and prefetches layers when a model is bigger than free RAM. If you want to read and learn from a small, complete engine, this is one.</p><p><strong>Approval-first agent loop.</strong> The model calls tools in a turn loop, and every write action shows an approval card before it runs. Web search needs no API key, and the model only sees cleaned, ranked passages with numbered sources.</p><p><strong>Connectors.</strong> Gmail, GitHub, Slack, Vercel, Render, Cloudflare, Supabase and Canva are built in, with OAuth tokens in your OS keychain, and any MCP server can be added.</p><p><strong>On-device tuning.</strong> An experimental, off-by-default feature turns your thumbs-up and corrections into a LoRA trained on your own machine, checked against the original before a new GGUF is offered.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/imurun.webp\" alt=\"The IMURUN page on imutechz.in in dark theme\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>IMURUN on imutechz.in.</figcaption></figure><h2>Who should pick what</h2><ul><li>You want the most proven way to serve models to your own scripts: <strong>Ollama</strong>.</li><li>You want a polished desktop app with GPU support today and do not need open source: <strong>LM Studio</strong>.</li><li>You want an open-source desktop chat that can also use cloud models: <strong>Jan</strong>.</li><li>You mainly want to chat with your own documents: <strong>GPT4All</strong> with LocalDocs.</li><li>You are building your own tool and want the common engine: <strong>llama.cpp</strong>.</li><li>You want a private assistant that acts through connectors only after you approve, and you are happy to run young, CPU-first software: try <strong>IMURUN</strong>.</li></ul><p>You do not have to pick one forever. GGUF files are a shared format, so you can keep a model on disk and point IMURUN at it with <code>--model path.gguf</code>.</p><p>New to IMURUN? Start with <a href=\"/blog-imurun\">the IMURUN brief</a>.</p><p class=\"bp-note\">This comparison is our own view as of Dec 2026, kept to general, widely known facts about other tools. Ollama, LM Studio, Jan, GPT4All and llama.cpp are trademarks or projects of their owners.</p>"
+    }
+  ]
+}

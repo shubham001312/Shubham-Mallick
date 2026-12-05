@@ -1,0 +1,72 @@
+{
+  "key": "learnify",
+  "name": "Learnify → Check & Mate",
+  "posts": [
+    {
+      "slug": "blog-learnify",
+      "title": "Learnify to Check & Mate: a learning portal with no build step",
+      "seo_title": "Learnify / Check & Mate — a light LMS for training | Shubham Mallick",
+      "desc": "Check & Mate (formerly Learnify) is a learning management portal: trainers build courses, trainees sit assessments, and results roll up into competency reports.",
+      "kicker": "Personal · Team project · EdTech · 5 Dec 2026",
+      "keywords": "check and mate lms, learnify, learning management portal, lms with ai question generation, fastapi supabase lms, vanilla js lms, capacity building portal, innova 5.0 project",
+      "excerpt": "A team project for Innova 5.0 that grew from an AI study companion into Check & Mate, a learning portal with three roles, formal assessments and competency reports.",
+      "read": "3 min read",
+      "h1a": "From study companion",
+      "h1b": "to a learning portal.",
+      "lede": "Learnify began as an AI learning companion for Indian students. Built by a team for the Innova 5.0 competition, with me as lead developer, it is now Check & Mate: a portal where trainers build courses, trainees sit assessments and every attempt feeds a report.",
+      "acts": [
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/learnify",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Check & Mate vs Moodle →",
+          "href": "/blog-learnify-vs-moodle-google-classroom"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-computer-lab.jpg",
+        "alt": "Rows of desktop computers in a college computer lab",
+        "caption": "A college computer lab, not Check &amp; Mate users. Photo: Arjuna Rao Chavala, CC BY-SA 4.0, via Wikimedia Commons",
+        "w": 1280,
+        "h": 960
+      },
+      "body": "<p class=\"bp-lead\">Check &amp; Mate is &ldquo;a digital capacity building and learning management portal. Trainers build and publish courses, trainees work through them and sit formal assessments, and every attempt rolls up into competency and performance reporting. Single codebase, three roles, no build step.&rdquo; It is a team project built for the Innova 5.0 competition, and I was the lead developer.</p><h2>Where it started</h2><p>The first version was called Learnify. It was an AI learning companion for Indian students, covering college discovery, career guidance and scholarships, built around <strong>Veda</strong>: a multilingual assistant that answered in Hindi, English, Bengali and Tamil, using LLMs with retrieval (RAG) and vector memory.</p><p>Over time the project moved from a companion for one learner to a portal for a whole training programme. The Veda name stayed, now on the performance reports.</p><h2>Three roles, clear gates</h2><ul><li><strong>ALPHA</strong> is the trainee, who takes courses and sits tests.</li><li><strong>MASTER</strong> is the trainer. A new trainer starts as PENDING until an administrator approves them.</li><li><strong>SUPREME</strong> is the administrator. Admin accounts are invite-only, using single-use invites that expire after 7 days. Only SUPREME can publish a course.</li></ul><p>That last rule is deliberate. Trainers can build, but nothing goes live without an administrator&rsquo;s say-so, which suits programmes where content has to be checked.</p><h2>Building a course</h2><p>Courses are made in a five-step wizard that you can leave and come back to: <strong>Basics &rarr; Structure &rarr; Content &rarr; Tests &rarr; Review</strong>. Lessons can be a video (an upload up to 100 MB, or a YouTube link), a reading, a link or a test. A video lesson counts as complete once at least 90% of it has been watched.</p><p>Cover art comes from three places: art derived from the subject, a set of 16 hand-made SVG covers, or your own upload.</p><h2>Tests, exams and AI drafts</h2><p>There are two kinds of checks. <strong>Questionnaires</strong> are for practice; <strong>assessments</strong> are formal exams. During a live exam, staff can extend it, end it, force-submit an attempt or reopen one.</p><p>Question writing can be drafted with AI through Groq, using the <code>openai/gpt-oss-120b</code> model. The flow is draft &rarr; edit &rarr; publish, and nothing reaches a trainee until a human publishes it. The AI saves typing; it does not get the last word.</p><h2>Reports that explain themselves</h2><p>Every attempt feeds Veda-branded performance reports. Scoring is deterministic, so the same answers always get the same marks, and an AI-written narrative sits on top to explain the numbers in words. Trainees are ranked by competency per subject.</p><p>The charts (bars, donuts and sparklines) are drawn as SVG at runtime with no chart library. Around them sit a home feed, notifications, a library, feedback, and an admin console with an audit log and an approval queue.</p><h2>How it is built</h2><p>The front end is plain HTML, CSS and JavaScript using ES modules, with no bundler and no framework. The back end is FastAPI, with Supabase providing Postgres, auth and storage, and Groq for the AI drafting. The API has around 170 operations, all returning one shared response envelope, and test scripts cover route checks, end-to-end flows and rate limits.</p><p>No build step means you can open the code and read what runs. For a team moving quickly during a competition, that mattered.</p><h2>Status and limits</h2><p>This is a competition project built by a team, not a product with an institution behind it. The live build was hosted under the Hosteler domain at <code>learnify.hosteler.shop</code>. It has the pieces a training programme needs, but it has not had the years of real-world use that mature platforms have.</p><p>Curious how it stacks up against the big names? Read <a href=\"/blog-learnify-vs-moodle-google-classroom\">Check &amp; Mate vs Moodle, Google Classroom and Canvas</a>.</p><p class=\"bp-note\">Learnify / Check &amp; Mate is a team project for Innova 5.0; I was lead developer. The photo shows a college computer lab, not Check &amp; Mate users. See the <a href=\"/blog-learnify-vs-moodle-google-classroom\">comparison post</a>.</p>"
+    },
+    {
+      "slug": "blog-learnify-vs-moodle-google-classroom",
+      "title": "Check & Mate vs Moodle, Google Classroom and Canvas",
+      "seo_title": "Check & Mate vs Moodle, Google Classroom, Canvas | Shubham Mallick",
+      "desc": "A fair comparison of Check & Mate, a light learning portal for training programmes, with Moodle, Google Classroom and Canvas: where it is behind and different.",
+      "kicker": "Personal · EdTech · Comparison · 5 Dec 2026",
+      "keywords": "check and mate vs moodle, moodle alternative, google classroom alternative, canvas lms alternative, lightweight lms, lms for training programmes, competency based lms",
+      "excerpt": "A small team-built learning portal next to three platforms used by millions. Where Check & Mate is clearly behind, where it takes a different path, and who should pick what.",
+      "read": "4 min read",
+      "h1a": "A small learning portal",
+      "h1b": "next to the giants.",
+      "lede": "Moodle, Google Classroom and Canvas are mature platforms used by millions. Check & Mate is a team project I led as developer. This is an honest side-by-side, not a sales pitch.",
+      "acts": [
+        {
+          "label": "Read the Check & Mate brief →",
+          "href": "/blog-learnify",
+          "primary": true
+        },
+        {
+          "label": "Source code ↗",
+          "href": "https://github.com/shubham001312/learnify",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/photo-computer-lab.jpg",
+        "alt": "Rows of desktop computers in a college computer lab",
+        "caption": "A college computer lab, not Check &amp; Mate users. Photo: Arjuna Rao Chavala, CC BY-SA 4.0, via Wikimedia Commons",
+        "w": 1280,
+        "h": 960
+      },
+      "body": "<p class=\"bp-lead\">If you need a learning platform for a school or university today, the mature choices are Moodle, Google Classroom and Canvas. Check &amp; Mate does not replace them. It is a lighter portal shaped around one job: running a training programme with approved trainers, formal assessments and competency reports.</p><h2>The field</h2><ul><li><strong>Moodle</strong> &mdash; free and open source under the GPL, written in PHP, self-hosted, with a very large plugin ecosystem.</li><li><strong>Google Classroom</strong> &mdash; free with Google Workspace; simple assignments and grading, close to the Google tools many schools already use.</li><li><strong>Canvas</strong> &mdash; by Instructure, widely used by universities; its core is open source (AGPL) and the hosted service is commercial.</li><li><strong>Check &amp; Mate</strong> &mdash; a team project for the Innova 5.0 competition: vanilla JavaScript front end, FastAPI, Supabase and Groq.</li></ul><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Check &amp; Mate</th><th scope=\"col\">Moodle</th><th scope=\"col\">Google Classroom</th><th scope=\"col\">Canvas</th></tr></thead><tbody><tr><th scope=\"row\">Best known for</th><td>Training programmes</td><td>Flexibility, plugins</td><td>Simplicity</td><td>University courses</td></tr><tr><th scope=\"row\">Licence / cost</th><td>Team project</td><td>Free, GPL</td><td>Free with Workspace</td><td>AGPL core; hosted is paid</td></tr><tr><th scope=\"row\">Hosting</th><td>FastAPI + Supabase</td><td>Self-hosted</td><td>Google-hosted</td><td>Self-host or hosted</td></tr><tr><th scope=\"row\">Trainer onboarding</th><td>Approval-gated</td><td>Admin-managed roles</td><td>Teachers create classes</td><td>Institution-managed</td></tr><tr><th scope=\"row\">Publishing</th><td>Admin publishes</td><td>Configurable</td><td>Teacher posts</td><td>Configurable</td></tr><tr><th scope=\"row\">Reports</th><td>Competency + narrative</td><td>Gradebook, reports</td><td>Grades</td><td>Gradebook, analytics</td></tr><tr><th scope=\"row\">Stack</th><td>Vanilla JS + FastAPI</td><td>PHP</td><td>Google service</td><td>Instructure platform</td></tr><tr><th scope=\"row\">Maturity</th><td>Competition project</td><td>Used by millions</td><td>Used by millions</td><td>Used by millions</td></tr></tbody></table></div><h2>Where Check &amp; Mate is behind</h2><p>Most places that come from age and scale.</p><ul><li><strong>Maturity.</strong> The other three have years of real classrooms behind them. Check &amp; Mate has not been tested at that scale.</li><li><strong>Ecosystem.</strong> Moodle&rsquo;s plugin library and Canvas&rsquo;s integrations cover needs a small project never will.</li><li><strong>Familiarity.</strong> Teachers already know Classroom, and many universities already run Moodle or Canvas. Switching has a real cost.</li><li><strong>Support.</strong> There is no company or large community behind it, only the team that built it.</li></ul><h2>Where it is different</h2><p>Check &amp; Mate is narrower on purpose, and a few choices stand out.</p><ul><li><strong>Approval gates.</strong> A new trainer starts as PENDING until an administrator approves them, admin accounts come from single-use invites that expire after 7 days, and only an administrator can publish a course.</li><li><strong>AI-drafted, human-published.</strong> Questions can be drafted with Groq (<code>openai/gpt-oss-120b</code>), then edited, and nothing reaches a trainee until a human publishes it.</li><li><strong>Competency reports.</strong> Deterministic scoring plus an AI narrative, with trainees ranked by competency per subject and charts drawn as SVG at runtime.</li><li><strong>Exam controls.</strong> Staff can extend, end, force-submit or reopen a live exam.</li><li><strong>Light.</strong> Plain HTML, CSS and ES modules with no bundler or framework, over a single API of around 170 operations.</li></ul><p>The big platforms are adding their own AI features too. I have not compared those in detail here, so I am not claiming Check &amp; Mate is ahead on AI, only that its rule is simple: a person signs off before anything goes live.</p><h2>Who should pick what</h2><ul><li><strong>A school already on Google Workspace</strong> wanting simple assignments: Google Classroom.</li><li><strong>An institution that wants full control and lots of plugins</strong>, and can run its own server: Moodle.</li><li><strong>A university wanting a widely used course platform</strong> with a hosted option: Canvas.</li><li><strong>A small training programme</strong> that wants approval-gated trainers, formal assessments and competency reports in a codebase you can read end to end: Check &amp; Mate is worth a look, with the understanding that it is a competition project.</li></ul><h2>The honest summary</h2><p>Check &amp; Mate shows how far a small team can get with plain web tools and a clear idea of who the users are. It does not compete with platforms used by millions on reach or polish. It competes on focus.</p><p>For the full tour of roles, the course wizard and the reports, read the <a href=\"/blog-learnify\">Check &amp; Mate brief</a>.</p><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept to general, widely known facts about the other platforms. Moodle, Google Classroom and Canvas are trademarks of their owners. Check &amp; Mate is a team project for Innova 5.0. Back to the <a href=\"/blog-learnify\">brief</a>.</p>"
+    }
+  ]
+}

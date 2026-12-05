@@ -1,0 +1,72 @@
+{
+  "key": "newsbuzz",
+  "name": "NewsBuzz",
+  "posts": [
+    {
+      "slug": "blog-newsbuzz",
+      "title": "NewsBuzz: a bilingual West Bengal news site on GitHub Pages",
+      "seo_title": "NewsBuzz — bilingual West Bengal news site | Shubham Mallick",
+      "desc": "NewsBuzz is a bilingual English/Bengali news site for West Bengal and India on GitHub Pages, with a govt schemes section, weather and an AI admin desk.",
+      "kicker": "Personal project · News · 5 Dec 2026",
+      "keywords": "NewsBuzz, West Bengal news site, Bengali news website, bilingual news site, govt schemes news West Bengal, AI news generator, GitHub Pages news site, Kolkata weather news",
+      "excerpt": "A bilingual West Bengal news site on free static hosting, with a Govt Schemes section, Kolkata weather and an AI admin desk, plus what it taught me about automated news.",
+      "h1a": "NewsBuzz: Bengal's news,",
+      "h1b": "in two languages.",
+      "lede": "NewsBuzz is a bilingual West Bengal and India news site I built as a static page on GitHub Pages. Here is what it does, how its AI admin desk works, and why automated news still needs a human editor.",
+      "acts": [
+        {
+          "label": "Open NewsBuzz ↗",
+          "href": "https://shubham001312.github.io/newsbuzz",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "NewsBuzz vs Google News →",
+          "href": "/blog-newsbuzz-vs-google-news-inshorts"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/newsbuzz.webp",
+        "alt": "NewsBuzz home page with a newspaper-style masthead, category bar, breaking-news ticker and Kolkata weather widget",
+        "w": 1440,
+        "h": 900,
+        "caption": "The NewsBuzz home page: masthead, sections, breaking-news ticker and the Kolkata weather widget."
+      },
+      "body": "<p class=\"bp-lead\">NewsBuzz is a bilingual news site I built for West Bengal and India, with a newspaper-style masthead and a one-click switch between English and Bengali. It runs entirely as a static page on GitHub Pages, yet it carries a full admin desk with AI article drafting, RSS import and a monitor for government sources.</p><h2>What NewsBuzz is</h2><p>The masthead reads &ldquo;NewsBuzz &mdash; বাংলা ও ভারতের সংবাদ&rdquo;, with &ldquo;Est. 2026 &middot; West Bengal, India&rdquo; underneath and the tagline &ldquo;Truth &middot; Speed &middot; Integrity&rdquo;. The site describes itself as &ldquo;West Bengal &amp; India&rsquo;s trusted news source&rdquo;. That is its tagline, the promise I wanted the design to aim at, not a claim that it has earned that trust yet.</p><p>I wanted something that felt like opening a local paper rather than scrolling a feed: a clear masthead, sections you recognise, and the news that matters to someone living in Bengal near the top instead of buried under national headlines.</p><h2>What&rsquo;s on the front page</h2><p>The reader side is built around a few simple ideas:</p><ul><li><strong>Two languages.</strong> An English/Bengali toggle switches the interface, so the same site works for readers who are more at home in either language.</li><li><strong>Sections that fit the region.</strong> West Bengal, National, Govt Schemes, Politics, Crime &amp; Law, Education, Sports and Weather, plus a Saved section for stories you want to come back to.</li><li><strong>A breaking-news ticker</strong> across the top and <strong>trending hashtag chips</strong> for what people are following.</li><li><strong>A Kolkata weather widget</strong> with a 3-day forecast.</li><li><strong>Search</strong>, and <strong>share buttons</strong> for X, Facebook, WhatsApp and LinkedIn.</li><li><strong>An AI news-desk chat widget</strong> for asking about the stories on the site.</li></ul><p>There are also ad slots in the layout, so the page is ready to carry advertising if it ever needs to pay for itself.</p><p>The Govt Schemes section is the one I care about most. Scheme announcements are the kind of news that directly changes people&rsquo;s lives, yet they are often hard to find in a busy general feed. Giving them their own tab was a deliberate choice.</p><h2>The admin desk inside a static page</h2><p>Behind the reader view, the page includes an admin panel. It is the most ambitious part of the project:</p><ul><li><strong>AI article generation</strong>, using models reached through OpenRouter.</li><li><strong>Hot topics</strong>, to see what is worth covering.</li><li><strong>Auto-publish</strong>, which scans 8 categories every 2 hours.</li><li><strong>RSS import</strong>, to pull in items from existing feeds.</li><li><strong>A government-source monitor</strong> that watches official sources such as PIB and MyGov.</li><li><strong>Analytics, SEO tools and backups.</strong></li></ul><p>All of this sits in a site that is hosted for free on GitHub Pages. There is no traditional server of my own to pay for or maintain, which is a big part of why the project was possible for a student to run at all.</p><h2>The lesson: automated news needs a human editor</h2><p>Building the auto-publish and AI drafting features taught me the most important thing about this project. Language models can write fluent paragraphs about events they have not verified. A fluent mistake in a news story is worse than a typo, because it reads as fact.</p><p>So the design principle I now hold to is simple: AI can help draft, summarise and spot topics, but a person should review every story before it goes out, and every story should link to its sources so readers can check for themselves. The government-source monitor is useful precisely because it points back to the official release; that link is what makes a story checkable.</p><p>If you read NewsBuzz, treat it as you would any small, independent site: check important claims against the original source.</p><h2>Status and limits</h2><p>NewsBuzz is a personal project, live on GitHub Pages. It is not a newsroom with reporters; it is one developer&rsquo;s attempt to build the tools a small regional news desk would need. Static hosting keeps it free, but it also means the site depends on the browser and outside services for everything dynamic.</p><p>If you are curious how it stacks up against the places most people actually get their news, I wrote a separate, honest <a href=\"/blog-newsbuzz-vs-google-news-inshorts\">comparison with Google News, Inshorts and established Bengali newspapers&rsquo; websites</a>.</p><p class=\"bp-note\">NewsBuzz is a personal project by Shubham Mallick, not a registered news organisation. AI-assisted stories need human review and source links before anyone should rely on them. The tagline quoted above is the site&rsquo;s own wording.</p>",
+      "read": "4 min read"
+    },
+    {
+      "slug": "blog-newsbuzz-vs-google-news-inshorts",
+      "title": "NewsBuzz vs Google News, Inshorts and Bengali papers",
+      "seo_title": "NewsBuzz vs Google News and Inshorts | Shubham Mallick",
+      "desc": "NewsBuzz vs Google News, Inshorts and established Bengali newspapers' websites: a fair look at coverage, language, trust and who should read what.",
+      "kicker": "Personal project · Comparison · 5 Dec 2026",
+      "keywords": "NewsBuzz vs Google News, Google News alternative West Bengal, Inshorts alternative, Bengali news website, West Bengal news app, regional news India, bilingual news site",
+      "excerpt": "A fair side-by-side of my small bilingual news site against Google News, Inshorts and established Bengali newspapers, including where it is clearly behind.",
+      "h1a": "NewsBuzz vs the big",
+      "h1b": "news sources, honestly.",
+      "lede": "Google News, Inshorts and established Bengali newspapers are where most people get their news. This is where my small West Bengal site sits next to them, and who should use what.",
+      "acts": [
+        {
+          "label": "Open NewsBuzz ↗",
+          "href": "https://shubham001312.github.io/newsbuzz",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Read the NewsBuzz brief →",
+          "href": "/blog-newsbuzz"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/newsbuzz.webp",
+        "alt": "NewsBuzz home page with a newspaper-style masthead, category bar, breaking-news ticker and Kolkata weather widget",
+        "w": 1440,
+        "h": 900,
+        "caption": "NewsBuzz home page. A small personal project, compared here with far larger news services."
+      },
+      "body": "<p class=\"bp-lead\">NewsBuzz is a small, bilingual West Bengal news site I built on free static hosting. Google News, Inshorts and the websites of established Bengali newspapers are where most readers actually go for news, and this post is an honest look at where NewsBuzz sits next to them.</p><h2>The field</h2><p>These are very different kinds of products, so it helps to be clear about what each one is:</p><ul><li><strong>Google News</strong> is an aggregator. It does not write stories; it collects and ranks articles from a huge range of publishers and links you to them.</li><li><strong>Inshorts</strong> is an app built around 60-word summaries, so you can skim many stories quickly and tap through for more.</li><li><strong>Established Bengali newspapers&rsquo; websites</strong> carry the reporting of real newsrooms with their own journalists and editors.</li><li><strong>NewsBuzz</strong> is a single static site with a West Bengal focus, an English/Bengali toggle, a Govt Schemes section, a Kolkata weather widget and an AI-assisted admin desk.</li></ul><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">NewsBuzz</th><th scope=\"col\">Google News</th><th scope=\"col\">Inshorts</th><th scope=\"col\">Bengali papers&rsquo; sites</th></tr></thead><tbody><tr><th scope=\"row\">What it is</th><td>Small bilingual regional site</td><td>News aggregator</td><td>Short-summary news app</td><td>Websites of established newspapers</td></tr><tr><th scope=\"row\">Who writes</th><td>AI-assisted drafts, needs human review</td><td>Links to many publishers</td><td>Summaries of stories</td><td>Their own reporters and editors</td></tr><tr><th scope=\"row\">Regional focus</th><td>West Bengal first</td><td>Personalised, broad</td><td>Broad</td><td>Strong Bengal coverage</td></tr><tr><th scope=\"row\">Language</th><td>English / Bengali toggle</td><td>Many editions</td><td>Varies</td><td>Mainly Bengali</td></tr><tr><th scope=\"row\">Govt schemes</th><td>Dedicated section</td><td>Mixed into feeds</td><td>Mixed into feeds</td><td>Covered as news</td></tr><tr><th scope=\"row\">Weather</th><td>Kolkata, 3-day forecast</td><td>Not the focus</td><td>Not the focus</td><td>Varies by site</td></tr><tr><th scope=\"row\">Track record</th><td>New, personal project</td><td>Long, very widely used</td><td>Well established</td><td>Decades in print</td></tr><tr><th scope=\"row\">Hosting</th><td>Free static hosting</td><td>Google&rsquo;s infrastructure</td><td>Company-run app</td><td>Publisher-run</td></tr></tbody></table></div><h2>Where NewsBuzz is behind</h2><p>On the things that matter most in news, NewsBuzz is clearly behind:</p><ul><li><strong>Reporting.</strong> Newspapers have people on the ground. NewsBuzz has no reporters; its admin desk relies on RSS imports, official-source monitoring and AI drafting.</li><li><strong>Trust and track record.</strong> Established papers have decades of reputation. Google News draws from many publishers at once, so one weak source matters less. NewsBuzz is new and personal.</li><li><strong>Breadth.</strong> An aggregator covers far more ground than any single small site can.</li><li><strong>Scale and reliability.</strong> These services are run by large teams. NewsBuzz is run by one student on free hosting.</li></ul><p>The biggest risk is AI-written content. The admin panel can generate articles and auto-publish after scanning 8 categories every 2 hours. That is powerful, and it is also exactly how a wrong claim could reach readers. The responsible setup is a human editor between the model and the front page, with every story linking to its source.</p><h2>Where it is different</h2><p>NewsBuzz is not trying to be a better Google News. Its angle is narrower:</p><ul><li><strong>West Bengal first.</strong> The section list starts with West Bengal, then National, then the rest.</li><li><strong>A Govt Schemes section of its own</strong>, with a monitor for official sources such as PIB and MyGov, so scheme news does not get lost.</li><li><strong>A one-click English/Bengali toggle</strong> on the same page.</li><li><strong>Local utility</strong> in the form of a Kolkata weather widget with a 3-day forecast.</li><li><strong>Near-zero running cost</strong>, because the whole thing is hosted on GitHub Pages.</li></ul><p>For me it is also a learning project: it shows what one developer can build with a static page, RSS, an AI provider through OpenRouter and some care in the design.</p><h2>Who should pick what</h2><ul><li><strong>You want reliable, reported news about Bengal:</strong> read an established Bengali newspaper&rsquo;s website.</li><li><strong>You want everything in one feed from many sources:</strong> Google News.</li><li><strong>You want to skim headlines in a few minutes:</strong> Inshorts.</li><li><strong>You are a developer curious how a bilingual, regional news site with an AI admin desk can run on free hosting:</strong> look at NewsBuzz, and read the <a href=\"/blog-newsbuzz\">NewsBuzz brief</a> for how it works.</li></ul><p>Whatever you read, check important stories against the original source, especially anything about government schemes, dates or deadlines.</p><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept general on purpose. Google News, Inshorts and other names are trademarks of their owners. NewsBuzz is a personal project; AI-assisted stories need human review and source links. Read the <a href=\"/blog-newsbuzz\">brief</a> for the full picture.</p>",
+      "read": "4 min read"
+    }
+  ]
+}

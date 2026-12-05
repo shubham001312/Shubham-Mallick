@@ -1,0 +1,72 @@
+{
+  "key": "stacks",
+  "name": "AI Stacks",
+  "posts": [
+    {
+      "slug": "blog-stacks",
+      "title": "AI Stacks: sets of agent skills with one install command",
+      "seo_title": "AI Stacks — agent skill sets, one install command | Shubham Mallick",
+      "desc": "ImuTechz AI Stacks bundle open-source agent skills into sets with one install command and an automated check, for Claude Code, Codex, Cursor and four more.",
+      "kicker": "ImuTechz · AI Stacks · 5 Dec 2026",
+      "keywords": "AI agent skills bundle, Claude Code skills, install skills Cursor, skill stack, SKILL.md install, Codex skills, Gemini CLI skills, AI Stacks ImuTechz",
+      "excerpt": "Curated sets of open-source skills with one install command each, an automated check of every skill file, and support for 7 agents.",
+      "read": "3 min read",
+      "h1a": "The right skills for a job,",
+      "h1b": "in one install command.",
+      "lede": "A stack is a checked set of open-source skills that installs into your AI agent with one command. Here is what we curate and how it works.",
+      "acts": [
+        {
+          "label": "Open AI Stacks ↗",
+          "href": "https://www.imutechz.in/stacks",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Stacks vs marketplaces →",
+          "href": "/blog-stacks-vs-plugin-marketplaces"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/stacks.webp",
+        "alt": "The AI Stacks page on imutechz.in in dark theme",
+        "caption": "AI Stacks on imutechz.in/stacks.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">AI Stacks are sets of open-source agent skills that install with one command. Each stack is checked, each skill file gets an automated check, and the same stack installs into seven different AI agents.</p><h2>The problem stacks solve</h2><p>A skill is a folder with a SKILL.md file that teaches an AI agent how to do one kind of job: make a slide deck, test a web app, review code. Skills are useful one at a time, but real work usually needs a handful of them together. Finding the right five, checking each one, and installing them one by one is slow, and easy to get wrong.</p><p>Stacks bundle that work. Our page at <a href=\"https://www.imutechz.in/stacks\" target=\"_blank\" rel=\"noopener\">imutechz.in/stacks</a> puts it simply: &ldquo;Your tools. Your workflow. Discover, combine and install the skills that power your AI agents.&rdquo;</p><h2>What a stack gives you</h2><ul><li><strong>One install command</strong> for the whole set.</li><li><strong>An automated check</strong> of every skill file in it.</li><li><strong>Seven agents:</strong> Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode and Windsurf.</li><li><strong>A page you can share</strong>, so a team or a class can install the same set.</li></ul><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/stack-detail.webp\" alt=\"The Claude Code essentials stack page in dark theme, listing its skills and an install command\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>A stack page: Claude Code essentials.</figcaption></figure><h2>The stacks we curate</h2><p>These are put together by ImuTechz, and each one is checked for a one-step install:</p><ul><li><strong>Claude Code essentials</strong> (8 skills): Anthropic&rsquo;s own general-purpose skills, for writing new skills and MCP servers, designing frontends, testing web apps, and working with Word, Excel, PowerPoint and PDF.</li><li><strong>Frontend and UI</strong> (7 skills).</li><li><strong>Excel, Word, PowerPoint and PDF</strong> (8 skills).</li><li><strong>Research and search</strong> (6 skills).</li><li><strong>Browser automation and scraping</strong> (5 skills).</li><li><strong>Code review and testing</strong> (7 skills).</li></ul><p>We kept the list short on purpose. A stack is only useful if you can trust that it installs and that the skills inside belong together.</p><h2>Community stacks</h2><p>Members can share their own stacks too. These are clearly marked &ldquo;Not reviewed by ImuTechz&rdquo;, so you always know whether a set came from us or from another user. Treat a community stack like a recommendation from a stranger: often helpful, but worth reading before you install.</p><p>Who is this for? Anyone who uses an AI coding or work agent and wants it to be better at a common job without spending an afternoon picking skills: a student who writes reports in Word, a developer setting up code review, a small team that wants everyone on the same setup.</p><h2>Finding and building stacks</h2><p>You can filter stacks by purpose and by the agent they install into, and sort them by recommended, most copied, newest or most skills.</p><p>If none fits, the composer lets you build your own. You pick from more than 5,000 skills in the <a href=\"/blog-directory\">ImuTechz directory</a>, the composer checks them, and you get one link with one install command that you can share. It is a good way to hand a new teammate or a classmate exactly the setup you use.</p><h2>Limits to know</h2><p>Stacks are made of third-party open-source skills. Our checks are automated and can catch obvious problems, but they are not an audit, and a community stack has not been reviewed by us at all. Read what you install, especially skills that run scripts. Skills also change upstream, so a stack is a snapshot of good choices, not a promise that every skill will stay the same.</p><p>How does this compare with plugin marketplaces and installing skills one by one? See <a href=\"/blog-stacks-vs-plugin-marketplaces\">Stacks vs plugin marketplaces and one-by-one installs</a>.</p><p class=\"bp-note\">AI Stacks is a free ImuTechz page. Skills inside stacks belong to their authors and keep their own licences. Community stacks are not reviewed by ImuTechz.</p>"
+    },
+    {
+      "slug": "blog-stacks-vs-plugin-marketplaces",
+      "title": "AI Stacks vs plugin marketplaces and one-by-one installs",
+      "seo_title": "AI Stacks vs plugin marketplaces and awesome lists | Shubham Mallick",
+      "desc": "How ImuTechz AI Stacks compare with installing skills one by one, Claude Code plugin marketplaces, awesome lists and starter repos. Who should pick which.",
+      "kicker": "ImuTechz · Comparison · 5 Dec 2026",
+      "keywords": "Claude Code plugin marketplace, install agent skills, npx skills add, awesome Claude skills, skill bundle vs plugin, share Claude Code setup, Cursor skills install",
+      "excerpt": "Plugin marketplaces feel built in; one-by-one installs give full control. Stacks sit between: a checked set, one command, seven agents.",
+      "read": "3 min read",
+      "h1a": "Stacks vs marketplaces,",
+      "h1b": "lists and one-by-one.",
+      "lede": "Every way of installing agent skills has a trade-off. Here is a fair look at where stacks fit, and where the alternatives are better.",
+      "acts": [
+        {
+          "label": "Read the Stacks brief →",
+          "href": "/blog-stacks",
+          "primary": true
+        },
+        {
+          "label": "Open AI Stacks ↗",
+          "href": "https://www.imutechz.in/stacks",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/stack-detail.webp",
+        "alt": "The Claude Code essentials stack page in dark theme",
+        "caption": "The Claude Code essentials stack.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">There are several ways to get a set of skills into your AI agent: install them one at a time, use a plugin marketplace, follow an awesome list, or copy someone&rsquo;s starter repo. Stacks are our attempt at a middle path. Here is how they compare.</p><h2>The usual ways</h2><p><strong>One by one.</strong> You copy each skill folder into your agent&rsquo;s skills directory, or run <code>npx skills add</code> once per skill with the open <code>skills</code> CLI. Full control, but slow for more than a couple of skills, and you check each one yourself.</p><p><strong>Claude Code plugin marketplaces.</strong> A marketplace is a repo that bundles skills and other pieces, installed inside Claude Code with <code>/plugin</code>. A clean, built-in way to install bundles, made for Claude Code.</p><p><strong>Awesome lists.</strong> Curated lists of links on GitHub. Great for discovery, but there is no install step; you follow links and install by hand.</p><p><strong>Dotfile and starter repos.</strong> Someone shares their whole setup and you clone it. Fast if your setup matches theirs, but you take everything, and it can be hard to see what is inside.</p><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Stacks</th><th scope=\"col\">One by one</th><th scope=\"col\">Plugin marketplace</th><th scope=\"col\">Awesome list</th></tr></thead><tbody><tr><th scope=\"row\">Install</th><td>One command per stack</td><td>One per skill</td><td><code>/plugin</code> in Claude Code</td><td>By hand</td></tr><tr><th scope=\"row\">Agents</th><td>7</td><td>Many, via <code>skills</code> CLI</td><td>Claude Code</td><td>Any</td></tr><tr><th scope=\"row\">Curation</th><td>ImuTechz or community, labelled</td><td>You</td><td>Marketplace owner</td><td>List owner</td></tr><tr><th scope=\"row\">Skill-file check</th><td>Automated, every skill</td><td>You</td><td>&mdash;</td><td>No</td></tr><tr><th scope=\"row\">Share a set</th><td>One link</td><td>A list of commands</td><td>Marketplace name</td><td>A link</td></tr><tr><th scope=\"row\">Build your own</th><td>Composer, 5,000+ skills</td><td>Yes</td><td>Write a marketplace</td><td>Fork the list</td></tr></tbody></table></div><p>A dash means we are not making a claim either way.</p><h2>Where stacks are behind</h2><ul><li><strong>Built-in feel.</strong> A plugin marketplace is part of Claude Code itself. Stacks are a web page that gives you a command.</li><li><strong>Full control.</strong> Installing one by one means you choose, read and pin every skill. A stack is someone else&rsquo;s choice, even when it is a good one.</li><li><strong>Scale.</strong> We curate six stacks. Awesome lists and marketplaces across the community cover far more ground.</li><li><strong>Review depth.</strong> Our check is automated. It is not an audit, and community stacks are marked &ldquo;Not reviewed by ImuTechz&rdquo;.</li></ul><h2>Where stacks are different</h2><p><strong>One command, seven agents.</strong> The same stack installs into Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode and Windsurf. If your team uses different agents, everyone can still share one set.</p><p><strong>A check on every skill file.</strong> Each skill in a stack gets an automated check, and the curated stacks are each checked for a one-step install.</p><p><strong>A page you can send.</strong> Each stack has its own page, and the composer turns your own picks into one link with one command.</p><p><strong>Clear labels.</strong> You always see whether a stack is curated by ImuTechz or shared by a member.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/stacks.webp\" alt=\"The AI Stacks page on imutechz.in in dark theme, with stack cards and filters\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>The Stacks page, with filters by purpose and agent.</figcaption></figure><h2>Who should pick what</h2><ul><li>You use only Claude Code and like built-in tools: a <strong>plugin marketplace</strong>.</li><li>You need one or two skills and want to read every line: <strong>install them one by one</strong>.</li><li>You are exploring a topic: an <strong>awesome list</strong>.</li><li>You want to copy a friend&rsquo;s whole environment: their <strong>starter repo</strong>.</li><li>You want a checked set for a common job, across several agents, that you can share with one link: a <strong>stack</strong>.</li></ul><p>These are not either-or. Our own Claude Code essentials stack bundles Anthropic&rsquo;s skills, which you could also install from Anthropic&rsquo;s marketplace.</p><p>For more on how stacks work, read <a href=\"/blog-stacks\">the AI Stacks brief</a>.</p><p class=\"bp-note\">This comparison is our own view as of Dec 2026. Claude Code is a product of Anthropic; other names belong to their owners. Our skill checks are automated and are not an audit.</p>"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "key": "directory",
+  "name": "Agents & Skills Directory",
+  "posts": [
+    {
+      "slug": "blog-directory",
+      "title": "A free directory of 13,403 open-source AI agents and skills",
+      "seo_title": "ImuTechz Agents & Skills Directory, free and no account | Shubham Mallick",
+      "desc": "The ImuTechz directory indexes 13,403 open-source AI agents and skills from GitHub. Plain-words search, task hubs, free downloads, no account needed.",
+      "kicker": "ImuTechz · Directory · 5 Dec 2026",
+      "keywords": "AI agents directory, agent skills directory, open source AI agents, Claude skills list, SKILL.md skills, find AI tools for Excel, free AI agents GitHub, ImuTechz directory",
+      "excerpt": "13,403 open-source agents and skills from GitHub, searchable in plain words, browsable by task, free to download with no account.",
+      "read": "3 min read",
+      "h1a": "Every open-source agent,",
+      "h1b": "searchable in plain words.",
+      "lede": "We index open-source AI agents and skills from GitHub so you can find one by describing your task. Here is what it does and how we keep it honest.",
+      "acts": [
+        {
+          "label": "Open the directory ↗",
+          "href": "https://www.imutechz.in/agents",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Directory vs skills.sh →",
+          "href": "/blog-directory-vs-skills-sh"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/directory.webp",
+        "alt": "The ImuTechz Agents and Skills Directory page in light theme",
+        "caption": "The directory on imutechz.in/agents.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">The ImuTechz Agents &amp; Skills Directory is a free index of open-source AI agents and skills, gathered from GitHub. You can search it in plain words, browse it by task, and download what you need without making an account.</p><h2>What it is</h2><p>The directory lives at <a href=\"https://www.imutechz.in/agents\" target=\"_blank\" rel=\"noopener\">imutechz.in/agents</a>. As of this writing the live page shows 13,403 entries: 7,728 agents and 5,675 skills, across 23 fields. Stars, licence and activity come straight from GitHub, and the page shows when they were last checked (24/11/2026 at the time of writing).</p><p>No account is needed to browse or download. To keep things fair for everyone, there is a limit of 120 downloads an hour.</p><h2>Why we built it</h2><p>There are thousands of agents and skills on GitHub, and most of them are hard to find unless you already know the exact name. Many people who would benefit from them are not developers: a student who wants help with a report, a small business owner working in Excel, someone who wants to run AI offline. We wanted one place where you can describe what you need in normal words and get a useful shortlist.</p><p>It is also the part of imutechz.in that most of our visitors come for, which is why we keep putting work into it.</p><h2>Search that understands the need</h2><p>Type what you want in plain words, then press Enter. The search tries to understand the request: a type word becomes a filter, the subject must match, and style words only change the order of results. Under that there is meaning search, using a small embedding model (bge-small) that runs on our own server, combined with keyword search.</p><p>We measure it. On a test set of 42 searches, judged blind, nDCG@10 went from 0.681 to 0.742, and top-3 success went from 88% to 95% after meaning search shipped in December 2026. It is a small test set, so we treat it as a guide, not a final score.</p><h2>Browsing and entry pages</h2><p>If you would rather browse, there are task hubs: Excel; Word, PDF and slides; Students; Small business; Video and voice; Research and writing; Run AI offline; Automation; Web design; and Security. You can filter by kind and field and change the sort order.</p><p>Each card shows the logo, name, a kind badge, the repo, a description, stars, licence, language, last update and field, with buttons to compare, save or download.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/directory-entry.webp\" alt=\"A directory entry page for firecrawl in light theme, with download and install buttons\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>An entry page, here for firecrawl.</figcaption></figure><p>Every entry has its own page with a .zip download, save, share, add to a stack, a GitHub link, a clone or install command, stars, rank in its field, language, licence, last push and tags. Skill pages also offer a one-line install for 7 agents through the open <code>skills</code> CLI, in the form <code>npx skills add &lt;owner/repo&gt; --skill &lt;name&gt; -a &lt;agent&gt;</code>.</p><h2>Safety, stated honestly</h2><p>Entries are third-party code. We do not audit them, and each entry page says so, with a &ldquo;report a problem&rdquo; link. On skill pages, your browser runs an automated pattern check of the SKILL.md file. It is clearly labelled as <em>not an audit</em>: it can flag obvious patterns, but it cannot prove a skill is safe. Read what you install.</p><h2>How the catalogue stays fresh</h2><p>A pipeline re-harvests GitHub on a schedule. Dead entries drop out, broken taglines are repaired, and provenance is kept so you can always trace an entry back to its source. QA tests gate every build, so a bad harvest does not reach the live site.</p><p>Curious how it compares with skills.sh and other directories? Read <a href=\"/blog-directory-vs-skills-sh\">ImuTechz Directory vs skills.sh and others</a>.</p><p class=\"bp-note\">The directory lists third-party open-source projects that ImuTechz has not audited. Counts and dates are from the live page at the time of writing and change as the catalogue is refreshed.</p>"
+    },
+    {
+      "slug": "blog-directory-vs-skills-sh",
+      "title": "ImuTechz Directory vs skills.sh and other skill directories",
+      "seo_title": "ImuTechz Directory vs skills.sh, SkillsMP, Glama | Shubham Mallick",
+      "desc": "How the ImuTechz Agents & Skills Directory compares with skills.sh, SkillsMP, Glama, cursor.directory and awesome lists: safety, and where we are behind.",
+      "kicker": "ImuTechz · Comparison · 5 Dec 2026",
+      "keywords": "skills.sh alternative, AI skills directory comparison, SkillsMP vs skills.sh, cursor.directory alternative, malicious agent skills, best agent skills directory, awesome AI agents list",
+      "excerpt": "skills.sh and others are bigger. Our angle: plain-language search, task hubs, install for 7 agents, and a clear safety notice.",
+      "read": "3 min read",
+      "h1a": "Our directory vs skills.sh",
+      "h1b": "and the rest of the field.",
+      "lede": "Skill directories are multiplying, and most are larger than ours. Here is an honest side-by-side, with a closer look at safety.",
+      "acts": [
+        {
+          "label": "Read the directory brief →",
+          "href": "/blog-directory",
+          "primary": true
+        },
+        {
+          "label": "Open the directory ↗",
+          "href": "https://www.imutechz.in/agents",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/directory-entry.webp",
+        "alt": "A directory entry page for firecrawl in light theme",
+        "caption": "An entry page in the ImuTechz directory.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">Agent skills are now easy to share and easy to install, and several directories have grown up around them. Ours is one of them. Here is a fair look at how the ImuTechz directory compares with skills.sh, SkillsMP, Glama, cursor.directory and the classic GitHub &ldquo;awesome&rdquo; lists.</p><h2>The field</h2><ul><li><strong>skills.sh</strong> is the directory behind Vercel&rsquo;s open <code>skills</code> CLI, launched in January 2026. It ranks skills by installs, and the CLI installs skills into many agents.</li><li><strong>SkillsMP</strong> and <strong>Glama</strong> are other directories in this space.</li><li><strong>cursor.directory</strong> focuses on Cursor users; it says it has around 120k monthly unique visitors.</li><li><strong>Awesome lists</strong> on GitHub are hand-curated link lists. Simple and often excellent, but just links.</li></ul><p>All of these are bigger or older than ours. That matters: more people means more signal about what is actually good.</p><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">ImuTechz</th><th scope=\"col\">skills.sh</th><th scope=\"col\">Other directories</th><th scope=\"col\">Awesome lists</th></tr></thead><tbody><tr><th scope=\"row\">What it lists</th><td>Agents + skills</td><td>Skills</td><td>Varies by site</td><td>Links</td></tr><tr><th scope=\"row\">Ranking signal</th><td>Plain-words search + GitHub data</td><td>Installs</td><td>Varies</td><td>Curator&rsquo;s choice</td></tr><tr><th scope=\"row\">Browse by task</th><td>10 task hubs</td><td>&mdash;</td><td>Varies</td><td>Sections</td></tr><tr><th scope=\"row\">One-line install</th><td>7 agents, via <code>skills</code> CLI</td><td>Many agents, own CLI</td><td>Varies</td><td>No</td></tr><tr><th scope=\"row\">Safety signal</th><td>Pattern check, labelled not an audit</td><td>&mdash;</td><td>Varies</td><td>No</td></tr><tr><th scope=\"row\">Account needed</th><td>No</td><td>&mdash;</td><td>Varies</td><td>No</td></tr><tr><th scope=\"row\">Scale</th><td>Smaller</td><td>Large</td><td>Varies</td><td>Varies</td></tr></tbody></table></div><p>A dash or &ldquo;varies&rdquo; means we are not making a claim about that site. Check each one yourself.</p><h2>Why safety deserves a column</h2><p>A skill is instructions and sometimes scripts that your agent will follow. That is powerful, and it is also a risk. Two studies we cite: one found 157 confirmed malicious skills in a set of 98k (<a href=\"https://arxiv.org/abs/2602.06547\" target=\"_blank\" rel=\"noopener\">arXiv 2602.06547</a>); another found that 13.4% of skills on ClawHub and skills.sh had a critical issue (<a href=\"https://arxiv.org/abs/2605.28588\" target=\"_blank\" rel=\"noopener\">arXiv 2605.28588</a>).</p><p>As far as we can see, no large directory leads on safety yet. We do not either, but we try to be clear. Every entry page says the code is third-party and not audited by ImuTechz, with a report link. Skill pages run an automated pattern check of the SKILL.md in your browser and label it plainly as <em>not an audit</em>.</p><h2>Where we are behind</h2><ul><li><strong>Size and signal.</strong> skills.sh can rank by real installs because its CLI is widely used. We lean on GitHub stars, licence and activity, which say less about whether a skill works well.</li><li><strong>Community.</strong> Bigger directories have more people reporting problems and sharing what works.</li><li><strong>Depth of review.</strong> Our check is a pattern check, not a review by a person.</li></ul><h2>Where we are different</h2><p><strong>Plain-language search.</strong> You can type a need, not a name. Type words become filters, the subject must match, and style words only re-order. Meaning search runs a small embedding model on our server, alongside keywords. On our own blind-judged set of 42 searches, top-3 success rose from 88% to 95% after it shipped.</p><p><strong>Task hubs</strong> for people who are not developers: Excel, Word/PDF/slides, students, small business, video and voice, research and writing, running AI offline, and more.</p><p><strong>Agents and skills together</strong>, with GitHub stars, licence, language and last push on every card.</p><p><strong>Free, no account</strong>, with a fair-use limit of 120 downloads an hour.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/directory.webp\" alt=\"The ImuTechz Agents and Skills Directory page in light theme, with a search box and entry cards\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>The directory home: search, task hubs and entry cards.</figcaption></figure><h2>Who should pick what</h2><ul><li>You already use the <code>skills</code> CLI and want what most people install: <strong>skills.sh</strong>.</li><li>You live in Cursor: <strong>cursor.directory</strong> is built for you.</li><li>You want a short, opinionated reading list on one topic: a good <strong>awesome list</strong>.</li><li>You want to describe a task in normal words, see agents and skills side by side, and get a clear safety notice: try <strong>the ImuTechz directory</strong>.</li></ul><p>They work well together. Our skill pages even use the same open <code>skills</code> CLI for installs.</p><p>For the full tour of the directory, read <a href=\"/blog-directory\">the directory brief</a>.</p><p class=\"bp-note\">This comparison is our own view as of Dec 2026, limited to general, widely known facts and the sites&rsquo; own claims. skills.sh, SkillsMP, Glama and cursor.directory belong to their owners.</p>"
+    }
+  ]
+}

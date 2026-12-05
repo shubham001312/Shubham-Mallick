@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('sm-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}d.dataset.theme=t;try{if(!sessionStorage.getItem('sm-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('intro')}catch(e){}})();</script>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel=&quot;stylesheet&quot;"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap"/></noscript>
+<link rel="stylesheet" href="/assets/css/site.css?v=17"/>
+<link rel="stylesheet" href="/assets/css/chat.css?v=15"/>
+<title>IMURUN — local-first AI chat on its own C++ engine, FISH | Shubham Mallick</title>
+<meta name="description" content="IMURUN is a local-first AI chat from ImuTechz that runs GGUF models on your CPU with its own C++ engine, FISH. How it works, what it does, and its limits."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/assets/img/icon.svg?v=4" type="image/svg+xml"/>
+<link rel="icon" href="/assets/img/icon-32.png?v=4" sizes="32x32" type="image/png"/>
+<link rel="canonical" href="https://shubham.imutechz.in/blog-imurun"/>
+<link rel="alternate" type="application/rss+xml" title="Shubham Mallick — Blog" href="https://shubham.imutechz.in/blog.xml"/>
+<meta name="keywords" content="local AI chat, run LLM locally, GGUF on CPU, offline AI assistant, IMURUN, FISH inference engine, pip install imurun, private AI chat app"/>
+<meta name="author" content="Shubham Mallick"/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="IMURUN — local-first AI chat on its own C++ engine, FISH | Shubham Mallick"/>
+<meta property="og:description" content="IMURUN is a local-first AI chat from ImuTechz that runs GGUF models on your CPU with its own C++ engine, FISH. How it works, what it does, and its limits."/>
+<meta property="og:url" content="https://shubham.imutechz.in/blog-imurun"/>
+<meta property="og:site_name" content="Shubham Mallick — Portfolio"/>
+<meta property="og:image" content="https://shubham.imutechz.in/assets/img/blog/og-imurun.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="The IMURUN product page on imutechz.in in dark theme"/>
+<meta property="article:published_time" content="2026-12-05"/>
+<meta property="article:author" content="Shubham Mallick"/>
+<meta property="og:locale" content="en_IN"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@shubham001312"/>
+<meta name="twitter:creator" content="@shubham001312"/>
+<meta name="twitter:title" content="IMURUN — local-first AI chat on its own C++ engine, FISH | Shubham Mallick"/>
+<meta name="twitter:description" content="IMURUN is a local-first AI chat from ImuTechz that runs GGUF models on your CPU with its own C++ engine, FISH. How it works, what it does, and its limits."/>
+<meta name="twitter:image" content="https://shubham.imutechz.in/assets/img/blog/og-imurun.jpg"/>
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=4"/>
+<meta name="msapplication-TileColor" content="#ea4a1a"/>
+<meta name="theme-color" content="#070707"/>
+<link rel="manifest" href="/manifest.json"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"IMURUN: local-first AI chat on its own C++ engine","description":"IMURUN is a local-first AI chat from ImuTechz that runs GGUF models on your CPU with its own C++ engine, FISH. How it works, what it does, and its limits.","image":["https://shubham.imutechz.in/assets/img/blog/og-imurun.jpg","https://shubham.imutechz.in/assets/img/blog/imurun.webp"],"datePublished":"2026-12-05","dateModified":"2026-12-05","author":{"@type":"Person","name":"Shubham Mallick","url":"https://shubham.imutechz.in/","sameAs":["https://github.com/shubham001312","https://www.linkedin.com/in/shubham-mallick-061298378"]},"publisher":{"@type":"Person","name":"Shubham Mallick","url":"https://shubham.imutechz.in/","sameAs":["https://github.com/shubham001312","https://www.linkedin.com/in/shubham-mallick-061298378"]},"mainEntityOfPage":"https://shubham.imutechz.in/blog-imurun","inLanguage":"en-IN","keywords":"local AI chat, run LLM locally, GGUF on CPU, offline AI assistant, IMURUN, FISH inference engine, pip install imurun, private AI chat app","wordCount":695,"isPartOf":{"@type":"Blog","name":"Shubham Mallick — Blog","url":"https://shubham.imutechz.in/blog"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shubham.imutechz.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://shubham.imutechz.in/blog"},{"@type":"ListItem","position":3,"name":"IMURUN: local-first AI chat on its own C++ engine","item":"https://shubham.imutechz.in/blog-imurun"}]}</script>
+</head>
+<body>
+<div class="sm-intro" id="intro" aria-hidden="true"><canvas></canvas><span class="intro-skip">Click to skip</span></div>
+<script src="/assets/js/intro.js?v=15"></script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="/index.html" aria-label="Shubham Mallick — home">
+    <span class="brand-mark"><img class="logo-photo" src="/assets/img/profile.jpg?v=2" alt="Shubham Mallick" onerror="this.remove()"/><b class="logo-init">SM</b></span>
+    <span class="brand-name">Shubham <span>Mallick</span></span>
+  </a>
+  <nav aria-label="Primary"><ul class="nav-links"><li><a href="/index.html">Home</a></li><li><a href="/work.html">Work</a></li><li><a href="/experience.html">Path</a></li><li><a href="/imurun.html">IMURUN</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/assets/Shubham-Mallick-Resume.pdf" download="Shubham-Mallick-Resume.pdf">Résumé</a></li></ul></nav>
+  <div class="nav-r">
+    <button class="icon-btn sound-btn" type="button" aria-label="Mute sounds" aria-pressed="true" data-sound="tick"><span class="i-on"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5ZM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></span><span class="i-off"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5ZM22 9l-6 6M16 9l6 6"/></svg></span></button>
+    <button class="icon-btn theme-btn" type="button" aria-label="Toggle colour theme"><span class="i-sun"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4V2M12 22v-2M4.9 4.9 3.5 3.5M20.5 20.5l-1.4-1.4M4 12H2M22 12h-2M4.9 19.1l-1.4 1.4M20.5 3.5l-1.4 1.4M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/></svg></span><span class="i-moon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></span></button>
+    <button type="button" class="nav-now" data-role-dialog="potion" aria-haspopup="dialog" data-tip="Currently: AI Developer intern at Potion Labs — details" data-sound="none"><i aria-hidden="true"></i><span>Now at Potion Labs</span></button>
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open the menu" aria-controls="navSheet" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  </div>
+</header>
+<div class="nav-sheet" id="navSheet" aria-hidden="true">
+  <a href="/index.html">Home</a><a href="/work.html">Work</a><a href="/experience.html">Path</a><a href="/imurun.html">IMURUN</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/assets/Shubham-Mallick-Resume.pdf" download="Shubham-Mallick-Resume.pdf">Résumé</a>
+  <div class="sheet-foot"><button type="button" class="pill pill-ink" data-role-dialog="potion" aria-haspopup="dialog" data-sound="none"><i></i>Now: AI Developer intern, Potion Labs</button><a class="pill pill-line" href="mailto:founder@imutechz.in">founder@imutechz.in</a><button class="pill pill-line sound-btn" type="button" aria-label="Mute sounds"><span class="i-on">Sound on</span><span class="i-off">Sound off</span></button></div>
+</div>
+<main id="main">
+<header class="pg">
+  <i class="pg-sun" aria-hidden="true"></i>
+  <div class="pg-in">
+    <p class="pg-k">ImuTechz · Local AI · 5 Dec 2026</p>
+    <h1 class="pg-h1"><span>IMURUN: local AI chat</span><span>on an engine we wrote.</span></h1>
+    <p class="pg-lede">IMURUN runs open models on your own computer with a C++ engine we built from scratch. Here is how it works, what is inside, and what is still unfinished.</p>
+    <div class="pg-act"><a class="pill pill-ink" href="https://www.imutechz.in/imu" target="_blank" rel="noopener"><i></i>Open IMURUN ↗</a><a class="pill pill-line" href="https://github.com/shubham001312/imurun" target="_blank" rel="noopener">Source code ↗</a><a class="pill pill-line" href="/blog-imurun-vs-ollama-lm-studio">IMURUN vs Ollama →</a></div>
+  </div>
+</header>
+<div class="flow">
+<article class="bp">
+  <p class="bp-meta reveal"><span>By Shubham Mallick</span><span><time datetime="2026-12-05">5 December 2026</time></span><span>3 min read</span></p>
+  <figure class="bp-fig reveal"><img src="/assets/img/blog/imurun.webp" alt="The IMURUN product page on imutechz.in in dark theme" width="1440" height="900" fetchpriority="high" decoding="async"/><figcaption>IMURUN on imutechz.in.</figcaption></figure>
+  <div class="bp-body">
+<p class="bp-lead">IMURUN is a local-first AI chat that runs on its own inference engine. A C++ engine we call FISH loads GGUF models on your CPU, a Python server keeps your sessions, tools and connectors, and the whole thing runs as one process on your machine, with no cloud in the loop.</p><h2>Why we built it</h2><p>Most local AI tools are a friendly shell around someone else&rsquo;s engine. That works, but it means the hardest part, the code that actually turns a model file into words, is a black box to the people shipping the app. At ImuTechz we wanted to own that part and learn from it.</p><p>So IMURUN has no llama.cpp underneath. In the words of our own docs: every kernel, the tokenizer and the planner are ours. The goal is a private assistant that can also do real work, with you approving every action that changes something.</p><h2>How it works</h2><p>There are three layers, all in one process:</p><ul><li><strong>FISH</strong>, the C++ engine, runs GGUF models on the CPU.</li><li>A <strong>Python server</strong> hosts sessions, tools and connectors.</li><li>The <strong>Liquid Paper</strong> UI, written in plain JavaScript, opens in a native window (through pywebview) or in your browser.</li></ul><p>It runs on Windows, macOS and Linux, under the MIT licence. Installing it is two words:</p><div class="cmd-strip reveal"><code><span class="p">❯</span>pip install imurun</code><button class="cmd-copy" data-copy="pip install imurun" type="button" data-tip="Copy">Copy</button></div><p>Then run <code>imurun</code>. If you prefer Node, <code>npx imurun</code> is a thin launcher that does the same. You need Python 3.11 to 3.14 (3.12 is the one we recommend). Useful flags: <code>--window</code>, <code>--browser</code>, <code>--port N</code>, <code>--model path.gguf</code> and <code>--get-engine</code>. Your data lives in <code>~/.imurun</code>.</p><h2>Inside the FISH engine</h2><p>FISH memory-maps the GGUF file and keeps the weights quantised. For each matrix multiply it quantises the activations to int8 once, then uses AVX2 integer dot products, with a scalar fallback for CPUs without AVX2. A KV prefix cache avoids redoing work on a repeated prompt start, and when a model is bigger than your free RAM, FISH prefetches the next layer&rsquo;s pages before it needs them.</p><p>It supports six architecture families: llama (including Mistral, DeepSeek distills and Mixtral MoE), qwen2 and qwen3 (with MoE), the Qwen3.5 hybrid, phi3 and gemma2. On our own test (a Ryzen 7 7435HS, Llama-3.2-1B in Q4_K_M), the int8 kernel ran 2.1&times; faster than the f32 path per Q4_K row. That is our measurement on one machine, not an independent benchmark.</p><h2>What it can do</h2><ul><li><strong>Tools in a turn loop.</strong> The model calls tools, and every write action shows an approval card before anything happens.</li><li><strong>Skills and sub-agents</strong> for bigger jobs.</li><li><strong>Web search with no API key.</strong> The model writes the queries; only cleaned, ranked passages with numbered sources reach it.</li><li><strong>Eight connectors:</strong> Gmail, GitHub, Slack, Vercel, Render, Cloudflare, Supabase and Canva, with OAuth tokens kept in your OS keychain, plus any MCP server.</li><li><strong>Local voice:</strong> Whisper for speech-to-text and Piper for text-to-speech.</li><li><strong>On-device tuning</strong> (experimental, off by default): thumbs-up and corrections become a dataset, a LoRA is trained on your machine, checked against the original, and a new GGUF is offered to you.</li></ul><p>The server binds to loopback only, uses a per-run bearer token, caps request bodies at 1 MB, checks the Host header and sends a strict content security policy.</p><figure class="bp-fig reveal"><img src="/assets/img/blog/imurun-docs.webp" alt="The IMURUN documentation page in light theme, with a list of guides" width="1440" height="900" loading="lazy" decoding="async"/><figcaption>The IMURUN docs: 23 guides at imutechz.in/imu/docs.</figcaption></figure><h2>Status and limits</h2><p>IMURUN is at v0.3.4, so it is young. It is CPU-first. A Vulkan backend can run whole layers in VRAM where they fit, but we have tested it on NVIDIA only, and GPU offload for NVIDIA, AMD and Intel is still in progress. The Mac build is CPU-only. On-device tuning is experimental.</p><p>On our R&amp;D tracks page, the FISH engine, the agent loop and web research are marked shipped; GPU offload is in progress; on-device tuning is experimental. The repository had 185 commits at our last check, and there is a 2-minute film on <a href="https://youtu.be/bDLHWa3ybqI" target="_blank" rel="noopener">YouTube</a>.</p><p>If you want to see how it stacks up against Ollama, LM Studio and others, read <a href="/blog-imurun-vs-ollama-lm-studio">IMURUN vs Ollama, LM Studio, Jan and GPT4All</a>.</p><p class="bp-note">IMURUN v0.3.4 is early software from ImuTechz, MIT licensed. GPU offload is in progress and the benchmark above is our own. Source: <a href="https://github.com/shubham001312/imurun" target="_blank" rel="noopener">github.com/shubham001312/imurun</a>.</p>
+  </div>
+</article>
+<section class="fd-sec tight"><h2 class="fd-h reveal">Keep <em>reading</em></h2><div class="link-rows reveal"><a class="link-row" href="/blog-imurun-vs-ollama-lm-studio"><span class="li">NEXT</span><div><h3>IMURUN vs Ollama, LM Studio, Jan and GPT4All</h3><p>Ollama, LM Studio, Jan and GPT4All are mature and popular. IMURUN is young and CPU-first, with its own engine and an approval-first agent loop.</p></div><span class="la">→</span></a><a class="link-row" href="/blog-directory"><span class="li">ALSO</span><div><h3>A free directory of 13,403 open-source AI agents and skills</h3><p>13,403 open-source agents and skills from GitHub, searchable in plain words, browsable by task, free to download with no account.</p></div><span class="la">→</span></a><a class="link-row" href="/blog"><span class="li">←</span><div><h3>All posts</h3><p>Every product and project on the blog.</p></div><span class="la">→</span></a></div></section>
+  <section class="fd-end" id="reach">
+  <div class="fd-glow" aria-hidden="true"></div>
+  <div class="fd-card">
+    <p class="fd-mark"><span>SHUBHAM</span><span>MALLICK</span></p>
+    <div class="fd-cta"><h2>Let&rsquo;s build<br>something open.</h2><a class="pill" href="/contact.html"><i aria-hidden="true"></i>Get in touch</a></div>
+    <div class="fd-reach">
+      <p class="fd-reach-k">Reach out</p>
+      <a href="mailto:shubham.mallick1440@gmail.com">shubham.mallick1440@gmail.com</a>
+      <a href="mailto:founder@imutechz.in">founder@imutechz.in</a>
+      <a href="/contact.html">Send a message on the site →</a>
+    </div>
+    <div class="fd-social">
+      <a href="https://github.com/shubham001312" target="_blank" rel="noopener" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+      <a href="https://www.linkedin.com/in/shubham-mallick-061298378" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/></svg></a>
+      <a href="https://scholar.google.com/citations?user=vMPlCOcAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17M5 11.2V16c0 1.7 3.1 3 7 3s7-1.3 7-3v-4.8"/></svg></a>
+      <a href="https://www.youtube.com/@ImuTechz" target="_blank" rel="noopener" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.8 4 12 4 12 4s-6.8 0-8.5.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.6 2.8 2.8 0 0 0 2 2c1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.6ZM9.8 15.5v-7l5.7 3.5-5.7 3.5Z"/></svg></a>
+      <a href="mailto:shubham.mallick1440@gmail.com" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6h17v12h-17zM3.5 6l8.5 7 8.5-7"/></svg></a>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+<footer class="foot">
+  <div class="marquee" aria-hidden="true"><div class="mq-track" id="mq1"></div></div>
+  <div class="foot-in">
+    <div class="foot-about"><h4>Shubham Mallick</h4><p>Python backend &amp; applied-AI developer. Founder of ImuTechz, an open-source R&amp;D organisation. AI Developer at Potion Labs, Kolkata.</p></div>
+    <div><h4>Pages</h4><ul><li><a href="/index.html">Home</a></li><li><a href="/work.html">Work</a></li><li><a href="/experience.html">Path</a></li><li><a href="/imurun.html">IMURUN</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/blog">Blog</a></li></ul></div>
+    <div><h4>Elsewhere</h4><ul>
+      <li><a href="https://github.com/shubham001312" target="_blank" rel="noopener">GitHub ↗</a></li>
+      <li><a href="https://www.linkedin.com/in/shubham-mallick-061298378" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+      <li><a href="https://scholar.google.com/citations?user=vMPlCOcAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a></li>
+      <li><a href="https://www.youtube.com/@ImuTechz" target="_blank" rel="noopener">YouTube ↗</a></li>
+      <li><a href="https://www.imutechz.in" target="_blank" rel="noopener">imutechz.in ↗</a></li></ul></div>
+  </div>
+  <p class="foot-mega" aria-hidden="true">BLOG</p>
+  <div class="foot-bar"><span>© <span id="year">2026</span> Shubham Mallick · Shipped, not just built.</span><span id="visits"></span><button id="toTop" type="button" data-tip="Back to the top">↑ Top</button></div>
+</footer>
+
+<dialog class="rd" id="rd-imutechz" aria-labelledby="rd-imutechz-t">
+  <div class="rd-card">
+    <header class="rd-head">
+      <p class="rd-k">Founder · since Oct 2026</p>
+      <h2 class="rd-title" id="rd-imutechz-t" tabindex="-1">ImuTechz</h2>
+      <p class="rd-sub">An open-source research &amp; development organisation</p>
+      <button type="button" class="rd-x" data-rd-close aria-label="Close" data-tip="Close (Esc)" data-sound="none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </header>
+    <div class="rd-body">
+      <dl class="rd-meta"><div><dt>Role</dt><dd>Founder</dd></div><div><dt>Since</dt><dd>Oct 2026 — now</dd></div><div><dt>Where</dt><dd>imutechz.in · Kolkata</dd></div></dl>
+      <div><h3>What it is</h3><p>ImuTechz is the open-source research &amp; development organisation Shubham founded. Its tools are built in public — anyone can run, inspect and fork them, and contributors are welcome.</p></div>
+      <div><h3>What he does there</h3><ul>
+        <li>Leads IMURUN — local-first AI on ImuTechz&rsquo;s own C++ inference engine, FISH.</li>
+        <li>Runs the R&amp;D tracks behind it, in the open.</li>
+        <li>Maintains the Agents &amp; Skills directory — 10,631 open-source entries.</li>
+        <li>Builds and ships imutechz.in itself.</li></ul></div>
+      <div class="rd-act">
+        <a class="pill pill-or" href="https://imutechz.in" target="_blank" rel="noopener" data-tip="Opens imutechz.in (new tab)"><i></i>Visit imutechz.in ↗</a>
+        <a class="pill pill-line" href="https://imutechz.in/founder" target="_blank" rel="noopener" data-tip="Opens the ImuTechz founder page (new tab)">Founder page ↗</a>
+        <a class="pill pill-line" href="/imurun.html">IMURUN →</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+<dialog class="rd" id="rd-potion" aria-labelledby="rd-potion-t">
+  <div class="rd-card">
+    <header class="rd-head">
+      <p class="rd-k">Current role · since Oct 2026</p>
+      <h2 class="rd-title" id="rd-potion-t" tabindex="-1">Potion Labs AI Technologies</h2>
+      <p class="rd-sub">AI Developer Intern · on-site in Kolkata</p>
+      <button type="button" class="rd-x" data-rd-close aria-label="Close" data-tip="Close (Esc)" data-sound="none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </header>
+    <div class="rd-body">
+      <dl class="rd-meta"><div><dt>Role</dt><dd>AI Developer Intern</dd></div><div><dt>Since</dt><dd>Oct 2026 — now</dd></div><div><dt>Where</dt><dd>Kolkata · on-site</dd></div></dl>
+      <div><h3>The company</h3><p>Potion Labs AI Technologies is an AI company in Kolkata, West Bengal, where Shubham works on-site in a production AI environment.</p></div>
+      <div><h3>What he does there</h3><ul>
+        <li>Builds software as part of the team, on-site.</li>
+        <li>Develops AI automations.</li></ul></div>
+      <div class="rd-act"><a class="pill pill-line" href="/experience.html">See the whole path →</a></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  if('serviceWorker' in navigator){
+    // reload only when an UPDATED worker takes over — never on the first install (that reload cut the intro short)
+    var _swr=false, _had=!!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange',function(){ if(_swr||!_had) return; _swr=true; location.reload(); });
+    window.addEventListener('load',function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); });
+  }
+</script>
+<script src="/assets/js/sound.js?v=15" defer></script>
+<script src="/assets/js/main.js?v=15" defer></script>
+<script src="/assets/js/motion.js?v=15" defer></script>
+<script src="/assets/js/site.js?v=15" defer></script>
+<script src="/assets/js/home.js?v=15" defer></script>
+<script src="/assets/js/roles.js?v=15" defer></script>
+<script src="/assets/js/chat.js?v=15" defer></script>
+<script src="/assets/js/tips.js?v=15" defer></script>
+</body>
+</html>

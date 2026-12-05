@@ -1,0 +1,72 @@
+{
+  "key": "orange",
+  "name": "The Orange & Orange Voice",
+  "posts": [
+    {
+      "slug": "blog-orange",
+      "title": "The Orange: an AI companion and voice studio for Indian languages",
+      "seo_title": "The Orange — AI companion and Indian-language TTS | Shubham Mallick",
+      "desc": "Orange is an AI companion that talks in English, Hindi, Bengali and Hinglish, and Orange Voice is text-to-speech for 22 Indian languages, from ₹0 a month.",
+      "kicker": "ImuTechz · Voice AI · 5 Dec 2026",
+      "keywords": "Hindi AI companion, Bengali text to speech, Hinglish AI chat, Indian language TTS, voice cloning India, AI voice in rupees, Orange Voice, offline AI companion Android",
+      "excerpt": "A playful AI companion that talks in Hinglish, plus a text-to-speech studio for 22 Indian languages with emotion tags and rupee pricing.",
+      "read": "3 min read",
+      "h1a": "An AI that talks the way",
+      "h1b": "India actually talks.",
+      "lede": "Orange is a companion that speaks English, Hindi, Bengali and Hinglish. Orange Voice turns text into speech in 22 Indian languages, with feeling. Here is what exists today and what is still being built.",
+      "acts": [
+        {
+          "label": "Visit The Orange ↗",
+          "href": "https://theorange.imutechz.in",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Orange vs Replika →",
+          "href": "/blog-orange-vs-replika-elevenlabs"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/orange.webp",
+        "alt": "The Orange home page with a glowing orb and the line Someone to talk to, right in your pocket",
+        "caption": "The Orange home page on theorange.imutechz.in.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">The Orange is two things from ImuTechz. Orange is a warm, talkative AI companion for your phone that speaks English, Hindi, Bengali and Hinglish. Orange Voice is our text-to-speech studio for 22 scheduled Indian languages and Indian English, where you can mark the feeling of a line with simple tags.</p><h2>Orange, the companion</h2><p>In the site&rsquo;s own words: &ldquo;Orange is a warm, playful AI companion from Kolkata. She talks with you out loud in English, Hindi, Bengali and Hinglish, and she lives on your phone, so she is there even when the internet is not.&rdquo;</p><p>The idea is simple. Many people in India think and talk in a mix of languages, and most AI companions expect clean English typed into a box. Orange is meant to be someone you can just talk to, in the way you already speak.</p><h2>Status: early, Android only</h2><p>We want to be clear about where the app is. It is Android only. It is not on Google Play or any other store; you download it from <a href=\"https://theorange.imutechz.in\" target=\"_blank\" rel=\"noopener\">theorange.imutechz.in</a> after signing in.</p><p>The site says that once installed, the app needs no internet and nothing you say or type leaves the phone. It also says the app &ldquo;is being built to run on the phone itself&rdquo;. Both are true of where we are: on-phone, offline use is the design goal, and it is still being built. Treat Orange as an early app, not a finished product.</p><h2>Orange Voice: speech with feeling</h2><p>Orange Voice is our text-to-speech. You write the words and mark the feeling with tags like <code>&lt;laugh&gt;</code>, <code>&lt;sigh&gt;</code>, <code>&lt;whisper&gt;</code>, <code>&lt;yawn&gt;</code> and <code>&lt;hmm&gt;</code>. The voice then laughs, sighs or whispers at that point instead of reading the tag out. It speaks the 22 scheduled Indian languages and Indian English.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/orange-voice.webp\" alt=\"The Orange Voice page, showing the text-to-speech studio\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>Orange Voice: text-to-speech for Indian languages.</figcaption></figure><p>In the browser it is a full studio:</p><ul><li><strong>Text to speech</strong> and a <strong>voice library</strong>.</li><li><strong>Clone a voice</strong> from 30 seconds of recording in the browser, with a reading prompt in your language.</li><li><strong>Design a voice</strong> from scratch.</li><li><strong>Speech to text</strong> with speakers, timestamps, and SRT or VTT subtitles.</li><li><strong>Voice changer</strong> and <strong>dubbing</strong> that keeps the timing.</li><li><strong>Stories</strong> for audiobooks and dramas.</li><li>An <strong>API</strong> with cURL, Python and JavaScript examples, plus MCP and OpenAI-compatible endpoints.</li></ul><h2>What people can make with it</h2><p>A teacher can turn a Bengali lesson into audio. A creator can dub a Hindi video into Tamil and keep the timing, then export subtitles as SRT. A small shop can give its app a voice that sounds local instead of borrowed. Developers can call the same voices from code through the API, or from an AI agent through MCP.</p><h2>Pricing in rupees</h2><ul><li><strong>Free</strong>: &#8377;0, with 2,000 characters and 60 seconds of audio a month.</li><li><strong>Zest</strong>: &#8377;29 once, for 7 days.</li><li><strong>Tangerine</strong>: &#8377;199 a month.</li><li><strong>Blood Orange</strong>: &#8377;599 a month.</li></ul><p>Payments go through Razorpay, so UPI, cards and netbanking all work. One ImuTechz account works on both imutechz.in and the Orange site.</p><h2>Who makes it</h2><p>Orange is built by one small team at ImuTechz, in Kolkata. The site&rsquo;s line is &ldquo;Made in Kolkata for every Indian language.&rdquo; That is the whole point: voice AI that sounds like the people using it, priced for them too.</p><p>How does it compare with Replika, Character.AI and ElevenLabs? Read <a href=\"/blog-orange-vs-replika-elevenlabs\">Orange vs Replika, Character.AI and ElevenLabs</a>.</p><p class=\"bp-note\">The Orange app is early and Android only, and on-phone use is still being built. Prices are as listed on theorange.imutechz.in at the time of writing.</p>"
+    },
+    {
+      "slug": "blog-orange-vs-replika-elevenlabs",
+      "title": "Orange vs Replika, Character.AI and ElevenLabs",
+      "seo_title": "Orange vs Replika, Character.AI, ElevenLabs | Shubham Mallick",
+      "desc": "Orange and Orange Voice vs Replika, Character.AI and ElevenLabs: Indian languages, offline goal, emotion tags, rupee pricing, and where Orange is still behind.",
+      "kicker": "ImuTechz · Comparison · 5 Dec 2026",
+      "keywords": "Replika alternative India, Character.AI alternative Hindi, ElevenLabs alternative India, Hindi text to speech, Bengali voice AI, Hinglish chatbot, cheap TTS in rupees",
+      "excerpt": "Replika, Character.AI and ElevenLabs are mature global products. Orange is early, with Indian languages, Hinglish, emotion tags and pricing from ₹29.",
+      "read": "3 min read",
+      "h1a": "Orange vs Replika,",
+      "h1b": "Character.AI, ElevenLabs.",
+      "lede": "Global companions and voice platforms are polished and popular. Here is an honest look at what Orange does differently for Indian users, and where it is still early.",
+      "acts": [
+        {
+          "label": "Read the Orange brief →",
+          "href": "/blog-orange",
+          "primary": true
+        },
+        {
+          "label": "Visit The Orange ↗",
+          "href": "https://theorange.imutechz.in",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/orange-pricing.webp",
+        "alt": "The Orange pricing page with Free, Zest, Tangerine and Blood Orange plans",
+        "caption": "Orange pricing: Free, Zest, Tangerine and Blood Orange.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">Orange sits between two kinds of product: AI companions like Replika and Character.AI, and voice platforms like ElevenLabs. All three are mature, global products with far more users than ours. Here is a fair look at where Orange fits.</p><h2>The field</h2><p><strong>Replika</strong> is a companion chatbot: an AI friend you talk to over time.</p><p><strong>Character.AI</strong> lets people chat with characters that other users create.</p><p><strong>ElevenLabs</strong> is a voice platform for text-to-speech, voice cloning, dubbing and an API.</p><p>The companions are cloud apps and mostly English-first. ElevenLabs is a polished, widely used voice tool.</p><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Orange / Orange Voice</th><th scope=\"col\">Replika</th><th scope=\"col\">Character.AI</th><th scope=\"col\">ElevenLabs</th></tr></thead><tbody><tr><th scope=\"row\">Kind</th><td>Companion + TTS studio</td><td>Companion</td><td>Character chat</td><td>Voice platform</td></tr><tr><th scope=\"row\">Where it runs</th><td>Android app; on-phone goal, in progress</td><td>Cloud</td><td>Cloud</td><td>Cloud</td></tr><tr><th scope=\"row\">Language focus</th><td>English, Hindi, Bengali, Hinglish; TTS in 22 Indian languages</td><td>Mostly English-first</td><td>Mostly English-first</td><td>&mdash;</td></tr><tr><th scope=\"row\">Voice cloning</th><td>Yes, 30 s in browser</td><td>&mdash;</td><td>&mdash;</td><td>Yes</td></tr><tr><th scope=\"row\">Dubbing</th><td>Yes, timing kept</td><td>&mdash;</td><td>&mdash;</td><td>Yes</td></tr><tr><th scope=\"row\">Emotion in speech</th><td>Inline tags</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr><th scope=\"row\">Pricing</th><td>Free, then from &#8377;29</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr><tr><th scope=\"row\">Maturity</th><td>Early</td><td>Mature</td><td>Mature</td><td>Mature</td></tr></tbody></table></div><p>A dash means we are not making a claim about that product. Check their sites for current features and prices.</p><h2>Where Orange is behind</h2><ul><li><strong>Maturity.</strong> Replika, Character.AI and ElevenLabs are established products with years of polish and large user bases. Orange is early.</li><li><strong>Distribution.</strong> The Orange app is Android only and not on Google Play or any store. You sign in on our site to download it.</li><li><strong>On-phone use is still being built.</strong> Running fully on the phone is the goal, and the site says so plainly.</li><li><strong>Team size.</strong> Orange is made by one small team at ImuTechz.</li></ul><p>We have also not run a side-by-side listening test against these products, so we make no claim here about which voice sounds better. Try the free plan and judge with your own ears.</p><h2>Where Orange is different</h2><p><strong>Indian languages first.</strong> Orange talks in English, Hindi, Bengali and Hinglish, the way many people actually speak. Orange Voice covers the 22 scheduled Indian languages and Indian English, and voice cloning gives you a reading prompt in your own language.</p><p><strong>An offline-on-phone goal.</strong> The site says that once installed, the app needs no internet and nothing you say or type leaves the phone. Cloud companions work differently by design.</p><p><strong>Emotion tags.</strong> In Orange Voice you write tags like <code>&lt;laugh&gt;</code>, <code>&lt;sigh&gt;</code> or <code>&lt;whisper&gt;</code> right in the text, and the voice performs them.</p><p><strong>Rupee pricing that starts small.</strong> Free gives 2,000 characters and 60 seconds of audio a month. Zest is &#8377;29 once for 7 days, Tangerine &#8377;199 a month and Blood Orange &#8377;599 a month, paid by UPI, card or netbanking through Razorpay.</p><p><strong>Developer-friendly.</strong> The API comes with cURL, Python and JavaScript examples, and there are MCP and OpenAI-compatible endpoints.</p><figure class=\"bp-fig reveal\"><img src=\"/assets/img/blog/orange.webp\" alt=\"The Orange home page with a glowing orb and the line Someone to talk to, right in your pocket\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\"/><figcaption>The Orange home page: &ldquo;Someone to talk to, right in your pocket.&rdquo;</figcaption></figure><h2>Who should pick what</h2><ul><li>You want a long-running AI friend with a mature app on every store: <strong>Replika</strong>.</li><li>You want to chat with many characters made by a big community: <strong>Character.AI</strong>.</li><li>You need a proven, polished voice platform for production work today: <strong>ElevenLabs</strong>.</li><li>You want to talk in Hindi, Bengali or Hinglish, care about keeping things on your phone, or want Indian-language speech with emotion tags at rupee prices, and you are happy to try something early: <strong>Orange</strong>.</li></ul><p>For the full picture of Orange and Orange Voice, read <a href=\"/blog-orange\">the Orange brief</a>.</p><p class=\"bp-note\">This comparison is our own view as of Dec 2026, kept to general, widely known facts. Replika, Character.AI and ElevenLabs are trademarks of their owners. Orange is early, and its on-phone version is still being built.</p>"
+    }
+  ]
+}

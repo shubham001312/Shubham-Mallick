@@ -1,0 +1,72 @@
+{
+  "key": "reciprocity",
+  "name": "Reciprocity",
+  "posts": [
+    {
+      "slug": "blog-reciprocity",
+      "title": "Reciprocity: an academic accountability register",
+      "seo_title": "Reciprocity — academic accountability register | Shubham Mallick",
+      "desc": "Reciprocity links class attendance, taught topics, question papers and marks, then uses analytics to show how attendance and teaching relate to results.",
+      "kicker": "Personal · EdTech · Web app · 5 Dec 2026",
+      "keywords": "reciprocity academic accountability register, college accountability app, attendance and marks analytics, teaching quality tracker, college rankings by teaching, flask sqlite project, student performance analytics india",
+      "excerpt": "A web app that records classes, attendance, taught topics, question papers and marks, then asks what connects them. Built with Flask and SQLite, live on Render.",
+      "read": "3 min read",
+      "h1a": "Every class, every student,",
+      "h1b": "every outcome.",
+      "lede": "Reciprocity is an academic accountability register. It tracks what happened in every class, who was there, what was taught and how students scored, then looks for the connection between them.",
+      "acts": [
+        {
+          "label": "Open the live demo ↗",
+          "href": "https://reciprocity-live.onrender.com/",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Reciprocity vs college ERPs →",
+          "href": "/blog-reciprocity-vs-college-erp"
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/reciprocity.webp",
+        "alt": "Reciprocity home page with a dark hero reading Every Class. Every Student. Every Outcome Matters.",
+        "caption": "The Reciprocity home page on the live demo, with its Academic Accountability Register hero.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">Most college systems record things. Reciprocity tries to explain them. It tracks classes, attendance, taught topics, question papers and marks, then generates analytics to reveal the connection between attendance, teaching quality and student performance. I built it as the developer, and it is live as a demo on Render.</p><h2>The idea</h2><p>The home page says it in one line: <strong>&ldquo;Every Class. Every Student. Every Outcome Matters.&rdquo;</strong></p><p>When marks are low, the usual question is &ldquo;did the student attend?&rdquo; But attendance is only half of it. Was the topic actually taught? Did the question paper test what was covered? Reciprocity keeps all of those records side by side, so the answer can come from data rather than blame in either direction.</p><p>Accountability here goes both ways: students for showing up and doing the work, and teaching for covering what is examined.</p><h2>What it tracks</h2><ul><li><strong>Classes</strong> &mdash; each session that was held.</li><li><strong>Attendance</strong> &mdash; who was present for it.</li><li><strong>Taught topics</strong> &mdash; what was actually covered, not just what the syllabus planned.</li><li><strong>Question papers</strong> &mdash; what the exams asked.</li><li><strong>Marks</strong> &mdash; how students scored.</li></ul><p>From those five records, Reciprocity generates analytics that look at how attendance, teaching and results move together.</p><h2>What you see on the live demo</h2><p>The site is titled &ldquo;RECIPROCITY &mdash; Academic Accountability Register&rdquo; and opens with a dark hero. The navigation has <strong>Home</strong>, <strong>Colleges</strong>, <strong>Rankings</strong> and <strong>Syllabus</strong>, with <strong>Log in</strong> and <strong>Sign up</strong>. The main buttons are <em>View Rankings</em>, <em>Browse Colleges</em> and <em>Login</em>.</p><p>A stats strip sits under the hero. The demo data shows 5 colleges, 6 professors, 12 students and an 86% average attendance. Those are sample numbers for the demo, not real institutions or results.</p><h2>Rankings and public accountability</h2><p>The Rankings and Colleges pages are what make Reciprocity more than a register. Instead of keeping the data inside one office, it ranks colleges and teaching quality in the open. A Syllabus section sits alongside them.</p><p>Public ranking is a strong choice, and it should be. If accountability is the goal, some of the picture has to be visible to the people it affects.</p><h2>How it is built</h2><p>Reciprocity is a Flask app in Python, with SQLite for storage and plain HTML, CSS and JavaScript for the pages. It is deployed on Render. The stack is small on purpose: one Python app, one database file, no front-end framework.</p><p>One practical note: Render&rsquo;s free plan puts the app to sleep when nobody is using it, so the first load after a quiet spell can take a while. Give it a moment and it wakes up. Once it does, the Colleges and Rankings pages are the quickest way to see the idea.</p><h2>Status and limits</h2><p>Reciprocity is a working demo with sample data. It shows the idea end to end, from records to rankings, but the live site runs on demo data, and the analytics are only as good as the records fed into them. Making a system like this trusted would take real data, care about privacy, and agreement from teachers and students on what is fair to rank.</p><p>I also wrote a side-by-side with the tools colleges already use: <a href=\"/blog-reciprocity-vs-college-erp\">Reciprocity vs college ERPs and attendance apps</a>.</p><p class=\"bp-note\">Reciprocity is a demo; the numbers on the live site are demo data. It runs on Render&rsquo;s free plan, so the first load can be slow. See the <a href=\"/blog-reciprocity-vs-college-erp\">comparison post</a>.</p>"
+    },
+    {
+      "slug": "blog-reciprocity-vs-college-erp",
+      "title": "Reciprocity vs college ERPs, attendance apps and Classroom",
+      "seo_title": "Reciprocity vs college ERP & attendance apps | Shubham Mallick",
+      "desc": "Reciprocity compared with college ERPs, attendance apps and Google Classroom: record-keeping versus linking attendance, teaching and marks for accountability.",
+      "kicker": "Personal · EdTech · Comparison · 5 Dec 2026",
+      "keywords": "reciprocity vs college erp, college erp alternative, attendance app for colleges, attendance vs marks analysis, teaching quality analytics, google classroom vs erp, academic accountability",
+      "excerpt": "College ERPs keep records, attendance apps mark presence, Classroom runs coursework. Reciprocity asks how attendance, teaching and marks connect. A fair side-by-side.",
+      "read": "3 min read",
+      "h1a": "Keeping records, or",
+      "h1b": "explaining them?",
+      "lede": "Colleges already use ERPs, attendance apps and tools like Google Classroom. Reciprocity is a small demo with a different question: how do attendance, teaching and marks connect? Here is an honest comparison.",
+      "acts": [
+        {
+          "label": "Read the Reciprocity brief →",
+          "href": "/blog-reciprocity",
+          "primary": true
+        },
+        {
+          "label": "Open the live demo ↗",
+          "href": "https://reciprocity-live.onrender.com/",
+          "external": true
+        }
+      ],
+      "hero": {
+        "src": "/assets/img/blog/reciprocity.webp",
+        "alt": "Reciprocity home page with a dark hero reading Every Class. Every Student. Every Outcome Matters.",
+        "caption": "The Reciprocity home page on the live demo, with its Academic Accountability Register hero.",
+        "w": 1440,
+        "h": 900
+      },
+      "body": "<p class=\"bp-lead\">Reciprocity is not trying to be a college ERP. ERPs and attendance apps are built to keep records and run administration. Reciprocity is built to connect records: attendance, what was actually taught, question papers and marks, so you can see cause and effect, and rank teaching in the open.</p><h2>The field</h2><ul><li><strong>College ERPs</strong> &mdash; broad administration systems: admissions, fees, timetables, attendance, exams and more, usually run by the institution.</li><li><strong>Attendance apps</strong> &mdash; focused tools for marking who was present, quickly and reliably.</li><li><strong>Google Classroom</strong> &mdash; a learning platform for posting coursework, collecting assignments and grading.</li><li><strong>Reciprocity</strong> &mdash; an academic accountability register: classes, attendance, taught topics, question papers and marks, with analytics and public rankings.</li></ul><h2>At a glance</h2><div class=\"bp-table reveal\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Reciprocity</th><th scope=\"col\">College ERP</th><th scope=\"col\">Attendance app</th><th scope=\"col\">Google Classroom</th></tr></thead><tbody><tr><th scope=\"row\">Main job</th><td>Link causes to outcomes</td><td>Run administration</td><td>Mark attendance</td><td>Run coursework</td></tr><tr><th scope=\"row\">Attendance</th><td>Yes</td><td>Yes</td><td>Yes, core</td><td>Not the focus</td></tr><tr><th scope=\"row\">Taught topics</th><td>Yes, per class</td><td>Varies</td><td>No</td><td>Via posts</td></tr><tr><th scope=\"row\">Question papers</th><td>Yes</td><td>Exam modules vary</td><td>No</td><td>Assignments</td></tr><tr><th scope=\"row\">Marks</th><td>Yes</td><td>Yes</td><td>No</td><td>Grades</td></tr><tr><th scope=\"row\">Cross-analysis</th><td>Core purpose</td><td>Reports vary</td><td>Attendance stats</td><td>Grade views</td></tr><tr><th scope=\"row\">Public rankings</th><td>Colleges and teaching</td><td>Usually internal</td><td>Internal</td><td>Internal</td></tr><tr><th scope=\"row\">Maturity</th><td>Demo, sample data</td><td>Established</td><td>Established</td><td>Used by millions</td></tr></tbody></table></div><p>ERP features differ a lot between vendors, so treat that column as a general picture, not a claim about any one product.</p><h2>Where Reciprocity is behind</h2><ul><li><strong>Scope.</strong> An ERP handles fees, admissions, timetables and much more. Reciprocity does none of that.</li><li><strong>Maturity.</strong> It is a demo; the demo data on the live site shows 5 colleges, 6 professors and 12 students.</li><li><strong>Speed of daily use.</strong> A dedicated attendance app is built to mark a class in seconds. Reciprocity asks for more per class: topics, papers and marks as well as attendance.</li><li><strong>Familiarity.</strong> Teachers already know Google Classroom and their college&rsquo;s systems. A new tool has to earn its place.</li><li><strong>Hosting.</strong> It runs on Render&rsquo;s free plan, which sleeps when idle, so the first load can be slow.</li></ul><h2>Where it is different</h2><p>The difference is the question it is built to answer. Most systems tell you <em>what</em> happened: who attended, what they scored. Reciprocity keeps the records needed to ask <em>why</em>.</p><ul><li><strong>Taught topics, not just a syllabus.</strong> It records what was actually covered in class, so you can compare it with what the question paper asked.</li><li><strong>Analytics across records.</strong> Attendance, teaching and marks are analysed together to reveal how they connect.</li><li><strong>Accountability both ways.</strong> Students are not the only ones measured; teaching quality is part of the picture too.</li><li><strong>In the open.</strong> Rankings of colleges and teaching quality are public, not buried in an internal report.</li><li><strong>Small stack.</strong> Flask, Python, SQLite and plain HTML, CSS and JavaScript, which keeps it easy to read and change.</li></ul><h2>Who should pick what</h2><ul><li><strong>Running a whole institution?</strong> You need an ERP. Reciprocity does not replace one.</li><li><strong>Just need fast attendance?</strong> A dedicated attendance app will serve you better.</li><li><strong>Teaching and collecting assignments?</strong> Google Classroom is simple and familiar.</li><li><strong>Want to see whether low marks come from absence, untaught topics or mismatched papers?</strong> That is the question Reciprocity explores, and the live demo shows how it could work.</li></ul><h2>The honest summary</h2><p>Reciprocity is an idea worked through to a demo: what if a college kept the records that explain results, and showed them openly? It sits beside the existing systems rather than competing with them. Public ranking of teaching is also a sensitive step, and any real use would need agreement on fairness and privacy first.</p><p>For what Reciprocity tracks and how I built it, read the <a href=\"/blog-reciprocity\">Reciprocity brief</a>.</p><p class=\"bp-note\">This comparison is my own view as of Dec 2026, kept to general facts; ERP and attendance tools vary widely. Google Classroom is a trademark of Google. Reciprocity is a demo with sample data. Back to the <a href=\"/blog-reciprocity\">brief</a>.</p>"
+    }
+  ]
+}
