@@ -45,11 +45,12 @@
       "product",
       "studio"
     ],
-    "summary": "Free music app for Android",
-    "desc": "A free music app for Android: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.",
-    "detail": "A free music app for Android: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.",
+    "summary": "Free music app for Android and Linux",
+    "desc": "A free music app for Android and Linux: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.",
+    "detail": "A free music app for Android and Linux: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.",
     "stack": [
-      "Android"
+      "Android",
+      "Linux beta"
     ],
     "highlights": [
       "Songs keep playing with the screen off",
@@ -86,7 +87,8 @@
       "Web Solutions for small businesses"
     ],
     "link": "https://www.hosteler.shop/",
-    "repo": "https://github.com/shubham001312"
+    "repo": "https://github.com/shubham001312",
+    "page": "blog-hosteler.html"
   },
   {
     "title": "Learnify",
@@ -97,7 +99,7 @@
       "product",
       "ai"
     ],
-    "summary": "Team project for Innova 5.0: Check & Mate LMS (began as an AI study companion)",
+    "summary": "Check & Mate, a learning portal built by a team for Innova 5.0",
     "desc": "Learnify is now Check & Mate, a digital capacity-building and learning-management portal, built by a team for the Innova 5.0 competition with Shubham as lead developer: trainers build courses, trainees sit assessments, and every attempt rolls up into competency reports. It began as an AI learning companion for Indian students, with Veda, a multilingual AI assistant.",
     "detail": "Learnify is a team project built for the Innova 5.0 competition, with Shubham as lead developer. Today it is Check & Mate, a digital capacity-building and learning-management portal. Trainers build and publish courses through a 5-step resumable wizard (basics, structure, content, tests, review), trainees work through video, reading and link lessons and sit formal assessments, and every attempt rolls up into competency and performance reporting. Three roles share one codebase: trainee, trainer (gated by administrator approval) and administrator (invite-only). Groq drafts questionnaires that trainers review and edit before anything is published, and performance reports are Veda-branded, with deterministic scoring plus an AI narrative and runtime SVG charts. Learnify's first version was an AI learning companion for Indian students (college discovery, career guidance and scholarships) built around Veda, a multilingual AI assistant that answered in Hindi, English, Bengali and Tamil using LLMs with RAG and vector memory.",
     "stack": [
@@ -116,7 +118,8 @@
       "First version: AI learning companion with Veda, a multilingual assistant"
     ],
     "link": "https://learnify.hosteler.shop/",
-    "repo": "https://github.com/shubham001312/learnify"
+    "repo": "https://github.com/shubham001312/learnify",
+    "page": "blog-learnify.html"
   },
   {
     "title": "ImuTechz — Agents & Skills Directory",
@@ -154,7 +157,7 @@
       "oss",
       "studio"
     ],
-    "summary": "The ImuTechz website — Next.js, Supabase, docs-as-code",
+    "summary": "The ImuTechz website, with docs written as code",
     "desc": "The ImuTechz website — Next.js and Supabase, documentation compiled from markdown at build time, an animated scene on every route. Self-deployed from GitHub to Vercel.",
     "detail": "imutechz-web is the ImuTechz website: a Next.js front end over a Supabase back end, with the IMURUN guides compiled from the same markdown the CLI ships with — one source of truth, rebuilt on every deploy. An animated background scene runs on every route, and the whole catalog pipeline (harvest, repair, dedupe, test) runs on every build.",
     "stack": [
@@ -206,7 +209,7 @@
     "cats": [
       "product"
     ],
-    "summary": "Academic accountability register",
+    "summary": "A register that helps students keep the goals they set",
     "desc": "An academic accountability register that helps students commit to and track goals publicly with peers — turning intent into measured progress.",
     "detail": "Reciprocity is an Academic Accountability Register: a web app where students log commitments and track follow-through, adding a light social/peer layer of accountability to studying. Deployed live on Render.",
     "stack": [
@@ -232,7 +235,7 @@
     "cats": [
       "product"
     ],
-    "summary": "GPT Roadmap tracker by Shubham",
+    "summary": "A roadmap and progress tracker that stays on your device",
     "desc": "GRBS (GPT Roadmap By Shubham) is a personal roadmap & progress tracker — dashboard, roadmap, projects, progress, goals, DSA track and company prep, saved locally.",
     "detail": "GRBS is a self-contained roadmap and progress tracker. It gives a Dashboard plus Roadmap, Projects, Progress, Goals, DSA Track and Companies sections to plan and measure prep, persisting everything offline in the browser. Built as a lightweight web app.",
     "stack": [
