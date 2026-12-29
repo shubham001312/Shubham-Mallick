@@ -2,7 +2,7 @@
 
 Use ONLY these facts. If a fact is not here, do not state it. Never invent numbers, dates, users, clients, reviews, revenue, awards or quotes. Comparison facts about other products must be general and fair; where unsure, describe them at a high level. Today is 5 December 2026.
 
-About the author: Shubham Mallick — B.Tech CSE (AI) student at MAKAUT (2025–2029), West Bengal; founder of ImuTechz (an open-source research & development organisation, Oct 2026 – now; never call it a studio, agency, startup or company); AI Developer intern at Potion Labs AI Technologies, Kolkata (on-site, Oct 2026 – now); AI intern at Autom8x / SWOT Management (US, remote, Jul 2026 – now). He was Founder & MD of Hosteler India, Aug–Oct 2026 (concluded). Don't call him an expert.
+About the author: Shubham Mallick — B.Tech CSE (AI) student at MAKAUT (2025–2029), West Bengal; founder of ImuTechz (an open-source research & development organisation, Oct 2026 – now; never call it a studio, agency, startup or company); AI Developer intern at Potion Labs AI Technologies, Kolkata (on-site, Oct 2026 – now); AI intern at Autom8x / SWOT Management (US, remote, Jul–Sep 2026, finished). He was Founder & MD of Hosteler India, Aug–Oct 2026 (concluded). Don't call him an expert.
 
 Voice: ImuTechz products → "we" (ImuTechz). Personal projects → "I" (Shubham). Plain, warm, specific English. Short paragraphs. Honest about limits and status.
 

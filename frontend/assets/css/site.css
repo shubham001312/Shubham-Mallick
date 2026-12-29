@@ -1016,3 +1016,6 @@ button.nav-now { font: inherit; color: inherit; background: none; cursor: pointe
 .bl-pair a { font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; padding: 9px 14px; border: 1px solid var(--line-s); border-radius: 999px; text-decoration: none; color: var(--fg); transition: background 0.25s, border-color 0.25s, color 0.25s; }
 .bl-pair a:hover { background: var(--tint); border-color: var(--tint-s); color: var(--or); }
 @media (min-width: 1180px) { .bl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .bl-t { font-size: 24px; } }
+
+/* the SAM Music picture: its logo stays whole when the frame is narrower */
+img[src$="sam-music.jpg"] { object-position: left; }

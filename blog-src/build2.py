@@ -8,7 +8,7 @@ FE = Path(sys.argv[1])
 SITE = "https://shubham.imutechz.in"
 DATE = "2026-12-05"
 PERSON = {"@type": "Person", "name": "Shubham Mallick", "url": SITE + "/",
-          "sameAs": ["https://github.com/shubham001312", "https://www.linkedin.com/in/shubham-mallick-061298378"]}
+          "sameAs": ["https://github.com/shubham001312", "https://www.linkedin.com/in/shubham-mallick-engineer"]}
 
 tpl = FE.joinpath("imurun.html").read_text(encoding="utf-8").replace("\r\n", "\n")
 fixed_head_top = tpl[:tpl.index("<title>")]

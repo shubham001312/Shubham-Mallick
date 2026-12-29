@@ -8,12 +8,12 @@ const clamp = (v,a,b)=>Math.max(a,Math.min(b,v));
 const lerp = (a,b,t)=>a+(b-a)*t;
 
 /* ═══════════════════════ PROJECT ART ═══════════════════════
-   Generated SVG posters (assets/img/art) — no screenshots. */
+   Generated SVG posters (assets/img/art), and a real picture of SAM Music. */
 function artFor(title){
   const t=String(title||'').toLowerCase();
-  const map=[['imurun','imurun'],['agents','agents'],['learnify','learnify'],['hosteler','hosteler'],
+  const map=[['imurun','imurun'],['sam music','sam-music'],['agents','agents'],['learnify','learnify'],['hosteler','hosteler'],
     ['chhaya','chhayataru'],['reciprocity','reciprocity'],['grbs','grbs'],['imutechz','web']];
-  for(const [k,v] of map){ if(t.indexOf(k)>-1) return '/assets/img/art/'+v+'.svg'; }
+  for(const [k,v] of map){ if(t.indexOf(k)>-1) return '/assets/img/art/'+v+(v==='sam-music'?'.jpg':'.svg'); }
   return '/assets/img/art/web.svg';
 }
 window.artFor=artFor;
@@ -580,7 +580,7 @@ document.querySelectorAll('.cap').forEach((c,i)=>{
     whoami:()=>print([
       {c:'g',t:'shubham_mallick'},
       {t:'role      → ai developer @ potion labs, kolkata · founder, imutechz'},
-      {t:'base      → north 24 parganas, west bengal, in'},
+      {t:'base      → kolkata, india'},
       {t:'status    → ai developer intern @ potion labs · open to collaborations'},
       {t:'motto     → "shipped, not just built."'}
     ]),
@@ -592,15 +592,16 @@ document.querySelectorAll('.cap').forEach((c,i)=>{
     projects:()=>print([
       {c:'g',t:'INDEXING…'},
       {t:' [01] IMURUN   — local-first ai chat · own c++ engine, fish · mit'},
-      {t:' [02] LEARNIFY — check & mate lms · team · innova 5.0'},
-      {t:' [03] HOSTELER — e-commerce for hostel students · live'},
-      {t:' [04] GRBS     — roadmap builder · live in prod'},
+      {t:' [02] SAM MUSIC — free music app for android · live'},
+      {t:' [03] LEARNIFY — check & mate lms · team · innova 5.0'},
+      {t:' [04] HOSTELER — e-commerce for hostel students · live'},
+      {t:' [05] GRBS     — roadmap builder · live in prod'},
       {c:'a',t:'→ open the Work page (/work.html) for every build.'}
     ]),
     now:()=>print([
       {c:'g',t:'NOW.TXT ✓'},
       {t:'role    : ai developer intern @ potion labs ai technologies, kolkata (on-site)'},
-      {t:'also    : ai intern @ autom8x / swot management (us) · founder, imutechz'},
+      {t:'also    : founder, imutechz'},
       {t:'open to : collaborations & open-source contributions'},
       {c:'a',t:'reach   → founder@imutechz.in (run `email`)'}
     ]),
@@ -609,7 +610,7 @@ document.querySelectorAll('.cap').forEach((c,i)=>{
     github:()=>{print([{c:'g',t:'routing to github…'}]);
       setTimeout(()=>window.open('https://github.com/shubham001312','_blank'),600);},
     linkedin:()=>{print([{c:'g',t:'routing to linkedin…'}]);
-      setTimeout(()=>window.open('https://www.linkedin.com/in/shubham-mallick-061298378','_blank'),600);},
+      setTimeout(()=>window.open('https://www.linkedin.com/in/shubham-mallick-engineer','_blank'),600);},
     pulse:()=>{ if(window.SASY) window.SASY.mood('excited');
       print([{c:'g',t:'⚡ SASY is awake — look bottom-right.'}]);},
     matrix:()=>{
