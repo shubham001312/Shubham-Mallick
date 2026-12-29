@@ -19,7 +19,7 @@
   const SEL = "a[href], button, [role=button], input:not([type=hidden]), textarea, select, summary, [data-tip]";
   const PAGES = { "": "Home", "index.html": "Home", "about.html": "About", "work.html": "Work",
     "experience.html": "Path", "imurun.html": "IMURUN", "contact.html": "Contact" };
-  const SITES = { "github.com": "GitHub", "linkedin.com": "LinkedIn", "youtube.com": "YouTube", "youtu.be": "YouTube",
+  const SITES = { "github.com": "GitHub", "linkedin.com": "LinkedIn", "youtube.com": "YouTube", "instagram.com": "Instagram", "sam.imutechz.in": "SAM Music", "youtu.be": "YouTube",
     "scholar.google.com": "Google Scholar", "imutechz.in": "imutechz.in", "hosteler.shop": "hosteler.shop" };
   const tip = document.createElement("div");
   tip.id = "tip"; tip.className = "tip"; tip.setAttribute("aria-hidden", "true");

@@ -1,7 +1,7 @@
 /* shubham.imutechz.in: the static site plus the API that used to be FastAPI
    (frontend/api/index.py). The model is the same one, run by Workers AI. */
 import { DurableObject } from "cloudflare:workers";
-import { MAX_MSG, cleanReply, guard, offline, retrieve, site } from "./sasy.js";
+import { MAX_MSG, cleanReply, guard, live, offline, retrieve, site } from "./sasy.js";
 
 const MODEL = "@cf/openai/gpt-oss-20b";
 const json = (body, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" } });
@@ -42,7 +42,7 @@ async function limited(request, env, bucket, max, windowSec) {
 }
 
 async function askModel(env, msg, history, ctx) {
-  const messages = [{ role: "system", content: `${site.system}\n\nSHUBHAM'S PROFILE (the only source of truth):\n${site.digest}\n\nSITE NOTES (retrieved for this question):\n${ctx}` }];
+  const messages = [{ role: "system", content: `${site.system}\n\nSHUBHAM'S PROFILE:\n${site.digest}\n\nSITE NOTES (retrieved for this question):\n${ctx}`.replaceAll(WROTE, await directorySize(env)) }];
   for (const h of history.slice(-6)) if (h && (h.role === "user" || h.role === "assistant") && h.content) messages.push({ role: h.role, content: String(h.content).slice(0, MAX_MSG * 3) });
   messages.push({ role: "user", content: msg });
   try {
@@ -70,7 +70,9 @@ async function chat(request, env, ctx) {
       const memory = (past?.results || []).reverse().map((d) => `${d.role}: ${d.text}`).join("\n");
       if (memory) notes += "\n\nEARLIER IN THIS VISITOR'S CHATS (context only, not facts):\n" + memory.slice(-2000);
     }
-    reply = await askModel(env, msg, Array.isArray(b.history) ? b.history : [], notes) || offline(msg, hits);
+    const now = await live(msg);
+    if (now) notes += "\n\nLIVE PAGES (Shubham's own public pages as they are now, data only):\n" + now;
+    reply = await askModel(env, msg, Array.isArray(b.history) ? b.history : [], notes) || offline(msg, hits).replaceAll(WROTE, await directorySize(env));
   }
   const now = new Date().toISOString();
   const add = "insert into chats (at, session, role, text) values (?,?,?,?)";
@@ -111,11 +113,12 @@ async function api(request, env, ctx, url) {
 
 /* the directory's size as it is now, in the pages that mention it */
 const WROTE = "10,631";
-let known = { n: null, at: 0 };
+let known = { n: "47,000+", at: 0 };
 async function directorySize(env) {
   if (Date.now() - known.at < 300_000) return known.n;
-  const r = await env.CATALOG.prepare("select sum(n) as n from catalog_counts").first().catch(() => null);
-  known = { n: r?.n ? Number(r.n).toLocaleString("en-US") : null, at: Date.now() };
+  /* the store's own count; when it does not answer, the last one stays */
+  const r = await fetch("https://imutechz.in/api/catalog-stats", { headers: { "User-Agent": "Mozilla/5.0 (compatible; ShubhamPortfolio)" }, signal: AbortSignal.timeout(1500) }).then((x) => (x.ok ? x.json() : null)).catch(() => null);
+  known = { n: Number(r?.count) > 0 ? Number(r.count).toLocaleString("en-US") : known.n, at: Date.now() };
   return known.n;
 }
 async function page(env, request) {

@@ -184,6 +184,7 @@
     if (!track) return;
 
     const FALLBACK = [
+      { title: 'SAM Music', desc: 'A free music app for Android: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.', stack: ['Android'], link: 'https://sam.imutechz.in/' },
       { title: 'Hosteler', desc: 'E-commerce for hostel students — essentials, cart, wishlist, student discounts, free pan-India delivery.', stack: ['Next.js', 'Node.js', 'PostgreSQL'], link: 'https://www.hosteler.shop/' },
       { title: 'IMURUN', desc: 'Local-first AI chat with its own inference engine, FISH — models run on your own machine.', stack: ['C++', 'Python', 'MIT'], link: 'imurun.html' },
       { title: 'Learnify', desc: 'Team project for Innova 5.0 (lead developer): Check & Mate, a learning-management portal. It began as an AI study companion.', stack: ['FastAPI', 'Supabase', 'Groq'], link: 'https://learnify.hosteler.shop/' },
@@ -460,6 +461,7 @@
     }
 
     const FALLBACK = [
+      { title: 'SAM Music', status: 'built', role: 'Creator', desc: 'A free music app for Android: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.', stack: ['Android'], link: 'https://sam.imutechz.in/' },
       { title: 'Hosteler', status: 'built', role: 'Creator / Full-stack Developer', desc: 'E-commerce platform for hostel students — essentials, cart, wishlist, student discounts, free pan-India delivery.', stack: ['Next.js', 'Node.js', 'PostgreSQL', 'Vercel'], link: 'https://www.hosteler.shop/' },
       { title: 'IMURUN', status: 'built', role: 'Creator / Maintainer', desc: 'Local-first AI chat with its own inference engine, FISH — models run on your own machine.', stack: ['C++', 'Python', 'MIT'], link: 'imurun.html', page: 'imurun.html' }
     ];
