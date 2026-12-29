@@ -184,7 +184,7 @@
     if (!track) return;
 
     const FALLBACK = [
-      { title: 'SAM Music', desc: 'A free music app for Android: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.', stack: ['Android'], link: 'https://sam.imutechz.in/' },
+      { title: 'SAM Music', summary: 'Free music app for Android and Linux', desc: 'A free music app for Android and Linux: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.', stack: ['Android'], link: 'https://sam.imutechz.in/' },
       { title: 'Hosteler', desc: 'E-commerce for hostel students — essentials, cart, wishlist, student discounts, free pan-India delivery.', stack: ['Next.js', 'Node.js', 'PostgreSQL'], link: 'https://www.hosteler.shop/' },
       { title: 'IMURUN', desc: 'Local-first AI chat with its own inference engine, FISH — models run on your own machine.', stack: ['C++', 'Python', 'MIT'], link: 'imurun.html' },
       { title: 'Learnify', desc: 'Team project for Innova 5.0 (lead developer): Check & Mate, a learning-management portal. It began as an AI study companion.', stack: ['FastAPI', 'Supabase', 'Groq'], link: 'https://learnify.hosteler.shop/' },
@@ -404,36 +404,29 @@
     const empty = root.querySelector('.ap-empty');
     if (!grid) return;
 
-    const STATUS = {
-      built: { cls: 'st-live', label: 'Live' },
-      shipped: { cls: 'st-live', label: 'Shipped' },
-      progress: { cls: 'st-dev', label: 'In Dev' },
-      planned: { cls: 'st-ship', label: 'Planned' },
-      client: { cls: 'st-ship', label: 'Client' }
-    };
+    // Photographs of the real pages; Hosteler and Learnify show the places they were made for.
+    const SHOT = { IMURUN: 'imurun', 'SAM Music': 'sam-music', Hosteler: 'hosteler', Learnify: 'learnify', 'ImuTechz — Agents & Skills Directory': 'directory', 'imutechz-web': 'imutechz-home', 'ChhayaTaru Cafe': 'chhayataru', Reciprocity: 'reciprocity', GRBS: 'grbs' };
 
     let all = [];
     let active = 'all';
     let query = '';
 
     function card(p, i) {
-      const st = STATUS[p.status] || { cls: 'st-ship', label: p.status || 'Built' };
       const url = p.page || p.link || (p.links && p.links[0] && p.links[0].url) || '#';
       const external = /^https?:/i.test(url);
-      const tags = (p.stack || []).map(t => '<span class="chip">' + esc(t) + '</span>').join('');
       const cats = (p.cats || (p.cat ? String(p.cat).split(' ') : ['work'])).join(' ');
-      return '<article class="ap-card" data-reveal="up" data-spot data-title="' + esc((p.title + ' ' + (p.summary || '') + ' ' + (p.desc || '') + ' ' + (p.stack || []).join(' ')).toLowerCase()) + '" data-cat="' + esc(cats) + '" data-tilt="4">' +
-        (window.artFor ? '<img class="ap-art" src="' + window.artFor(p.title) + '" alt="" loading="lazy">' : '') +
-        '<div class="ap-top"><span class="ap-idx">/' + String(i + 1).padStart(2, '0') + '</span>' +
-        '<span class="p-status ' + st.cls + '"><span class="st-dot"></span>' + esc(st.label) + '</span></div>' +
-        '<div><h3>' + esc(p.title) + '</h3>' + (p.role ? '<div class="ap-role">' + esc(p.role) + '</div>' : '') + '</div>' +
-        '<p class="ap-desc">' + esc(p.desc || p.summary || '') + '</p>' +
-        '<div class="ap-tags">' + tags + '</div>' +
-        '<div class="ap-foot">' +
-        '<a class="ap-go" href="' + esc(url) + '"' + (external ? ' target="_blank" rel="noopener"' : '') + '>' +
-        (p.page ? 'Open project' : 'Visit live') + ' <span>→</span></a>' +
-        (p.repo ? '<a class="ap-go" style="color:var(--mute)" href="' + esc(p.repo) + '" target="_blank" rel="noopener">Source <span>↗</span></a>' : '') +
-        '</div></article>';
+      const at = 'href="' + esc(url) + '"' + (external ? ' target="_blank" rel="noopener"' : '');
+      const code = p.repo && !/^https:\/\/github\.com\/[^/]+\/?$/.test(p.repo) ? p.repo : '';
+      // One slab with two corners bitten out of it: at the top stands what it is, at the bottom what it is made of.
+      return '<article class="ap-card" data-reveal="up" data-title="' + esc((p.title + ' ' + (p.summary || '') + ' ' + (p.desc || '') + ' ' + (p.stack || []).join(' ')).toLowerCase()) + '" data-cat="' + esc(cats) + '">' +
+        '<div class="jg-slab">' +
+        '<div class="jg-head"><h3>' + esc(p.title.replace(/ — Agents & Skills Directory/, ' directory')) + '</h3><p>' + esc(p.role || '') + '</p></div>' +
+        '<a class="jg-pic" ' + at + ' aria-label="Open ' + esc(p.title) + '"><img src="' + (SHOT[p.title] ? 'assets/img/work/' + SHOT[p.title] + '.webp' : window.artFor ? window.artFor(p.title) : '') + '" alt="" width="1040" height="650" loading="lazy"><span class="jg-go"><i>' + (p.page ? '→' : '↗') + '</i></span></a>' +
+        '<p class="jg-say">' + esc(p.summary || p.desc || '') + '</p>' +
+        '</div>' +
+        '<div class="jg-top">' + (code ? '<a href="' + esc(code) + '" target="_blank" rel="noopener">Source</a>' : '<span>' + esc((p.stack || [])[0] || 'Web') + '</span>') + '</div>' +
+        '<div class="jg-made">' + (p.stack || []).slice(code ? 0 : 1, code ? 3 : 4).map(t => '<span>' + esc(t) + '</span>').join('') + '</div>' +
+        '</article>';
     }
 
     function apply() {
@@ -447,8 +440,9 @@
         const on = okCat && okQ;
         el.classList.toggle('hidden', !on);
         el.style.display = on ? '' : 'none';
-        if (on) shown++;
+        if (on) { el.dataset.n = shown; shown++; }
       });
+      Array.from(grid.children).forEach(el => { const i = +el.dataset.n, odd = shown % 2; el.classList.toggle('wide', !!odd && i === 0); el.classList.toggle('flip', (odd ? i + 1 : i) % 2 === 1); el.style.setProperty('--slab', 'var(--jg' + (i % 5) + ')'); el.style.setProperty('--on', 'var(--jo' + (i % 5) + ')'); });
       if (count) count.textContent = shown + ' / ' + all.length + ' projects';
       if (empty) empty.style.display = shown ? 'none' : '';
     }
@@ -461,7 +455,7 @@
     }
 
     const FALLBACK = [
-      { title: 'SAM Music', status: 'built', role: 'Creator', desc: 'A free music app for Android: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.', stack: ['Android'], link: 'https://sam.imutechz.in/' },
+      { title: 'SAM Music', status: 'built', role: 'Creator', summary: 'Free music app for Android and Linux', desc: 'A free music app for Android and Linux: songs keep playing with the screen off, with no audio ads and no subscription. With Duet, two friends far apart hear the same song at the same moment. It also has lyrics, live radio, podcasts and offline play.', stack: ['Android'], link: 'https://sam.imutechz.in/' },
       { title: 'Hosteler', status: 'built', role: 'Creator / Full-stack Developer', desc: 'E-commerce platform for hostel students — essentials, cart, wishlist, student discounts, free pan-India delivery.', stack: ['Next.js', 'Node.js', 'PostgreSQL', 'Vercel'], link: 'https://www.hosteler.shop/' },
       { title: 'IMURUN', status: 'built', role: 'Creator / Maintainer', desc: 'Local-first AI chat with its own inference engine, FISH — models run on your own machine.', stack: ['C++', 'Python', 'MIT'], link: 'imurun.html', page: 'imurun.html' }
     ];
